@@ -1666,425 +1666,482 @@
       "rounds": 25,
       "step_limit": 20,
       "repetition": 1,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep01.yaml",
       "config_sha256": "bf6e3338fe7a4340ca9036a5c7d3f613f843612450451d99672a1cd3a20410e8",
-      "seed": "native-20261129-d41-s5-r25-t20-rep01"
+      "seed": "native-20261129-d41-s5-r25-t20-rep01",
+      "queue_position": 33
     },
     {
       "run_id": "d41-s5-r25-t25-rep01",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 1,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep01.yaml",
       "config_sha256": "114f2d493042210e9f016bee00442e81f923fc97eebb689216bbf295e804740a",
-      "seed": "native-20261129-d41-s5-r25-t25-rep01"
+      "seed": "native-20261129-d41-s5-r25-t25-rep01",
+      "queue_position": 25
     },
     {
       "run_id": "d41-s5-r25-t30-rep01",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 1,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep01.yaml",
       "config_sha256": "194bd0fe86236e5679a90116608a1040ae9443cc43ab895de1ee45ce8267fa79",
-      "seed": "native-20261129-d41-s5-r25-t30-rep01"
+      "seed": "native-20261129-d41-s5-r25-t30-rep01",
+      "queue_position": 17
     },
     {
       "run_id": "d41-s5-r25-t35-rep01",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 1,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep01.yaml",
       "config_sha256": "b1428c0a824aaf56b0613c4e946a28faf17fb8bdebbf61ae79190051a7940b31",
-      "seed": "native-20261129-d41-s5-r25-t35-rep01"
+      "seed": "native-20261129-d41-s5-r25-t35-rep01",
+      "queue_position": 9
     },
     {
       "run_id": "d41-s5-r25-t40-rep01",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 1,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep01.yaml",
       "config_sha256": "9f002f559bdb2d2d9bb88d90730222840b18f1191f34f7e3a759c348ea51c6e9",
-      "seed": "native-20261129-d41-s5-r25-t40-rep01"
+      "seed": "native-20261129-d41-s5-r25-t40-rep01",
+      "queue_position": 1
     },
     {
       "run_id": "d41-s5-r25-t20-rep02",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 2,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep02.yaml",
       "config_sha256": "0b6070d3e53487b4286e662b6c8816dd91a172a5dd2750034953c968600502f8",
-      "seed": "native-20261129-d41-s5-r25-t20-rep02"
+      "seed": "native-20261129-d41-s5-r25-t20-rep02",
+      "queue_position": 34
     },
     {
       "run_id": "d41-s5-r25-t25-rep02",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 2,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep02.yaml",
       "config_sha256": "d328c0772e7be372516da40c63edffa5594cb9e92c8ff5f62cd8e8df1b4d0ebf",
-      "seed": "native-20261129-d41-s5-r25-t25-rep02"
+      "seed": "native-20261129-d41-s5-r25-t25-rep02",
+      "queue_position": 26
     },
     {
       "run_id": "d41-s5-r25-t30-rep02",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 2,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep02.yaml",
       "config_sha256": "786222b593f5aa5cbced336e1476afe269e1bb18b982f399cdd563ad5705eb5b",
-      "seed": "native-20261129-d41-s5-r25-t30-rep02"
+      "seed": "native-20261129-d41-s5-r25-t30-rep02",
+      "queue_position": 18
     },
     {
       "run_id": "d41-s5-r25-t35-rep02",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 2,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep02.yaml",
       "config_sha256": "455bb365d4fcc49224b1ad8267bd85bee45a8a21b5147fdd55139fa01aabba2f",
-      "seed": "native-20261129-d41-s5-r25-t35-rep02"
+      "seed": "native-20261129-d41-s5-r25-t35-rep02",
+      "queue_position": 10
     },
     {
       "run_id": "d41-s5-r25-t40-rep02",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 2,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep02.yaml",
       "config_sha256": "06073cf106e6320e64491614372fe36286ec6a4faf9b1efa701a326f9ef945bc",
-      "seed": "native-20261129-d41-s5-r25-t40-rep02"
+      "seed": "native-20261129-d41-s5-r25-t40-rep02",
+      "queue_position": 2
     },
     {
       "run_id": "d41-s5-r25-t20-rep03",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 3,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep03.yaml",
       "config_sha256": "67bec794bf4f29589366f9c5a1dc74bdb04ed34308b51413c09899069a270d10",
-      "seed": "native-20261129-d41-s5-r25-t20-rep03"
+      "seed": "native-20261129-d41-s5-r25-t20-rep03",
+      "queue_position": 35
     },
     {
       "run_id": "d41-s5-r25-t25-rep03",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 3,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep03.yaml",
       "config_sha256": "79bf2ddae6f1d4728ad2c903362d1b6f863dbef04fb57133f79e5100687d338c",
-      "seed": "native-20261129-d41-s5-r25-t25-rep03"
+      "seed": "native-20261129-d41-s5-r25-t25-rep03",
+      "queue_position": 27
     },
     {
       "run_id": "d41-s5-r25-t30-rep03",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 3,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep03.yaml",
       "config_sha256": "f8927978643ad3b68ceb2a76f4d24c9d815cc64ce3a9c735936ae663a369a628",
-      "seed": "native-20261129-d41-s5-r25-t30-rep03"
+      "seed": "native-20261129-d41-s5-r25-t30-rep03",
+      "queue_position": 19
     },
     {
       "run_id": "d41-s5-r25-t35-rep03",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 3,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep03.yaml",
       "config_sha256": "3a2b63a272fe720b47ec0af647d4480ffae662d204818db7504c9ffe63c85fc6",
-      "seed": "native-20261129-d41-s5-r25-t35-rep03"
+      "seed": "native-20261129-d41-s5-r25-t35-rep03",
+      "queue_position": 11
     },
     {
       "run_id": "d41-s5-r25-t40-rep03",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 3,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep03.yaml",
       "config_sha256": "b8aaf9b00d8246a19dcad9746c1ccaaf55907e195f3b2d88602fa596b6d00530",
-      "seed": "native-20261129-d41-s5-r25-t40-rep03"
+      "seed": "native-20261129-d41-s5-r25-t40-rep03",
+      "queue_position": 3
     },
     {
       "run_id": "d41-s5-r25-t20-rep04",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 4,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep04.yaml",
       "config_sha256": "f427a58b08d8fda5272952ec0e37ca9d9b4bbc2dd8d2a42b50ac81977fcdb842",
-      "seed": "native-20261129-d41-s5-r25-t20-rep04"
+      "seed": "native-20261129-d41-s5-r25-t20-rep04",
+      "queue_position": 36
     },
     {
       "run_id": "d41-s5-r25-t25-rep04",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 4,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep04.yaml",
       "config_sha256": "7c2f558d4c28d04cfbc98e488744e11347fad1ee927be5191b323bf888d42e4e",
-      "seed": "native-20261129-d41-s5-r25-t25-rep04"
+      "seed": "native-20261129-d41-s5-r25-t25-rep04",
+      "queue_position": 28
     },
     {
       "run_id": "d41-s5-r25-t30-rep04",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 4,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep04.yaml",
       "config_sha256": "f923b92598276e5d3e28b18afb48b472de0825b8cf85992765de241d7e8d02eb",
-      "seed": "native-20261129-d41-s5-r25-t30-rep04"
+      "seed": "native-20261129-d41-s5-r25-t30-rep04",
+      "queue_position": 20
     },
     {
       "run_id": "d41-s5-r25-t35-rep04",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 4,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep04.yaml",
       "config_sha256": "3220bead4a8c7cdea952c5c60e1289abde73b0c889d7ba9a41274d6cbcb6f999",
-      "seed": "native-20261129-d41-s5-r25-t35-rep04"
+      "seed": "native-20261129-d41-s5-r25-t35-rep04",
+      "queue_position": 12
     },
     {
       "run_id": "d41-s5-r25-t40-rep04",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 4,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep04.yaml",
       "config_sha256": "47b581e0bfeaf18f719fe3956996b940047f5ffb896c75c5d492833ad7d20df6",
-      "seed": "native-20261129-d41-s5-r25-t40-rep04"
+      "seed": "native-20261129-d41-s5-r25-t40-rep04",
+      "queue_position": 4
     },
     {
       "run_id": "d41-s5-r25-t20-rep05",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 5,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep05.yaml",
       "config_sha256": "3dd8620e5fe9e54e1eb011dba44336c0d4eb1cf2349b6edbc6c94e657dd1a476",
-      "seed": "native-20261129-d41-s5-r25-t20-rep05"
+      "seed": "native-20261129-d41-s5-r25-t20-rep05",
+      "queue_position": 37
     },
     {
       "run_id": "d41-s5-r25-t25-rep05",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 5,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep05.yaml",
       "config_sha256": "2f320b65b6ef7371acbfe49343953e4adb704294430b89adf4b6f5b69d1b044d",
-      "seed": "native-20261129-d41-s5-r25-t25-rep05"
+      "seed": "native-20261129-d41-s5-r25-t25-rep05",
+      "queue_position": 29
     },
     {
       "run_id": "d41-s5-r25-t30-rep05",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 5,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep05.yaml",
       "config_sha256": "878202ea524b455587b6b5979a0a05a128bdac78858f8849248379ecfea4954e",
-      "seed": "native-20261129-d41-s5-r25-t30-rep05"
+      "seed": "native-20261129-d41-s5-r25-t30-rep05",
+      "queue_position": 21
     },
     {
       "run_id": "d41-s5-r25-t35-rep05",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 5,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep05.yaml",
       "config_sha256": "7f3705557f7fd9396bd3a611dc8024470bdba2b7d0e2685e4b92a939367aa545",
-      "seed": "native-20261129-d41-s5-r25-t35-rep05"
+      "seed": "native-20261129-d41-s5-r25-t35-rep05",
+      "queue_position": 13
     },
     {
       "run_id": "d41-s5-r25-t40-rep05",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 5,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep05.yaml",
       "config_sha256": "a66fd3e45cfb937f406ffdbeaaf7572e87fbf8dd1fd212fb40f2d8a54a0cab40",
-      "seed": "native-20261129-d41-s5-r25-t40-rep05"
+      "seed": "native-20261129-d41-s5-r25-t40-rep05",
+      "queue_position": 5
     },
     {
       "run_id": "d41-s5-r25-t20-rep06",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 6,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep06.yaml",
       "config_sha256": "23e13c50671a8ecc7d4dd902e19774471022a42177f76b97cddb63643566a410",
-      "seed": "native-20261129-d41-s5-r25-t20-rep06"
+      "seed": "native-20261129-d41-s5-r25-t20-rep06",
+      "queue_position": 38
     },
     {
       "run_id": "d41-s5-r25-t25-rep06",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 6,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep06.yaml",
       "config_sha256": "1c006ebfb7ad46ad6b08f74a706872ba5ed9e667a9d62f756d5a8e4db242d6d2",
-      "seed": "native-20261129-d41-s5-r25-t25-rep06"
+      "seed": "native-20261129-d41-s5-r25-t25-rep06",
+      "queue_position": 30
     },
     {
       "run_id": "d41-s5-r25-t30-rep06",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 6,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep06.yaml",
       "config_sha256": "063fc3918e7576fd45e9020b74f7f1aa8b8586ec2fee850a4dc27df914ff20aa",
-      "seed": "native-20261129-d41-s5-r25-t30-rep06"
+      "seed": "native-20261129-d41-s5-r25-t30-rep06",
+      "queue_position": 22
     },
     {
       "run_id": "d41-s5-r25-t35-rep06",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 6,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep06.yaml",
       "config_sha256": "93591344edd3f9a26e3222f6303fce9d3613ab5f3ce5a40cff8250e498bef2f1",
-      "seed": "native-20261129-d41-s5-r25-t35-rep06"
+      "seed": "native-20261129-d41-s5-r25-t35-rep06",
+      "queue_position": 14
     },
     {
       "run_id": "d41-s5-r25-t40-rep06",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 6,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep06.yaml",
       "config_sha256": "805d98dbaa2908c3e548eb81d7b734404cfef94621d5c4970165e26d3c33e8e0",
-      "seed": "native-20261129-d41-s5-r25-t40-rep06"
+      "seed": "native-20261129-d41-s5-r25-t40-rep06",
+      "queue_position": 6
     },
     {
       "run_id": "d41-s5-r25-t20-rep07",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 7,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep07.yaml",
       "config_sha256": "1b291e758f54980c3cd91c94e77e697da3239e110cf0dd659a4bf91628752343",
-      "seed": "native-20261129-d41-s5-r25-t20-rep07"
+      "seed": "native-20261129-d41-s5-r25-t20-rep07",
+      "queue_position": 39
     },
     {
       "run_id": "d41-s5-r25-t25-rep07",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 7,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep07.yaml",
       "config_sha256": "8fa8ad76b075ea8fa5c87449b4e2ffe9bfcaf4acdf9bcb0f4af01546c5928996",
-      "seed": "native-20261129-d41-s5-r25-t25-rep07"
+      "seed": "native-20261129-d41-s5-r25-t25-rep07",
+      "queue_position": 31
     },
     {
       "run_id": "d41-s5-r25-t30-rep07",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 7,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep07.yaml",
       "config_sha256": "b8fe5b1d524edf9927df22f391a03253edded179818dca12984ddaa1e47beb04",
-      "seed": "native-20261129-d41-s5-r25-t30-rep07"
+      "seed": "native-20261129-d41-s5-r25-t30-rep07",
+      "queue_position": 23
     },
     {
       "run_id": "d41-s5-r25-t35-rep07",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 7,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep07.yaml",
       "config_sha256": "04d9643f81e057e58a4c4d97e7eea969542bdbaa71659457be6cf6219adf294c",
-      "seed": "native-20261129-d41-s5-r25-t35-rep07"
+      "seed": "native-20261129-d41-s5-r25-t35-rep07",
+      "queue_position": 15
     },
     {
       "run_id": "d41-s5-r25-t40-rep07",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 7,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep07.yaml",
       "config_sha256": "975b0bee85ead8284c99cd5a4f77fb7cfdc81d8baf26584008f8a32ecb71ee3c",
-      "seed": "native-20261129-d41-s5-r25-t40-rep07"
+      "seed": "native-20261129-d41-s5-r25-t40-rep07",
+      "queue_position": 7
     },
     {
       "run_id": "d41-s5-r25-t20-rep08",
       "rounds": 25,
       "step_limit": 20,
       "repetition": 8,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t20-rep08.yaml",
       "config_sha256": "cc946f21a92ba1782659aa8668f56e33032e274bc89f8183a918c0c282c1e407",
-      "seed": "native-20261129-d41-s5-r25-t20-rep08"
+      "seed": "native-20261129-d41-s5-r25-t20-rep08",
+      "queue_position": 40
     },
     {
       "run_id": "d41-s5-r25-t25-rep08",
       "rounds": 25,
       "step_limit": 25,
       "repetition": 8,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t25-rep08.yaml",
       "config_sha256": "ec1e5c9768b944bade9429e06989b6defc3295bb17acd37ad8a9f144eb70e52d",
-      "seed": "native-20261129-d41-s5-r25-t25-rep08"
+      "seed": "native-20261129-d41-s5-r25-t25-rep08",
+      "queue_position": 32
     },
     {
       "run_id": "d41-s5-r25-t30-rep08",
       "rounds": 25,
       "step_limit": 30,
       "repetition": 8,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t30-rep08.yaml",
       "config_sha256": "7ecbb954ba05722c6aa85bfd8f87ff138e19131efe227704311278ac761d8944",
-      "seed": "native-20261129-d41-s5-r25-t30-rep08"
+      "seed": "native-20261129-d41-s5-r25-t30-rep08",
+      "queue_position": 24
     },
     {
       "run_id": "d41-s5-r25-t35-rep08",
       "rounds": 25,
       "step_limit": 35,
       "repetition": 8,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep08.yaml",
       "config_sha256": "fc7e5e47ef29606fb1641cd2b9634186541a4c151bffea3677a1c8e2e5a39d47",
-      "seed": "native-20261129-d41-s5-r25-t35-rep08"
+      "seed": "native-20261129-d41-s5-r25-t35-rep08",
+      "queue_position": 16
     },
     {
       "run_id": "d41-s5-r25-t40-rep08",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 8,
-      "status": "pending",
+      "status": "queued",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep08.yaml",
       "config_sha256": "0e89336ea49020714d7209ffe0f532f029936b02dc232ee59c32519518bc2618",
-      "seed": "native-20261129-d41-s5-r25-t40-rep08"
+      "seed": "native-20261129-d41-s5-r25-t40-rep08",
+      "queue_position": 8
     }
   ],
   "running_runs": 12,
   "started_at_utc": "2026-11-29T23:16:42Z",
-  "automatic_queue_enabled": false,
+  "automatic_queue_enabled": true,
   "dispatch_policy": {
     "updated_on": "2026-11-29",
-    "current_batch": "Let the twelve launched trajectories finish unchanged.",
-    "automatic_dispatch": false,
-    "subsequent_order": "User chooses the order after this batch.",
-    "preferred_next_setting": {
-      "rounds": 25,
-      "step_limit": 40,
-      "repetitions": 8,
-      "run_ids": [
-        "d41-s5-r25-t40-rep01",
-        "d41-s5-r25-t40-rep02",
-        "d41-s5-r25-t40-rep03",
-        "d41-s5-r25-t40-rep04",
-        "d41-s5-r25-t40-rep05",
-        "d41-s5-r25-t40-rep06",
-        "d41-s5-r25-t40-rep07",
-        "d41-s5-r25-t40-rep08"
-      ],
-      "status": "recorded_preference_not_launched_or_scheduled"
-    }
-  }
+    "current_batch": "Finish all current twelve before starting the queued batch.",
+    "automatic_dispatch": true,
+    "max_parallel": 12,
+    "queue_file": "queue.json",
+    "authorized_order": [
+      {
+        "rounds": 25,
+        "step_limit": 40,
+        "repetitions": 8
+      },
+      {
+        "rounds": 25,
+        "step_limit": 35,
+        "repetitions": 8
+      },
+      {
+        "rounds": 25,
+        "step_limit": 30,
+        "repetitions": 8
+      },
+      {
+        "rounds": 25,
+        "step_limit": 25,
+        "repetitions": 8
+      },
+      {
+        "rounds": 25,
+        "step_limit": 20,
+        "repetitions": 8
+      }
+    ],
+    "other_pending_runs": "Not scheduled; user chooses future order.",
+    "native_training_configuration": "Unchanged.",
+    "storage": "Verified archival of terminal runs; one-time idle containerd copy to /data before long runs; preserve original storage for rollback."
+  },
+  "queued_runs": 40,
+  "unscheduled_runs": 146
 }

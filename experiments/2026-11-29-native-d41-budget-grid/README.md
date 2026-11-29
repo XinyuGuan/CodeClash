@@ -7,16 +7,28 @@ Two completed native R5/T30 pilots count toward this grid. The retired custom-ru
 At 2026-11-29 23:16:42 UTC (15:16:42 PST), 12 further trajectories started concurrently on
 168.144.61.52. Their exact IDs are recorded in `first-batch.json`.
 These are full R5 trajectories from the grid, not extra pilots. Status: 2 completed, 12 running,
-186 prepared and not yet launched. Automatic replacement of completed jobs is not enabled.
+40 queued and 146 other configurations prepared but unscheduled. The explicit R25 queue
+starts only after all twelve current runs finish, then fills free slots up to twelve.
 
-## Dispatch order — user update, 2026-11-29
+## Dispatch order — authorized 2026-11-29
 
-Finish the twelve already running trajectories with their existing settings. Do not
-start additional trajectories automatically when slots open. The user will choose the
-subsequent order. Their preferred next setting is **R25 / T40, eight repetitions**:
-`d41-s5-r25-t40-rep01` through `d41-s5-r25-t40-rep08`. These eight are recorded as the
-next preference; none has been launched or scheduled. Other pending settings retain
-no automatic launch order. Training configurations and current services are unchanged.
+Finish all twelve current trajectories first. Then automatically dispatch exactly these
+40 runs in FIFO order, with at most twelve active trajectories on the primary server:
+
+| Priority | Rounds | Maximum interactions per player per round | Repetitions |
+| --- | ---: | ---: | ---: |
+| 1 | 25 | 40 | 8 |
+| 2 | 25 | 35 | 8 |
+| 3 | 25 | 30 | 8 |
+| 4 | 25 | 25 | 8 |
+| 5 | 25 | 20 | 8 |
+
+`queue.json` contains every semantic run ID and the twelve-run dependency barrier.
+The first new wave is eight R25/T40 runs plus the first four R25/T35 runs. Groups may
+overlap: as slots free, launch the next listed run. Other 146 pending runs are excluded.
+Failed trajectories are recorded and hold new dispatch; they are never silently resumed,
+restarted, or counted as successful. The operator dispatcher is not the retired custom
+training runner: every trajectory still invokes the same native `codeclash run` CLI.
 
 ## Frozen training settings
 
@@ -40,24 +52,52 @@ The launch script is an operator wrapper around independent `codeclash run` proc
 it does not implement training, round transitions, workspace restore, or model calls.
 
 ```sh
-python3 /data/marketclash-native/2026-11-29-d41-budget-grid/scripts/launch_batch.py --count 12
+systemctl status marketclash-native-long-queue.service
+cat /data/marketclash-native/2026-11-29-d41-budget-grid/operator/queue-status.json
 python3 /data/marketclash-native/2026-11-29-d41-budget-grid/scripts/status.py
 ```
 
-`--count` requests additional jobs; the launcher checks active native grid services and
-never deliberately exceeds twelve concurrent trajectories on this server.
-Per-run systemd services use `Restart=no` and do not start at boot. Launch records prevent
-accidentally relaunching an existing output directory. There is no automatic resume or retry
-of failed trajectories.
+The generic grid-order launcher is disabled while this explicit queue is enabled.
+The dispatcher polls every 30 seconds and uses a lock to prevent duplicate dispatchers.
+Per-run services keep `Restart=no`; the dispatcher and runs have no boot enablement.
+Launch intent is recorded before systemd submission, so interruption cannot silently
+start the same trajectory twice. To pause future dispatch without stopping training,
+create `operator/queue-paused`; remove that file to allow dispatch again.
 
 The new API key is stored only at `/opt/marketclash-native/credentials.env` (root, mode 0600)
 and is passed to host CLI processes. It is absent from these files and developer containers.
 
-Before launch: the primary had 16 vCPU, about 61 GiB available memory, 289 GiB free on `/data`,
-and 23 GiB free on `/`. Docker's containerd storage is on `/`, not `/data`. The two R5 pilots
-used about 5.4 GiB of raw run records plus 1.5 GiB of exported snapshots. This first batch fits
-current capacity; continuous dispatch of the entire grid needs completed-run compression and
-container storage management. Nothing is automatically deleted by these launch/status scripts.
+Before the twelve-run launch, the primary had 16 vCPU, about 61 GiB available memory,
+289 GiB free on `/data`, and 23 GiB free on `/`. Containerd snapshots were on `/`.
+
+Before long runs start, `prepare_storage.py` runs only with no active native training
+services and no running Docker/containerd tasks. It copies `/var/lib/containerd` to
+`/data/marketclash-native/containerd` with owners, modes, hardlinks, ACLs and xattrs;
+verifies the copy by content checksums; changes only the containerd root; and checks
+container/image inventories plus an unprivileged runtime. The original data remains
+for rollback. This follows [Docker's containerd storage guidance](https://docs.docker.com/engine/daemon/#configure-the-data-directory-location).
+The user explicitly authorized this storage migration and verified archive cleanup on
+2026-11-29. No active trajectory is moved, paused or restored. A systemd mount dependency prevents
+containerd starting against an absent data disk.
+
+`archive_completed.py` runs only after a native trajectory has terminated with every
+round recorded and its five containers stopped. It exports every player's native Git
+round tag, complete stopped-container filesystems, and the complete host run records.
+Compressed streams are checked against their original byte hashes; the host tar is
+also compared against the original files. Only then are those five stopped containers
+removed and redundant feedback, development-test files and large `changes_r*.json`
+files compacted into the archive. Conversations, metadata, round scores, native round
+archives and host logs remain directly readable. Full copies and checksums are under
+`archives/<run_id>/`; per-round code archives and their index are under `snapshots/<run_id>/`.
+No checkpoint is ever restored into a training container by these scripts.
+
+New dispatch waits if disk free space is below 20 GiB on `/data` or 5 GiB on `/`.
+These are storage checks between trajectories, not changes to model budgets or stopping
+rules inside a trajectory. Queue/operator failures are written to `operator/queue-status.json`.
+
+Validation: 14 operator tests passed, including an end-to-end Linux fixture using fake
+Docker/systemd and real Git/tar to check round snapshots, verified archival, preservation
+of conversations/unrelated files, and repeat-safe cleanup. No model calls were used.
 
 The previous pilots took 55m33s and 59m30s at two-way concurrency. They do not establish the
 runtime at twelve-way concurrency; actual batch throughput will be recorded here.

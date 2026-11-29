@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "tests_passed": 14,
+  "model_calls_for_validation": 0,
+  "test_environment": "Primary server; fake Docker/systemd for archival fixture; real Git, tar and hashes",
+  "tests": [
+    "explicit FIFO 40-run order",
+    "wait for all twelve current runs",
+    "twelve-way slot limit and refill",
+    "no duplicate launch selection",
+    "failed or incomplete runs not successful",
+    "no maintenance without explicit authorization",
+    "configuration root-only change",
+    "compressed stream byte integrity",
+    "end-to-end round-tag exports and checked archive cleanup",
+    "preserve conversations, round scores and unrelated files",
+    "idempotent completed cleanup"
+  ],
+  "queue_size": 40,
+  "max_parallel": 12,
+  "all_queued_config_hashes_match": true,
+  "training_source_modified": false,
+  "deployment_verified_state": "waiting_for_current_batch",
+  "storage_migration_already_performed": false
+}

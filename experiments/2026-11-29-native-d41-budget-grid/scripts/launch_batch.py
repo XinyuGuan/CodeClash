@@ -5,6 +5,8 @@ base=Path('/data/marketclash-native/2026-11-29-d41-budget-grid')
 source=Path('/data/marketclash-native/2026-11-29-d41-r5-t30/source')
 parser=argparse.ArgumentParser();parser.add_argument('--count',type=int,default=12);args=parser.parse_args()
 manifest=json.loads((base/'manifest.json').read_text())
+if manifest.get('automatic_queue_enabled'):
+ raise SystemExit('Use the authorized dispatcher queue; generic grid-order launch is disabled.')
 for name in ('runs','operator','tmp'): (base/name).mkdir(exist_ok=True)
 cred=Path('/opt/marketclash-native/credentials.env');assert cred.stat().st_mode&0o777==0o600
 active_units=subprocess.check_output(['systemctl','list-units','--type=service','--state=running','--no-legend','--plain','marketclash-native-d41-s5-*.service'],text=True).splitlines()

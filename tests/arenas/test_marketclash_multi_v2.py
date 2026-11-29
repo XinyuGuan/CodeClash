@@ -6,8 +6,12 @@ import random
 import pytest
 
 from tests.arenas.test_marketclash_multi import ARENA, Bot, invariant, pair
+
+# isort: split
+# The shared fixture above initializes the standalone runtime import paths.
 from market.multi_asset import MultiAssetTradingDay
 from multi_asset_strategy import Momentum, opportunities
+
 
 def test_audit_without_strategy_dependency_and_optional_trusted_probe():
     params = pair()

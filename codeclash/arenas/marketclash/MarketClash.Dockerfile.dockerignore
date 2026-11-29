@@ -1,0 +1,8 @@
+**
+!codeclash/
+!codeclash/arenas/
+!codeclash/arenas/marketclash/
+!codeclash/arenas/marketclash/runtime/
+!codeclash/arenas/marketclash/runtime/**
+**/__pycache__/
+**/*.pyc

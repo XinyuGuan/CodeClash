@@ -20,3 +20,58 @@ python -m pytest tests/arenas/test_marketclash_engine.py tests/arenas/test_marke
 
 These checks use deterministic programs and no model API. Historical analysis tools
 and the custom training scheduler are not included in this migration.
+
+## Native CodeClash integration
+
+MarketClash is registered as an arena. Use the existing `codeclash run` entrypoint:
+
+```bash
+codeclash run configs/test/marketclash_multi.yaml
+```
+
+The supplied test configs use dummy players. Model runs should use normal CodeClash
+player configurations; this migration adds no training runner or paid experiment.
+The arena supplies the runtime, matching market parameters, `README.md`,
+`docs/rules.md` and the appropriate starter `trader.py`. All existing market
+parameters and arena round logs are supplied as before. Configurable information
+disclosure is outside these first two migration steps.
+
+`PvpTournament`, `Player`, `MiniSWEAgent`, `CodeArena`, environment/network helpers,
+the default agent prompt and the dependency lock remain byte-identical to upstream
+`f0694c6`. Their hashes are checked in `test_marketclash_native.py`. The only change
+to an existing upstream source file is the two-line arena registration.
+
+### Offline Docker verification
+
+Build a separate image from this checkout, then explicitly enable the native test:
+
+```bash
+docker build -t codeclash/marketclash:native-migration-test-20261129 -f codeclash/arenas/marketclash/MarketClash.Dockerfile .
+MARKETCLASH_NATIVE_DOCKER_TEST=1 MARKETCLASH_NATIVE_TEST_IMAGE=codeclash/marketclash:native-migration-test-20261129 python -m pytest tests/arenas/test_marketclash_native.py -q
+```
+
+The test runs the real native PvP loop, four MiniSWEAgent players, real Docker
+terminals and market processes, using mini-SWE-agent's deterministic response
+fixture. It blocks HTTP calls and disconnects all five containers from Docker's
+bridge. It selects the freshly built image tag without replacing game or agent
+execution. On macOS it sets the existing `no_internet=False` option because the
+upstream nsenter implementation is Linux-only; isolation for this test is supplied
+by the explicit Docker disconnection. It does not test Linux firewall toggling.
+
+For single-asset v2 and five-asset S5, the test runs round zero and two development
+rounds. Each player edits code and runs the local simulator. It checks container
+identity, `/tmp` persistence, previous round feedback, the previous conversation
+(including equality with the host copy), native Git tags and saved changes. One
+player deliberately submits syntactically invalid code in round one, is excluded
+from that competition, and repairs it in round two. Containers created by the
+test are removed even if an assertion fails.
+
+## Verified migration
+
+The engine commit passed 68 tests. After native integration, 89 non-Docker tests
+passed; the two explicitly gated Docker cases were run separately and both passed
+(the Docker command also reruns the upstream byte-identity check). The native
+cases cover 16 developer phases, with zero model API calls. All 42 full-day replay
+hashes match the frozen source. The dedicated test containers were removed.
+
+Machine-readable receipts: [migration verification](../../../docs/validation/marketclash-native-migration.json).

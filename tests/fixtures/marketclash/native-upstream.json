@@ -1,0 +1,16 @@
+{
+  "upstream_commit": "f0694c64ecf6abfca2bc867bad2de9333fef5be8",
+  "files": {
+    "codeclash/tournaments/pvp.py": "352194dac8b68cb0055d02474e252facc5b3299efe45c2ad6ffc717307f80107",
+    "codeclash/tournaments/tournament.py": "c8acd000f048911df2a82d67b53c7b40292fac6d79abd673df1b9cfe667a7f27",
+    "codeclash/tournaments/ladder.py": "5b9fd6cdc35df0623c684ad22c65a339c75345da3266d8eb765d00223c44695c",
+    "codeclash/agents/player.py": "0046a15df8b9f95cde45a5bfb0be06a02234ae5aa1c93abc084dc79ef2e6ceec",
+    "codeclash/agents/minisweagent.py": "252b8f38df7a5cfbc2a87bd2db9ec8fe2143dbb6cf769d74af5f9284b1b3141a",
+    "codeclash/arenas/arena.py": "d2f00e6d2f681a9026b40af08796d2e3f92159b0c81f2ebc5764408b1903611b",
+    "codeclash/utils/environment.py": "471e2a9dc52258d5f42ee55232ba83dd5a26576d943cdf33a835ac0f1ef18ef8",
+    "codeclash/utils/internet_control.py": "95679e5b1206a67ef7a6df4738d4178aa06ca0841a3428faee705ff1e813512f",
+    "configs/mini/default.yaml": "17512d0c0b52c51967bc998208112594a51176f15eda2224be1ef0f25e42b466",
+    "pyproject.toml": "8b0623a2a2678a90fbf4a739b7e55f4e94df1cad8de17786bca1cadeecc4bf32",
+    "uv.lock": "6d448465af8faa328eb2bb85d915a1b7d869cba9bfefd67baab262d55d8fe94c"
+  }
+}

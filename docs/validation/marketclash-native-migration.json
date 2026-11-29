@@ -1,0 +1,515 @@
+{
+  "verified_pacific": "2026-11-29T09:14:30.818372-08:00",
+  "upstream_commit": "f0694c64ecf6abfca2bc867bad2de9333fef5be8",
+  "migration_source_commit": "d4421e5731039354cf42ea840aed0d8e4dea86c3",
+  "engine_migration_commit": "40a5461",
+  "market_tests": {
+    "tests": 88,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "workspace_tests": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "native_docker_tests": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "replay": {
+    "cases": 42,
+    "steps_per_case": 1000,
+    "full_logs_match": true,
+    "expected_file": "tests/fixtures/marketclash/expected.json"
+  },
+  "docker_image": "codeclash/marketclash:native-migration-test-20261129",
+  "docker_image_id": "sha256:d53bad2f7ea20ec5c02b312b33ab9e187b8d18cf6db8f37530a17c42afaeb6a3",
+  "native_development_phases": 16,
+  "model_api_calls": 0,
+  "test_containers_remaining_after_checks": 0,
+  "upstream_modifications": {
+    "codeclash/arenas/__init__.py": {
+      "added_lines": 2,
+      "deleted_lines": 0
+    }
+  },
+  "native_cases": [
+    {
+      "market": "v2",
+      "model_api_calls": 0,
+      "containers": {
+        "p0": "19fbfd7e912604aa191425be07bbd098d87bdfcba479693a50e58d42e3301d99",
+        "p1": "7bf281646d0a387865119dcd9bae5642c9b6cec52a214bc16c82c07c7acbc264",
+        "p2": "b471a056eeaf223d574ae84d115c69affc453d24b35fdc09c0ffd1cef50d20c9",
+        "p3": "de38d696cd989a676b4fd020b848763734c6304978a6ba5c9f56433a3790593c"
+      },
+      "receipts": {
+        "p0": [
+          {
+            "actor": "p0",
+            "round": 1,
+            "hostname": "19fbfd7e9126",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": false
+          },
+          {
+            "actor": "p0",
+            "round": 2,
+            "hostname": "19fbfd7e9126",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ],
+        "p2": [
+          {
+            "actor": "p2",
+            "round": 1,
+            "hostname": "b471a056eeaf",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": false
+          },
+          {
+            "actor": "p2",
+            "round": 2,
+            "hostname": "b471a056eeaf",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ],
+        "p1": [
+          {
+            "actor": "p1",
+            "round": 1,
+            "hostname": "7bf281646d0a",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": false
+          },
+          {
+            "actor": "p1",
+            "round": 2,
+            "hostname": "7bf281646d0a",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ],
+        "p3": [
+          {
+            "actor": "p3",
+            "round": 1,
+            "hostname": "de38d696cd98",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": true
+          },
+          {
+            "actor": "p3",
+            "round": 2,
+            "hostname": "de38d696cd98",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ]
+      },
+      "round_stats": {
+        "0": {
+          "round_num": 0,
+          "winner": "Tie",
+          "details": [
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 9, \"mean_abs_final_position\": 2.0, \"mean_max_drawdown\": 0.18, \"mean_pnl\": 0.38, \"orders\": 12, \"player\": \"p0\", \"rejected\": 0, \"sharpe\": 1.583, \"skipped_steps\": 0, \"std_pnl\": 0.24, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 12}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 13, \"mean_abs_final_position\": 1.5, \"mean_max_drawdown\": 0.17, \"mean_pnl\": 0.25, \"orders\": 12, \"player\": \"p1\", \"rejected\": 0, \"sharpe\": 1.19, \"skipped_steps\": 0, \"std_pnl\": 0.21, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 15}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": 4.0, \"mean_max_drawdown\": 0.3, \"mean_pnl\": 0.38, \"orders\": 12, \"player\": \"p2\", \"rejected\": 0, \"sharpe\": 0.864, \"skipped_steps\": 0, \"std_pnl\": 0.44, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 16}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 9, \"mean_abs_final_position\": 1.5, \"mean_max_drawdown\": 0.15, \"mean_pnl\": 0.35, \"orders\": 12, \"player\": \"p3\", \"rejected\": 0, \"sharpe\": 1.667, \"skipped_steps\": 0, \"std_pnl\": 0.21, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 15}"
+          ],
+          "scores": {
+            "p3": 0.35,
+            "p1": 0.25,
+            "p2": 0.38,
+            "p0": 0.38
+          },
+          "player_stats": {
+            "p2": {
+              "name": "p2",
+              "invalid_reason": "",
+              "score": 0.38,
+              "valid_submit": true
+            },
+            "p1": {
+              "name": "p1",
+              "invalid_reason": "",
+              "score": 0.25,
+              "valid_submit": true
+            },
+            "p0": {
+              "name": "p0",
+              "invalid_reason": "",
+              "score": 0.38,
+              "valid_submit": true
+            },
+            "p3": {
+              "name": "p3",
+              "invalid_reason": "",
+              "score": 0.35,
+              "valid_submit": true
+            }
+          }
+        },
+        "1": {
+          "round_num": 1,
+          "winner": "p1",
+          "details": [
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": 5.0, \"mean_max_drawdown\": 0.78, \"mean_pnl\": -0.43, \"orders\": 12, \"player\": \"p0\", \"rejected\": 0, \"sharpe\": -0.41, \"skipped_steps\": 0, \"std_pnl\": 1.05, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": 5.0, \"mean_max_drawdown\": 0.72, \"mean_pnl\": -0.38, \"orders\": 12, \"player\": \"p1\", \"rejected\": 0, \"sharpe\": -0.342, \"skipped_steps\": 0, \"std_pnl\": 1.09, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": 5.5, \"mean_max_drawdown\": 0.92, \"mean_pnl\": -0.47, \"orders\": 12, \"player\": \"p2\", \"rejected\": 0, \"sharpe\": -0.427, \"skipped_steps\": 0, \"std_pnl\": 1.1, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 11}"
+          ],
+          "scores": {
+            "p3": 0.0,
+            "p1": -0.38,
+            "p2": -0.47,
+            "p0": -0.43
+          },
+          "player_stats": {
+            "p3": {
+              "name": "p3",
+              "invalid_reason": "Python syntax error in `trader.py`:\n  File \"trader.py\", line 1\n    def on_step(:\n                ^\nSyntaxError: invalid syntax\n",
+              "score": 0.0,
+              "valid_submit": false
+            },
+            "p0": {
+              "name": "p0",
+              "invalid_reason": "",
+              "score": -0.43,
+              "valid_submit": true
+            },
+            "p1": {
+              "name": "p1",
+              "invalid_reason": "",
+              "score": -0.38,
+              "valid_submit": true
+            },
+            "p2": {
+              "name": "p2",
+              "invalid_reason": "",
+              "score": -0.47,
+              "valid_submit": true
+            }
+          }
+        },
+        "2": {
+          "round_num": 2,
+          "winner": "p0",
+          "details": [
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": 5.5, \"mean_max_drawdown\": 0.38, \"mean_pnl\": -0.07, \"orders\": 12, \"player\": \"p0\", \"rejected\": 0, \"sharpe\": -5.0, \"skipped_steps\": 0, \"std_pnl\": 0.01, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 11}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": 5.0, \"mean_max_drawdown\": 0.34, \"mean_pnl\": -0.2, \"orders\": 12, \"player\": \"p1\", \"rejected\": 0, \"sharpe\": -4.333, \"skipped_steps\": 0, \"std_pnl\": 0.04, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": 5.5, \"mean_max_drawdown\": 0.38, \"mean_pnl\": -0.09, \"orders\": 12, \"player\": \"p2\", \"rejected\": 0, \"sharpe\": -4.5, \"skipped_steps\": 0, \"std_pnl\": 0.02, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 11}",
+            "{\"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": 5.5, \"mean_max_drawdown\": 0.38, \"mean_pnl\": -0.13, \"orders\": 12, \"player\": \"p3\", \"rejected\": 0, \"sharpe\": -13.0, \"skipped_steps\": 0, \"std_pnl\": 0.01, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 11}"
+          ],
+          "scores": {
+            "p3": -0.13,
+            "p1": -0.2,
+            "p2": -0.09,
+            "p0": -0.07
+          },
+          "player_stats": {
+            "p0": {
+              "name": "p0",
+              "invalid_reason": "",
+              "score": -0.07,
+              "valid_submit": true
+            },
+            "p2": {
+              "name": "p2",
+              "invalid_reason": "",
+              "score": -0.09,
+              "valid_submit": true
+            },
+            "p1": {
+              "name": "p1",
+              "invalid_reason": "",
+              "score": -0.2,
+              "valid_submit": true
+            },
+            "p3": {
+              "name": "p3",
+              "invalid_reason": "",
+              "score": -0.13,
+              "valid_submit": true
+            }
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "market": "multi-s5-v2",
+      "model_api_calls": 0,
+      "containers": {
+        "p0": "3acadea4daf9520c3f10b9f7978611651a939b80a32a7b909376f752cc2336f8",
+        "p1": "c8d895467ce1bb701d423df497b3f3199d3115f0d6997e258871948b37168e3a",
+        "p2": "b8c9f168850d812d2e052f3285e70aa31b5c8f358535d4a4a8d74edd5cbfbcaf",
+        "p3": "1a63e1966eaf057a49858f62cfd0b4364d62fb91ca68bcecd20a70c5960e361c"
+      },
+      "receipts": {
+        "p0": [
+          {
+            "actor": "p0",
+            "round": 1,
+            "hostname": "3acadea4daf9",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": false
+          },
+          {
+            "actor": "p0",
+            "round": 2,
+            "hostname": "3acadea4daf9",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ],
+        "p3": [
+          {
+            "actor": "p3",
+            "round": 1,
+            "hostname": "1a63e1966eaf",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": true
+          },
+          {
+            "actor": "p3",
+            "round": 2,
+            "hostname": "1a63e1966eaf",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ],
+        "p1": [
+          {
+            "actor": "p1",
+            "round": 1,
+            "hostname": "c8d895467ce1",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": false
+          },
+          {
+            "actor": "p1",
+            "round": 2,
+            "hostname": "c8d895467ce1",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ],
+        "p2": [
+          {
+            "actor": "p2",
+            "round": 1,
+            "hostname": "b8c9f168850d",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": false,
+            "outside_workspace_persisted": false,
+            "deliberate_invalid_submission": false
+          },
+          {
+            "actor": "p2",
+            "round": 2,
+            "hostname": "b8c9f168850d",
+            "local_decisions": 12,
+            "local_test_passed": true,
+            "previous_feedback_read": true,
+            "own_history_read": true,
+            "outside_workspace_persisted": true,
+            "deliberate_invalid_submission": false
+          }
+        ]
+      },
+      "round_stats": {
+        "0": {
+          "round_num": 0,
+          "winner": "Tie",
+          "details": [
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 0, \"mean_abs_final_position\": {\"A\": 0.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.0, \"mean_pnl\": 0.0, \"orders\": 0, \"player\": \"p0\", \"rejected\": 0, \"sharpe\": 0.0, \"skipped_steps\": 0, \"std_pnl\": 0.0, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 0}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 0, \"mean_abs_final_position\": {\"A\": 0.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.0, \"mean_pnl\": 0.0, \"orders\": 0, \"player\": \"p1\", \"rejected\": 0, \"sharpe\": 0.0, \"skipped_steps\": 0, \"std_pnl\": 0.0, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 0}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 0, \"mean_abs_final_position\": {\"A\": 0.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.0, \"mean_pnl\": 0.0, \"orders\": 0, \"player\": \"p2\", \"rejected\": 0, \"sharpe\": 0.0, \"skipped_steps\": 0, \"std_pnl\": 0.0, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 0}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 0, \"mean_abs_final_position\": {\"A\": 0.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.0, \"mean_pnl\": 0.0, \"orders\": 0, \"player\": \"p3\", \"rejected\": 0, \"sharpe\": 0.0, \"skipped_steps\": 0, \"std_pnl\": 0.0, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 0}"
+          ],
+          "scores": {
+            "p3": 0.0,
+            "p1": 0.0,
+            "p2": 0.0,
+            "p0": 0.0
+          },
+          "player_stats": {
+            "p2": {
+              "name": "p2",
+              "invalid_reason": "",
+              "score": 0.0,
+              "valid_submit": true
+            },
+            "p3": {
+              "name": "p3",
+              "invalid_reason": "",
+              "score": 0.0,
+              "valid_submit": true
+            },
+            "p0": {
+              "name": "p0",
+              "invalid_reason": "",
+              "score": 0.0,
+              "valid_submit": true
+            },
+            "p1": {
+              "name": "p1",
+              "invalid_reason": "",
+              "score": 0.0,
+              "valid_submit": true
+            }
+          }
+        },
+        "1": {
+          "round_num": 1,
+          "winner": "p1",
+          "details": [
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": {\"A\": 5.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.38, \"mean_pnl\": -0.36, \"orders\": 12, \"player\": \"p0\", \"rejected\": 0, \"sharpe\": -1.058, \"skipped_steps\": 0, \"std_pnl\": 0.34, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": {\"A\": 5.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.4, \"mean_pnl\": -0.3, \"orders\": 12, \"player\": \"p1\", \"rejected\": 0, \"sharpe\": -0.857, \"skipped_steps\": 0, \"std_pnl\": 0.35, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": {\"A\": 5.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.4, \"mean_pnl\": -0.39, \"orders\": 12, \"player\": \"p2\", \"rejected\": 0, \"sharpe\": -1.4, \"skipped_steps\": 0, \"std_pnl\": 0.28, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}"
+          ],
+          "scores": {
+            "p1": -0.3,
+            "p3": 0.0,
+            "p0": -0.36,
+            "p2": -0.39
+          },
+          "player_stats": {
+            "p1": {
+              "name": "p1",
+              "invalid_reason": "",
+              "score": -0.3,
+              "valid_submit": true
+            },
+            "p0": {
+              "name": "p0",
+              "invalid_reason": "",
+              "score": -0.36,
+              "valid_submit": true
+            },
+            "p3": {
+              "name": "p3",
+              "invalid_reason": "Python syntax error in `trader.py`:\n  File \"trader.py\", line 1\n    def on_step(:\n                ^\nSyntaxError: invalid syntax\n",
+              "score": 0.0,
+              "valid_submit": false
+            },
+            "p2": {
+              "name": "p2",
+              "invalid_reason": "",
+              "score": -0.39,
+              "valid_submit": true
+            }
+          }
+        },
+        "2": {
+          "round_num": 2,
+          "winner": "p3",
+          "details": [
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": {\"A\": 5.5, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.89, \"mean_pnl\": -0.11, \"orders\": 12, \"player\": \"p0\", \"rejected\": 0, \"sharpe\": -1.833, \"skipped_steps\": 0, \"std_pnl\": 0.06, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 11}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 11, \"mean_abs_final_position\": {\"A\": 5.5, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.89, \"mean_pnl\": -0.09, \"orders\": 12, \"player\": \"p1\", \"rejected\": 0, \"sharpe\": -1.0, \"skipped_steps\": 0, \"std_pnl\": 0.09, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 11}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": {\"A\": 5.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.47, \"mean_pnl\": 0.22, \"orders\": 12, \"player\": \"p2\", \"rejected\": 0, \"sharpe\": 0.786, \"skipped_steps\": 0, \"std_pnl\": 0.28, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}",
+            "{\"conversion_fees\": 0.0, \"conversions\": 0, \"days_disabled\": 0, \"decisions\": 80, \"errors\": 0, \"fills\": 10, \"mean_abs_final_position\": {\"A\": 5.0, \"B\": 0.0, \"C1\": 0.0, \"C2\": 0.0, \"C3\": 0.0}, \"mean_max_drawdown\": 0.47, \"mean_pnl\": 0.24, \"orders\": 12, \"player\": \"p3\", \"rejected\": 0, \"sharpe\": 1.043, \"skipped_steps\": 0, \"std_pnl\": 0.23, \"stp_intercepts\": 0, \"timeouts\": 0, \"volume\": 10}"
+          ],
+          "scores": {
+            "p3": 0.24,
+            "p1": -0.09,
+            "p2": 0.22,
+            "p0": -0.11
+          },
+          "player_stats": {
+            "p0": {
+              "name": "p0",
+              "invalid_reason": "",
+              "score": -0.11,
+              "valid_submit": true
+            },
+            "p3": {
+              "name": "p3",
+              "invalid_reason": "",
+              "score": 0.24,
+              "valid_submit": true
+            },
+            "p1": {
+              "name": "p1",
+              "invalid_reason": "",
+              "score": -0.09,
+              "valid_submit": true
+            },
+            "p2": {
+              "name": "p2",
+              "invalid_reason": "",
+              "score": 0.22,
+              "valid_submit": true
+            }
+          }
+        }
+      },
+      "passed": true
+    }
+  ]
+}

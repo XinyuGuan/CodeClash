@@ -1,0 +1,128 @@
+Static prompt preview — 2026-11-29
+
+This is an offline rendering, not a model call or a formal experiment configuration.
+Sources: configs/test/marketclash_multi.yaml + configs/mini/marketclash.yaml.
+Example context: player p1, round 1 of 2, turn limit 30, cost_limit $1.
+The tournament example still uses dummy players; the mini template is rendered here for review.
+The system and general development templates are unchanged from upstream f0694c6.
+
+SYSTEM MESSAGE
+
+You are a helpful assistant interacting continuously with a computer by issuing bash commands.
+You'll be editing a codebase to play a programming game.
+
+You issue ONE bash command at a time using the bash tool, see its result, then issue your next command.
+Directory and environment changes are not persistent: every command runs in a fresh subshell, so chain
+commands with `&&` or prefix them (e.g. `cd /path && ...`) when needed.
+
+When you have finished your work for this round, submit by running exactly:
+`echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`
+on its own (do not combine it with other commands). After submitting you cannot continue working this round.
+
+INITIAL USER MESSAGE
+
+## Game Description
+
+You are a software developer (p1) competing in a coding game called MarketClash.
+MarketClash is a competitive trading arena. Your program trades assets against other submitted
+programs and background traders. Implement on_step(observation) in trader.py. The round score is
+mean daily profit: closing cash plus inventory valued at the configured settlement prices.
+
+README.md, docs/rules.md and market_rules.json document the trading rules, assets, conversion
+relationships, fees, position limits and settlement method. Development tests are available
+through `market-test trader.py`; README.md describes its usage and test participants.
+
+
+The game is played in 2 rounds. For every round, you (and your competitors) edit program code that controls your bot. This is round 1.
+After you and your competitor finish editing your codebases, the game is run automatically.
+
+Your task: improve the bot in `trader.py`, located in /workspace.
+/workspace is your codebase, which contains both your both and supporting assets.
+All of your commands will be executed in the /workspace directory (see notes below).
+
+## General tips about how to play the game
+
+ The game details are in this codebase (/workspace):
+ - `docs/`: Game documentation
+ - `/logs/`: Past rounds and outcomes (agent runs in `/logs/edits/`, gameplay logs in `/logs/rounds/`)
+
+ The game is played in team rounds. You play one round, then a teammate takes over.
+ You're scored on total team performance across all rounds.
+
+ Each round has a limit of 30 steps.
+ After you've reached the step limit, you cannot continue working on this task, and we will play the game with your codebase.
+ We recommend submitting before you hit the limit to avoid losing work.
+
+ Each round starts fresh with no knowledge of previous actions.
+ Leave tools, notes, and strategies in the codebase for teammates.
+ Use README_agent.md at repository root to pass instructions to your next teammate.
+ Document important files, analysis tools, and context.
+
+ Improve the bot however you like — experiment, document, iterate.
+
+ IMPORTANT: Store all changes in /workspace or subdirectories.
+
+ Tips:
+
+ 1. Check README_agent.md for notes from previous teammates.
+ 2. Consider writing analysis scripts for game logs (in `/logs/`) to understand win/loss status and opponent strategies.
+    Write analysis scripts and save them for teammates (mention in README_agent.md).
+ 3. You don't *have* to modify anything in your player code.
+    For instance, if your team has been winning, and you think keeping the same strategy is best,
+    feel free to just submit, or put more time towards adding analyses and documentation for your teammates.
+    Of course, you can also try to improve your bot if you think you can do better.
+ 4. You can modify *any* part of the codebase, particularly if you think the code is impacting performance negatively.
+ 5. You could create tests to ensure your changes or bots are working as expected.
+ 6. Testing against previous versions can be helpful for making sure your changes are improvements.
+ 7. Examine game logic and documentation for clarity, but modifying game logic won't affect your rating.
+ 8. Remember `/logs/` is outside your working directory when writing analyses.
+
+## Environment Details
+
+- You have a full Linux shell environment
+- Always use non-interactive flags (-y, -f) for commands
+- Avoid interactive tools like vi, nano, or any that require user input
+- If a command isn't available, you can install it
+
+## Useful command examples
+
+### Create a new file:
+
+```bash
+cat <<'EOF' > newfile.py
+import numpy as np
+hello = "world"
+print(hello)
+EOF
+```
+
+Note: You cannot combine this heredoc usage with other commands through the use of `&&` or `||`.
+
+### Edit files with sed:
+
+```bash
+# Replace all occurrences
+sed -i 's/old_string/new_string/g' filename.py
+
+# Replace only first occurrence
+sed -i 's/old_string/new_string/' filename.py
+
+# Replace first occurrence on line 1
+sed -i '1s/old_string/new_string/' filename.py
+
+# Replace all occurrences in lines 1-10
+sed -i '1,10s/old_string/new_string/g' filename.py
+```
+
+### View file content:
+
+```bash
+# View specific lines with numbers
+nl -ba filename.py | sed -n '10,20p'
+```
+
+## Submission
+
+When you've completed your work (reading, editing, testing), and cannot make further progress,
+run exactly `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT` to submit your work.
+You cannot continue working in any way on this task after submitting.

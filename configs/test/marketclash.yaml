@@ -1,5 +1,6 @@
 tournament:
   rounds: 2
+  transparent: false
 game:
   name: MarketClash
   sims_per_round: 3
@@ -13,7 +14,22 @@ players:
 - agent: dummy
   name: p3
 prompts:
-  game_description: '{{arena_description}}
+  game_description: 'You are a software developer ({{player_id}}) competing in a coding
+    game called MarketClash.
 
-    You are {{player_id}}. Edit trader.py in {{working_dir}}. This is development
-    round {{round}} of {{rounds}}.'
+    {{arena_description}}
+
+
+    The game is played in {{rounds}} rounds. For every round, you (and your competitors)
+    edit program code that controls your bot. This is round {{round}}.
+
+    After you and your competitor finish editing your codebases, the game is run automatically.
+
+
+    Your task: improve the bot in `trader.py`, located in {{working_dir}}.
+
+    {{working_dir}} is your codebase, which contains both your both and supporting
+    assets.
+
+    All of your commands will be executed in the {{working_dir}} directory (see notes
+    below).'

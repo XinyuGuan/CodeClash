@@ -38,6 +38,16 @@ def rules_for(arena):
     )
 
 
+DESCRIPTION = """MarketClash is a competitive trading arena. Your program trades assets against other submitted
+programs and background traders. Implement on_step(observation) in trader.py. The round score is
+mean daily profit: closing cash plus inventory valued at the configured settlement prices.
+
+README.md, docs/rules.md and market_rules.json document the trading rules, assets, conversion
+relationships, fees, position limits and settlement method. Development tests are available
+through `market-test trader.py`; README.md describes its usage and test participants.
+"""
+
+
 def rules_text(rules):
     return """# MarketClash public trading workspace
 
@@ -78,9 +88,8 @@ Run `market-test trader.py --sims 2 --output local-test`. The service tests your
 background traders in the configured market, with fresh development days. This does not include
 the other coding agents' programs; formal rounds include their submissions. Helpers are copied
 with your program. Python module state resets each day; workspace files persist within a test/match.
-Trading processes are isolated from the market engine. You may study the returned observations,
-trades, fills, scores and your program's print/debug output and estimate market behavior.
-Exact generation parameters are server-side.
+Trading processes are isolated from the market engine. Test feedback includes public observations,
+trades, fills, scores and your program's print/debug output. Exact generation parameters are server-side.
 
 ## Settlement and feedback
 

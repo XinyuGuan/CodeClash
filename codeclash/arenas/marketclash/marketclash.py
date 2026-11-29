@@ -171,9 +171,9 @@ fundamental value at the close. The round score is your mean daily PnL. See READ
         super().__init__(config, **kwargs)
         self._metadata["information_mode"] = mode
         if mode == "market":
-            from codeclash.arenas.marketclash.public.workspace import rules_for, rules_text
+            from codeclash.arenas.marketclash.public.workspace import DESCRIPTION
 
-            self.description = rules_text(rules_for(self))
+            self.description = DESCRIPTION
 
     def _game_arg(self, key: str):
         return getattr(self, "game_config", {}).get(key, self.default_args[key])

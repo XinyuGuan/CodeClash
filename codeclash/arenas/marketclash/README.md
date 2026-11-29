@@ -68,6 +68,28 @@ the local simulator, full configuration and round logs. Historical multi-v1
 requires this mode and its frozen image. The public mode uses private codebases
 (`tournament.transparent: false`).
 
+### Native prompt and budget configuration
+
+Use the upstream `codeclash.utils.generate_confs.prompt_game_desc` wrapper with the
+arena's short description. The full trading rules remain in workspace documentation;
+the prompt does not prescribe a trading strategy or an edit/test sequence. The
+upstream system and general development prompts are unchanged. MarketClash's sample
+configs explicitly set `tournament.transparent: false`.
+An [offline rendered prompt preview](../../../docs/validation/marketclash-prompt-preview.txt)
+shows the exact system and initial user messages for the documented example context.
+
+For model players, include `mini/marketclash.yaml` as their agent configuration. It
+inherits `mini/default.yaml` and sets the paper's 30-turn / $1-per-agent-per-round
+limits. An explicitly selected budget-grid condition may override `step_limit`.
+This is a configuration include, not a new training runner. It does not add model
+sampling settings, output limits or cumulative spending caps. These changes do not
+resolve the separately identified large-terminal-output issue.
+
+The sample tournaments still use dummy players and small simulation counts. They
+are not the 200-trajectory experiment configuration. CodeClash does not specify a
+universal simulation count for every arena; formal MarketClash scoring must be
+configured separately. No paid training is started by preparing these files.
+
 ### Verification
 
 ```bash

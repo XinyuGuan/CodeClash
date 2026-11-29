@@ -1,0 +1,6 @@
+# Upstream mini-SWE-agent 2.x prompts with the paper's per-round limits.
+# Round/turn grid conditions may override step_limit explicitly.
+# Source: CodeClash Appendix C.1; default.yaml remains unchanged.
+<<: !include mini/default.yaml
+step_limit: 30
+cost_limit: 1.0

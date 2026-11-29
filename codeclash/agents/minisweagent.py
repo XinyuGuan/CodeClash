@@ -3,6 +3,7 @@ import os
 import traceback
 from collections.abc import Callable
 
+import yaml
 from minisweagent.agents.default import AgentConfig, DefaultAgent
 from minisweagent.environments.docker import DockerEnvironment
 from minisweagent.models import Model, get_model
@@ -49,7 +50,8 @@ class MiniSWEAgent(Player):
         super().__init__(config, environment=environment, game_context=game_context)
 
     def run(self):
-        model = get_model(config=self.config["config"]["model"])
+        model_defaults = yaml.safe_load((REPO_DIR / "configs/mini/model_defaults.yaml").read_text())
+        model = get_model(config=model_defaults | self.config["config"]["model"])
         self.agent = ClashAgent(
             model=model,
             env=self.environment,

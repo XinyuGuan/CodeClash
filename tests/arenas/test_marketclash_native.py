@@ -27,6 +27,15 @@ def test_shared_native_code_matches_upstream():
     manifest = json.loads((FIXTURES / "native-upstream.json").read_text())
     for name, expected in manifest["files"].items():
         source = (REPO_DIR / name).read_bytes()
+        if name == "codeclash/agents/minisweagent.py":
+            extension = (
+                b'        model_defaults = yaml.safe_load((REPO_DIR / "configs/mini/model_defaults.yaml").read_text())\n'
+                b'        model = get_model(config=model_defaults | self.config["config"]["model"])\n'
+            )
+            assert extension in source and b"import yaml\n" in source
+            source = source.replace(b"import yaml\n", b"").replace(
+                extension, b'        model = get_model(config=self.config["config"]["model"])\n'
+            )
         if name == "codeclash/tournaments/pvp.py":
             source = source.replace(b"self.game.feedback_dir(round_num - 1, agent.name)",
                                     b'self.game.log_local / "rounds" / str(round_num - 1)')

@@ -31,10 +31,12 @@ The implementation has three responsibilities:
 | MarketClash | Public workspaces, local tests, isolated trading execution and per-player feedback |
 | Existing runtime | Market generation, matching, background traders, conversion, valuation and full raw results |
 
-The only shared CodeClash extension is `CodeArena.feedback_dir(round_num, player_name)`,
+The market-specific shared extension is `CodeArena.feedback_dir(round_num, player_name)`,
 used by PvP when delivering feedback. Its default returns the original round
 directory, so other arenas keep their existing behavior. MarketClash constructs
-a public directory from explicitly selected fields.
+a public directory from explicitly selected fields. Separately, `MiniSWEAgent`
+loads the upstream mini-SWE-agent observation template as a model default, restoring
+terminal-output truncation for both PvP and ladder players (see below).
 
 ### Information contract
 
@@ -82,8 +84,20 @@ For model players, include `mini/marketclash.yaml` as their agent configuration.
 inherits `mini/default.yaml` and sets the paper's 30-turn / $1-per-agent-per-round
 limits. An explicitly selected budget-grid condition may override `step_limit`.
 This is a configuration include, not a new training runner. It does not add model
-sampling settings, output limits or cumulative spending caps. These changes do not
-resolve the separately identified large-terminal-output issue.
+sampling settings, generation-token limits or cumulative spending caps.
+
+`MiniSWEAgent.run()` loads `configs/mini/model_defaults.yaml` before constructing a
+model; explicit per-model settings take precedence. This file contains exactly the
+observation template shipped with mini-SWE-agent 2.4.2: outputs of at least 10,000
+characters expose the first and last 5,000 characters with an elision count and a
+warning. The full output remains in `extra.raw_output` in the saved trajectory;
+model adapters strip `extra` when preparing API messages. System/initial prompts,
+turn and cost limits, submission handling, and exception handling are unchanged.
+This limits individual observations, not the accumulated conversation. The
+[issue draft](../../../docs/issues/mini-v2-output-truncation.md) and
+`tests/test_mini_observations.py` document the reproduction and regression checks.
+The [verification record](../../../docs/validation/mini-output-truncation.json) records
+51 passing offline checks and two passing real-Docker native PvP cases, with zero model API calls.
 
 The sample tournaments still use dummy players and small simulation counts. They
 are not the 200-trajectory experiment configuration. CodeClash does not specify a
@@ -146,11 +160,12 @@ In `information_mode: full`, the arena supplies the runtime, matching market
 parameters, `README.md`, `docs/rules.md` and the appropriate starter `trader.py`,
 with all arena round logs. This is the preserved first-stage migration baseline.
 
-`Player`, `MiniSWEAgent`, environment/network helpers, the default agent prompt
-and the dependency lock remain byte-identical to upstream `f0694c6`. The native
-protection test checks the original hashes after removing only the four-line
-feedback hook and its one-line PvP call-site change. Arena registration remains
-the original two-line addition.
+`Player`, environment/network helpers, the default agent prompt and dependency
+lock remain byte-identical to upstream `f0694c6`. `MiniSWEAgent` has one additional
+import and a model-defaults merge at model creation; its development loop and
+exception handling are unchanged. The native protection test checks the original
+hashes after removing that exact adjustment, the four-line feedback hook, and its
+one-line PvP call-site change. Arena registration remains the two-line addition.
 
 ### Offline Docker verification
 

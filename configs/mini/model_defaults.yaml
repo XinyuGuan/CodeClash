@@ -1,0 +1,21 @@
+# The observation template from mini-SWE-agent 2.4.2 config/mini.yaml.
+# https://github.com/SWE-agent/mini-swe-agent/blob/v2.4.2/src/minisweagent/config/mini.yaml
+# Loaded by MiniSWEAgent; explicit per-model values take precedence.
+# Raw terminal output remains in trajectory messages' extra.raw_output.
+observation_template: |
+  {%- if output.output | length < 10000 -%}
+  {
+    "returncode": {{ output.returncode }},
+    "output": {{ output.output | tojson }}
+    {%- if output.exception_info %}, "exception_info": {{ output.exception_info | tojson }}{% endif %}
+  }
+  {%- else -%}
+  {
+    "returncode": {{ output.returncode }},
+    "output_head": {{ output.output[:5000] | tojson }},
+    "output_tail": {{ output.output[-5000:] | tojson }},
+    "elided_chars": {{ output.output | length - 10000 }},
+    "warning": "Output too long."
+    {%- if output.exception_info %}, "exception_info": {{ output.exception_info | tojson }}{% endif %}
+  }
+  {%- endif -%}

@@ -1,0 +1,52 @@
+{
+  "verified_date": "2026-11-29",
+  "base_commit": "84b0f62",
+  "mini_swe_agent": "2.4.2",
+  "model_api_calls": 0,
+  "issue_published": false,
+  "baseline_reproduced": {
+    "unpatched_native_run": {
+      "terminal_characters": 20000,
+      "retained_characters": 20000
+    },
+    "issue_snippet": {
+      "20000": 20000,
+      "9437184": 9437184
+    }
+  },
+  "template_source": "https://github.com/SWE-agent/mini-swe-agent/blob/v2.4.2/src/minisweagent/config/mini.yaml",
+  "template_exact_match": true,
+  "template_sha256": "bf5a29fe56e297588a40b3a8df70c8eb4d4664d205a930fa62e72560382b2916",
+  "offline_regression": {
+    "tests": 56,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "passed": 51,
+    "seconds": 5.283
+  },
+  "real_docker_native_pvp": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 2,
+    "seconds": 68.053
+  },
+  "coverage": [
+    "native MiniSWEAgent.run model construction",
+    "OpenRouter and LiteLLM API-message preparation",
+    "empty, short, 9999/10000/10001, 20000 and 9 MiB command output",
+    "full raw output preserved in saved trajectory but excluded from API messages",
+    "explicit model templates take precedence; caller config not mutated",
+    "Unicode, JSON escaping, return codes and command exceptions preserved",
+    "API/context errors propagate as failures, not successful submissions",
+    "existing agent budgets, native loop and persistent Docker development containers"
+  ],
+  "source_sha256": {
+    "codeclash/agents/minisweagent.py": "771e1e463794ae49dd988445af831029dc9e92196b37ac39cf9565c62d3598b4",
+    "configs/mini/model_defaults.yaml": "82e52edd9c0ed0f07c8ba271818fc87ba00f2965217b4fdcbbf7a1f0fd95eed1",
+    "tests/test_mini_observations.py": "cba2ce564d4f148b8f95520e57090083b87a4346da20bc9e5a4a8107cd048294",
+    "tests/arenas/test_marketclash_native.py": "449d52af21878cb3c067d73042fe718ee5e0ca21cd3a0888fb0075d0b46cceec"
+  }
+}

@@ -190,6 +190,10 @@ class CodeArena(ABC):
     def log_round(self, round_num: int) -> Path:
         return self.log_local / "rounds" / str(round_num)
 
+    def feedback_dir(self, round_num: int, player_name: str) -> Path:
+        """Agent-visible feedback; arenas may provide a player-specific view."""
+        return self.log_round(round_num)
+
     def get_environment(self, branch_name: str | None = None) -> DockerEnvironment:
         """Get docker container ID with the game code installed."""
         self.build_image()

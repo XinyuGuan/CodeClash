@@ -104,6 +104,7 @@ Each round simulates several trading days. A day's score is your PnL: cash plus 
 fundamental value at the close. The round score is your mean daily PnL. See README.md for the full rules.
 """
     default_args: dict = {
+        "information_mode": "market",  # public rules + host-side tests; full preserves the migration baseline
         "n_steps": 1000,
         "seed": None,  # tournament seed, never shown to agents; None draws a random one (logged host-side)
         "decision_timeout": 0.05,
@@ -126,10 +127,20 @@ fundamental value at the close. The round score is your mean daily PnL. See READ
 
     @property
     def image_name(self):
+        if self._game_arg("information_mode") == "market":
+            from codeclash.arenas.marketclash.public.service import image_tag
+
+            return image_tag()
         spec = self._multi_spec()
         return image_for_params(spec.params) if spec else super().image_name
 
     def build_image(self):
+        if self._game_arg("information_mode") == "market":
+            from codeclash.arenas.marketclash.public.service import build_image
+
+            with CodeArena._build_lock:
+                build_image()
+            return
         if self.image_name == LEGACY_MULTI_IMAGE:
             result = subprocess.run(["docker", "image", "inspect", LEGACY_MULTI_IMAGE], capture_output=True)
             if result.returncode:
@@ -146,16 +157,32 @@ fundamental value at the close. The round score is your mean daily PnL. See READ
         super().build_image()
 
     def __init__(self, config, **kwargs):
+        mode = config["game"].get("information_mode", "market")
+        if mode not in ("market", "full"):
+            raise ValueError("information_mode must be market or full")
+        if mode == "market" and config.get("tournament", {}).get("transparent", False):
+            raise ValueError("market information mode uses private codebases; transparent requires full mode")
         params = market_params(config["game"].get("market", "v2"), config["game"].get("market_params"))
         if "symbols" in params:
+            if mode == "market" and image_for_params(params) == LEGACY_MULTI_IMAGE:
+                raise ValueError("Historical multi-v1 requires information_mode=full and its frozen image")
             MarketSpec(params)
             self.description = (Path(__file__).parent / "runtime/multi/README.md").read_text()
         super().__init__(config, **kwargs)
+        self._metadata["information_mode"] = mode
+        if mode == "market":
+            from codeclash.arenas.marketclash.public.workspace import rules_for, rules_text
+
+            self.description = rules_text(rules_for(self))
 
     def _game_arg(self, key: str):
         return getattr(self, "game_config", {}).get(key, self.default_args[key])
 
     def get_environment(self, branch_name: str | None = None):
+        if self._game_arg("information_mode") == "market":
+            from codeclash.arenas.marketclash.public.workspace import create_environment
+
+            return create_environment(self, branch_name)
         environment = super().get_environment(branch_name)
         # The image ships the default market's parameters. Another market's are committed before any
         # agent turn, so agents test locally in the market they are scored in, and the file belongs to
@@ -176,6 +203,36 @@ fundamental value at the close. The round score is your mean daily PnL. See READ
         )
         assert_zero_exit_code(environment.execute(cmd), logger=self.logger)
         return environment
+
+    def feedback_dir(self, round_num: int, player_name: str) -> Path:
+        if self._game_arg("information_mode") == "full":
+            return super().feedback_dir(round_num, player_name)
+        from codeclash.arenas.marketclash.public.feedback import write_feedback
+        from codeclash.arenas.marketclash.public.workspace import rules_for
+
+        return write_feedback(
+            self.log_round(round_num),
+            self.log_local / "feedback" / str(round_num) / player_name,
+            player_name,
+            rules_for(self),
+        )
+
+    def copy_logs_from_env(self, round_num: int) -> None:
+        if self._game_arg("information_mode") == "full":
+            super().copy_logs_from_env(round_num)
+            return
+        import shutil
+
+        destination = self.log_round(round_num)
+        destination.mkdir(parents=True, exist_ok=True)
+        for path in self._pending_round_output.iterdir():
+            shutil.move(str(path), destination / path.name)
+        self._pending_round_output.rmdir()
+
+    def end(self, cleanup: bool = False):
+        if hasattr(self, "_public_service"):
+            self._public_service.close()
+        super().end(cleanup)
 
     def _get_tournament_seed(self) -> str:
         if self._tournament_seed is None:
@@ -227,6 +284,21 @@ fundamental value at the close. The round score is your mean daily PnL. See READ
         seed = round_seed(self._get_tournament_seed(), self._rounds_executed)
         self._rounds_executed += 1
         self.logger.info(f"Round seed: {seed}")
+        if self._game_arg("information_mode") == "market":
+            from codeclash.arenas.marketclash.public.service import execute
+            from codeclash.arenas.marketclash.public.workspace import execution_config
+
+            self._pending_round_output = self.log_local / "market-executions" / f"round-{self._rounds_executed}"
+            submissions = {a.name: (self.environment.container_id, f"/{a.name}", self.submission) for a in agents}
+            execute(
+                execution_config(self),
+                submissions,
+                self._pending_round_output,
+                seed=seed,
+                sims=self.game_config["sims_per_round"],
+                image=self.environment.config.image,
+            )
+            return
         assert_zero_exit_code(
             self.environment.execute(f"umask 077 && printf '%d' {seed} > {SEED_FILE}"), logger=self.logger
         )

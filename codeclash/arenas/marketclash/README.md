@@ -1,4 +1,93 @@
-# MarketClash migration
+# MarketClash native integration
+
+## Public market information (default)
+
+`game.information_mode: market` keeps the native CodeClash development loop and
+provides a market-owned test service. Developers retain their containers, Git
+history, conversations, helper files and normal submission validation.
+
+```bash
+codeclash run configs/test/marketclash_multi.yaml
+```
+
+Inside the developer workspace:
+
+```bash
+market-test trader.py --sims 2 --output local-test
+```
+
+The public workspace contains the starter, rules and `market_rules.json`. The
+service uses the same configured market as the formal rounds. Development tests
+run the submitted workspace against background traders, with separate development
+seeds; formal rounds include the native tournament participants. The CLI takes
+no private parameter overrides. All generated helper files are copied with the
+submission. Market rules, matching, conversion and valuation are unchanged.
+
+The implementation has three responsibilities:
+
+| Owner | Responsibility |
+| --- | --- |
+| Native CodeClash | Development rounds, models, persistent environments, history, validation and tournament scheduling |
+| MarketClash | Public workspaces, local tests, isolated trading execution and per-player feedback |
+| Existing runtime | Market generation, matching, background traders, conversion, valuation and full raw results |
+
+The only shared CodeClash extension is `CodeArena.feedback_dir(round_num, player_name)`,
+used by PvP when delivering feedback. Its default returns the original round
+directory, so other arenas keep their existing behavior. MarketClash constructs
+a public directory from explicitly selected fields.
+
+### Information contract
+
+Public: asset names, conversion baskets, fees, limits, step count, execution limits,
+settlement rule, public price/trade histories, own fills, closing account and
+program diagnostics. Competition scores and winner are explicitly disclosed as
+tournament feedback; other participants’ accounts and source code remain private.
+
+Private: generation parameters, exact background composition, internal paths,
+seeds and intraday latent values. The current fundamental settlement rule still
+reveals the terminal settlement marks and resulting own profit; this change does
+not replace that rule with a stock-market closing-price model. Learning market
+properties from observations and testing is permitted.
+
+The same feedback function serves development tests and formal rounds. Full
+results are retained outside the agent workspace. The service runs on the same
+host with local Docker; per-agent request directories keep tests working when
+CodeClash disables container networking. Only the public request directory is
+mounted into a developer container. Submitted programs execute in separate,
+network-isolated trading containers with no engine/configuration or Docker socket.
+The market process runs on the host. Trading-process module state resets daily;
+workspace files persist within the test/match. Developer containers persist across rounds.
+
+`development-tests/` preserves each test’s raw results and `rounds/` uses the native
+round archives. Feedback contains public market data, complete own fill histories
+and closing observations without recording every depth snapshot a second time.
+The temporary request/response copy is removed after the CLI retrieves its result.
+
+`game.information_mode: full` preserves the original migration behavior, including
+the local simulator, full configuration and round logs. Historical multi-v1
+requires this mode and its frozen image. The public mode uses private codebases
+(`tournament.transparent: false`).
+
+### Verification
+
+```bash
+PYTHONPATH=. python -m pytest tests/arenas/test_marketclash_public.py -q
+MARKETCLASH_NATIVE_DOCKER_TEST=1 PYTHONPATH=. python -m pytest tests/arenas/test_marketclash_public.py -q
+```
+
+Docker tests use deterministic model responses and no API calls. They exercise
+real native rounds in single-asset v2 and S5, concurrent development tests with
+network-disconnected developer containers, unchanged container identities, own
+history, helper imports, rejected/repaired submissions, information boundaries,
+and daily result equality against the original runner. An additional four-trader
+S5 case uses the original 0.05-second decision timeout.
+
+The complete market suite passed **106 tests** (including seven Docker cases and
+42 frozen replay cases). Both public native cases passed again after the final
+image/metadata adjustment. All checks used zero model API calls. See the
+[verification record](../../../docs/validation/marketclash-public-interface.json).
+
+## Frozen engine migration
 
 The market runtime, baseline policies and existing market configurations are copied
 from the frozen pre-migration source. Their SHA-256 hashes and the extracted test
@@ -31,15 +120,15 @@ codeclash run configs/test/marketclash_multi.yaml
 
 The supplied test configs use dummy players. Model runs should use normal CodeClash
 player configurations; this migration adds no training runner or paid experiment.
-The arena supplies the runtime, matching market parameters, `README.md`,
-`docs/rules.md` and the appropriate starter `trader.py`. All existing market
-parameters and arena round logs are supplied as before. Configurable information
-disclosure is outside these first two migration steps.
+In `information_mode: full`, the arena supplies the runtime, matching market
+parameters, `README.md`, `docs/rules.md` and the appropriate starter `trader.py`,
+with all arena round logs. This is the preserved first-stage migration baseline.
 
-`PvpTournament`, `Player`, `MiniSWEAgent`, `CodeArena`, environment/network helpers,
-the default agent prompt and the dependency lock remain byte-identical to upstream
-`f0694c6`. Their hashes are checked in `test_marketclash_native.py`. The only change
-to an existing upstream source file is the two-line arena registration.
+`Player`, `MiniSWEAgent`, environment/network helpers, the default agent prompt
+and the dependency lock remain byte-identical to upstream `f0694c6`. The native
+protection test checks the original hashes after removing only the four-line
+feedback hook and its one-line PvP call-site change. Arena registration remains
+the original two-line addition.
 
 ### Offline Docker verification
 

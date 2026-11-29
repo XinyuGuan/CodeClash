@@ -6,23 +6,14 @@ game:
   sims_per_round: 2
   n_steps: 100
   decision_timeout: 0.5
+  information_mode: market
 players:
 - agent: dummy
   name: p1
 - agent: dummy
   name: p2
 prompts:
-  game_description: 'You are {{player_id}}, a coding agent developing a multi-asset
-    trading program in MarketClash.
+  game_description: '{{arena_description}}
 
-    Edit trader.py to implement on_step(obs). Read README.md and market_params.json
-    for symbols,
-
-    conversion baskets, fixed fees, per-symbol position limits and the multi-asset
-    observation format.
-
-    Your score is mean daily PnL, including inventory at closing fundamental prices.
-
-    This is development round {{round}} of {{rounds}}. Improve your program in {{working_dir}}.
-
-    '
+    You are {{player_id}}. Edit trader.py in {{working_dir}}. This is development
+    round {{round}} of {{rounds}}.'

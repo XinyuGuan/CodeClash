@@ -28,7 +28,7 @@ def make_arena(game: dict | None = None) -> MarketClashArena:
     arena = MarketClashArena.__new__(MarketClashArena)
     arena.submission = "trader.py"
     arena.log_env = Path("/logs")
-    arena.config = {"game": {"name": "MarketClash", "sims_per_round": 3, **(game or {})}}
+    arena.config = {"game": {"name": "MarketClash", "information_mode": "full", "sims_per_round": 3, **(game or {})}}
     arena.environment = MockEnvironment()
     arena.logger = type("Logger", (), {"info": lambda self, msg: None, "error": lambda self, msg: None})()
     return arena

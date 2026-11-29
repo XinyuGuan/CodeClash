@@ -1,0 +1,57 @@
+{
+  "verified_date": "2026-11-29",
+  "base_commit": "19f2577",
+  "branch": "codex/marketclash-native-rebuild",
+  "market_suite": {
+    "tests": 106,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 204.946
+  },
+  "final_native_recheck": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 52.788
+  },
+  "model_api_calls": 0,
+  "market_runtime_unchanged": true,
+  "frozen_replay_cases": 42,
+  "shared_codeclash_changes": {
+    "codeclash/arenas/arena.py": "four-line feedback_dir default hook",
+    "codeclash/tournaments/pvp.py": "one feedback-source expression"
+  },
+  "coverage": [
+    "native full mode: four developers, two development rounds, v2 and S5",
+    "native market mode: two developers, two development rounds, v2 and S5",
+    "developer containers and history persist; invalid submission rejected and repaired",
+    "development tests work with disconnected container networking",
+    "test and competition feedback use the same per-player projection",
+    "private parameters/seeds/other accounts absent from public files and feedback",
+    "submitted programs cannot see market process/configuration or Docker socket",
+    "new and original execution: complete daily results identical on v2 and S5, two days each",
+    "four S5 traders complete 500 decisions each with zero errors/timeouts at 0.05 seconds",
+    "helpers, final-step fills, own closing accounts and diagnostics available"
+  ],
+  "source_sha256": {
+    "codeclash/arenas/arena.py": "d70758f7e35bdddd3e50b2c3cf5637bbe12415658e54b7bfd9bc7768b9c7d870",
+    "codeclash/arenas/marketclash/marketclash.py": "291d3376e70515e40412003444eeef55588272f143070236e04bc938ac5a24dd",
+    "codeclash/arenas/marketclash/public/Public.Dockerfile": "78777743458dfe1e925a4efe257af8fb796f2e31099b04d2442c1df02dea5597",
+    "codeclash/arenas/marketclash/public/__init__.py": "0c3ed216514cee0185a79e922df98cc6ea006386b587ec152457a20fad8b7ac2",
+    "codeclash/arenas/marketclash/public/driver.py": "e9d21fa2f2ddc18c4c6590e1f18c7a910d14095404a3a2ece6ce6c391599caca",
+    "codeclash/arenas/marketclash/public/execution.py": "24bdee2c2b5d71767b19a5b556ec61a2d83b20b6121e226a4fdf23755af7a37e",
+    "codeclash/arenas/marketclash/public/feedback.py": "709632f7658faff669c0f5f2d1f0900ac4d52c94507dfb79d24b68a5d3098e2f",
+    "codeclash/arenas/marketclash/public/market_test.py": "ec7b0db9f8d5ba4d8c00acdaccacebf4a172e31491b521bbde6f6e10445e7018",
+    "codeclash/arenas/marketclash/public/service.py": "9b8b9bcf109b582cd6739c9e97ff51bb1e5b776d9a7659bc728404b06a410e5f",
+    "codeclash/arenas/marketclash/public/worker.py": "fb0146093b213c48ca39e64f462ac21c336ce787b7a9c60cbf45ea4cf9fd0e04",
+    "codeclash/arenas/marketclash/public/workspace.py": "3cdac3c850e2372b9bc48664113376af07f2bb516aad391ff4f0bbc741306474",
+    "codeclash/tournaments/pvp.py": "61ee99687bcc3fcc0f5250959317f6da3b74d5354b1460bebceab74d88e1bdb3",
+    "configs/test/marketclash.yaml": "bcb79eb91abb4388edd0fb49841b96aee830790abd2aaab81dbc66b1e008401f",
+    "configs/test/marketclash_multi.yaml": "508c6cfc3917cd089c9f880d22d05e4248b116a3c9cac4827b5de46f664e012e",
+    "tests/arenas/test_marketclash_native.py": "40444ed044f3f49ff38ec001e6639fcbdd61907da3941bd5afb96974b7578bc4",
+    "tests/arenas/test_marketclash_public.py": "404f4abc75e25e87f2464c08f890fbe511f927da54700312118740c0663ec05c"
+  },
+  "test_containers_remaining": 0
+}

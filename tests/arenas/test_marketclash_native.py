@@ -26,7 +26,17 @@ FIXTURES = REPO_DIR / "tests/fixtures/marketclash"
 def test_shared_native_code_matches_upstream():
     manifest = json.loads((FIXTURES / "native-upstream.json").read_text())
     for name, expected in manifest["files"].items():
-        assert hashlib.sha256((REPO_DIR / name).read_bytes()).hexdigest() == expected, name
+        source = (REPO_DIR / name).read_bytes()
+        if name == "codeclash/tournaments/pvp.py":
+            source = source.replace(b"self.game.feedback_dir(round_num - 1, agent.name)",
+                                    b'self.game.log_local / "rounds" / str(round_num - 1)')
+        if name == "codeclash/arenas/arena.py":
+            extension = (b'    def feedback_dir(self, round_num: int, player_name: str) -> Path:\n'
+                         b'        """Agent-visible feedback; arenas may provide a player-specific view."""\n'
+                         b'        return self.log_round(round_num)\n\n')
+            assert extension in source
+            source = source.replace(extension, b"")
+        assert hashlib.sha256(source).hexdigest() == expected, name
 
 
 @pytest.fixture
@@ -81,7 +91,7 @@ def test_native_pvp_keeps_history_containers_and_validation(market, tmp_path, mo
         })
     config = {
         "tournament": {"rounds": 2, "transparent": False},
-        "game": {"name": "MarketClash", "market": market, "sims_per_round": 2,
+        "game": {"name": "MarketClash", "information_mode": "full", "market": market, "sims_per_round": 2,
                  "n_steps": 40, "seed": "native-integration-only", "decision_timeout": 0.5},
         "players": players,
         "prompts": {"game_description": "{{arena_description}}\nRound {{round}} of {{rounds}}."},

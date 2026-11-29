@@ -133,7 +133,7 @@ class PvpTournament(AbstractTournament):
             self.logger.info(f"Copying round {round_num - 1} log(s) to {agent.name}'s container...")
             copy_to_container(
                 agent.environment,
-                self.game.log_local / "rounds" / str(round_num - 1),
+                self.game.feedback_dir(round_num - 1, agent.name),
                 DIR_LOGS / "rounds" / str(round_num - 1),
             )
         self._compress_round_folder(round_num - 1)

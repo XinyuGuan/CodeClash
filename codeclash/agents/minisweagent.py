@@ -50,13 +50,19 @@ class MiniSWEAgent(Player):
         super().__init__(config, environment=environment, game_context=game_context)
 
     def run(self):
+        traj_path = (
+            self.game_context.log_local
+            / "players"
+            / self.name
+            / f"{self.name}_r{self.game_context.round}.traj.json"
+        )
         model_defaults = yaml.safe_load((REPO_DIR / "configs/mini/model_defaults.yaml").read_text())
         model = get_model(config=model_defaults | self.config["config"]["model"])
         self.agent = ClashAgent(
             model=model,
             env=self.environment,
             logger=self.logger,
-            **self.config["config"]["agent"],
+            **(self.config["config"]["agent"] | {"output_path": traj_path}),
         )
         # Disable the container's internet DURING the agent's editing turn so it can't look up
         # solutions online (setup fetch + post-round push happen outside run(), with net on).
@@ -83,12 +89,6 @@ class MiniSWEAgent(Player):
                     turn_on_internet(self.environment)
                 except Exception as e:
                     self.logger.error(f"Failed to restore internet after agent turn: {e}")
-            traj_path = (
-                self.game_context.log_local
-                / "players"
-                / self.name
-                / f"{self.name}_r{self.game_context.round}.traj.json"
-            )
             self.agent.save(traj_path)
             copy_to_container(
                 self.environment,

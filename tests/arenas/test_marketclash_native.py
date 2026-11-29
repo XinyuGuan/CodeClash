@@ -36,6 +36,20 @@ def test_shared_native_code_matches_upstream():
             source = source.replace(b"import yaml\n", b"").replace(
                 extension, b'        model = get_model(config=self.config["config"]["model"])\n'
             )
+            trajectory_assignment = (
+                b'        traj_path = (\n'
+                b'            self.game_context.log_local\n'
+                b'            / "players"\n'
+                b'            / self.name\n'
+                b'            / f"{self.name}_r{self.game_context.round}.traj.json"\n'
+                b'        )\n'
+            )
+            autosave = b'**(self.config["config"]["agent"] | {"output_path": traj_path})'
+            assert source.count(trajectory_assignment) == 1 and autosave in source
+            source = source.replace(trajectory_assignment, b"").replace(autosave, b'**self.config["config"]["agent"]')
+            original_assignment = b"".join(b"    " + line for line in trajectory_assignment.splitlines(keepends=True))
+            source = source.replace(b"            self.agent.save(traj_path)\n",
+                                    original_assignment + b"            self.agent.save(traj_path)\n")
         if name == "codeclash/tournaments/pvp.py":
             source = source.replace(b"self.game.feedback_dir(round_num - 1, agent.name)",
                                     b'self.game.log_local / "rounds" / str(round_num - 1)')

@@ -35,8 +35,8 @@ The market-specific shared extension is `CodeArena.feedback_dir(round_num, playe
 used by PvP when delivering feedback. Its default returns the original round
 directory, so other arenas keep their existing behavior. MarketClash constructs
 a public directory from explicitly selected fields. Separately, `MiniSWEAgent`
-loads the upstream mini-SWE-agent observation template as a model default, restoring
-terminal-output truncation for both PvP and ladder players (see below).
+loads mini-SWE-agent model templates, restores CodeClash's per-step budget reminder,
+and enables mini's per-step trajectory saving for PvP and ladder players (see below).
 
 ### Information contract
 
@@ -87,17 +87,34 @@ This is a configuration include, not a new training runner. It does not add mode
 sampling settings, generation-token limits or cumulative spending caps.
 
 `MiniSWEAgent.run()` loads `configs/mini/model_defaults.yaml` before constructing a
-model; explicit per-model settings take precedence. This file contains exactly the
-observation template shipped with mini-SWE-agent 2.4.2: outputs of at least 10,000
-characters expose the first and last 5,000 characters with an elision count and a
-warning. The full output remains in `extra.raw_output` in the saved trajectory;
-model adapters strip `extra` when preparing API messages. System/initial prompts,
-turn and cost limits, submission handling, and exception handling are unchanged.
+model; explicit per-model settings take precedence. It supplies mini-SWE-agent
+2.4.2's tool-call error recovery template verbatim. The observation template uses
+the same upstream output clipping, prefixed by CodeClash's pre-v2 `<limit_note>`:
+current model-call count, configured step limit, recorded spend and cost limit.
+The note is rendered when the agent's counters are available. It changes feedback,
+not the limits or cost-accounting implementation.
+
+Outputs of at least 10,000 characters expose the first and last 5,000 characters
+with an elision count and warning. The full output remains in `extra.raw_output`
+in the saved trajectory; model adapters strip `extra` when preparing API messages.
 This limits individual observations, not the accumulated conversation. The
 [issue draft](../../../docs/issues/mini-v2-output-truncation.md) and
-`tests/test_mini_observations.py` document the reproduction and regression checks.
-The [verification record](../../../docs/validation/mini-output-truncation.json) records
-51 passing offline checks and two passing real-Docker native PvP cases, with zero model API calls.
+`tests/test_mini_observations.py` document the original reproduction and checks.
+The [original verification record](../../../docs/validation/mini-output-truncation.json)
+refers to commit `5f6ef51` before the subsequent template additions.
+
+Each agent receives its existing `players/<name>/<name>_r<round>.traj.json` path as
+mini's `output_path`. Mini writes the structured conversation after each step;
+CodeClash still saves the final record and copies it into `/logs/edits/` at round
+end. This uses mini's existing save implementation; it does not restore or resume
+interrupted agent runs. File saving is not an atomic checkpoint guarantee.
+System/initial prompts, model sampling, budgets, submission and exception handling,
+and persistent developer containers remain unchanged.
+
+The [follow-up verification record](../../../docs/validation/mini-native-defaults.json)
+and `tests/test_mini_defaults.py` cover error recovery, live trajectory files,
+player/round separation, budget notes, explicit template overrides and native exits.
+All verification uses offline model responses and makes no paid API calls.
 
 The sample tournaments still use dummy players and small simulation counts. They
 are not the 200-trajectory experiment configuration. CodeClash does not specify a

@@ -93,7 +93,7 @@ def test_native_creation_clips_observation_but_saves_raw_output(tmp_path, monkey
     player, record, content = run_player(tmp_path, monkeypatch, model_class, text)
     # Fail compactly on the old unbounded template, without printing megabytes.
     assert content.count("M") == 0
-    body = json.loads(content)
+    body = json.loads(content.partition("</limit_note>")[2])
     assert body["returncode"] == 0
     if size < 10000:
         assert body["output"] == text
@@ -120,7 +120,7 @@ def test_explicit_observation_template_is_respected(tmp_path, monkeypatch, model
 def test_unicode_and_exception_details_survive_serialization(tmp_path, monkeypatch, model_class):
     text = ('汉字"\\\n' * 3000)
     player, _, content = run_player(tmp_path, monkeypatch, model_class, text)
-    body = json.loads(content)
+    body = json.loads(content.partition("</limit_note>")[2])
     assert body["output_head"] == text[:5000]
     assert body["output_tail"] == text[-5000:]
     assert body["elided_chars"] == len(text) - 10000

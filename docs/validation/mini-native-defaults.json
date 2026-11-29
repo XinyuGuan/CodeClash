@@ -1,0 +1,74 @@
+{
+  "verified_date": "2026-11-29",
+  "base_commit": "5f6ef519a8803e6fcf65b095528deb6755b02576",
+  "mini_swe_agent": "2.4.2",
+  "model_api_calls": 0,
+  "formal_training_started": false,
+  "template_sources": {
+    "mini_config": "https://github.com/SWE-agent/mini-swe-agent/blob/v2.4.2/src/minisweagent/config/mini.yaml",
+    "format_error_template_exact_match": true,
+    "clipping_body_exact_match": true,
+    "budget_note_source": "CodeClash d77984c^:configs/mini/default.yaml",
+    "budget_note_exact_match": true,
+    "format_error_template_sha256": "988217baa34490cd1b6d9b9258a85c717172562a9d85eb0ba8ab7f9504537abd",
+    "observation_template_sha256": "e827a3a804c80cde01a7b361f5a69127812747b8a6cf315776fdd6be7c4e0935"
+  },
+  "behavior": {
+    "per_step_saving": "mini DefaultAgent output_path points to the existing per-player/per-round trajectory",
+    "final_history_delivery": "CodeClash still saves and copies the complete record to /logs/edits at round end",
+    "explicit_model_templates": "override the shared defaults",
+    "scope": "error guidance, budget visibility and trajectory persistence only; no loop, market or limit changes"
+  },
+  "focused_regression": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 38,
+    "seconds": 6.854
+  },
+  "offline_regression": {
+    "tests": 75,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 7,
+    "passed": 68,
+    "seconds": 4.551
+  },
+  "real_docker_native_pvp": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 2,
+    "seconds": 58.84
+  },
+  "commands": {
+    "offline": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. LITELLM_LOCAL_MODEL_COST_MAP=True python -m pytest -q -p no:cacheprovider tests/test_mini_defaults.py tests/test_mini_observations.py tests/arenas/test_marketclash.py tests/arenas/test_marketclash_native.py tests/arenas/test_marketclash_public.py tests/arenas/test_marketclash_workspace.py",
+    "docker": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. LITELLM_LOCAL_MODEL_COST_MAP=True MARKETCLASH_NATIVE_DOCKER_TEST=1 MARKETCLASH_NATIVE_TEST_IMAGE=codeclash/marketclash:native-migration-test-20261129 python -m pytest -q -p no:cacheprovider tests/arenas/test_marketclash_native.py::test_native_pvp_keeps_history_containers_and_validation"
+  },
+  "coverage": [
+    "OpenRouter and LiteLLM parsing, error feedback and recovery through the native agent loop",
+    "length truncation, absent tools, invalid JSON arguments and unknown tool names",
+    "structured trace visible before the next model request, including a saved format error",
+    "player and round paths do not overwrite one another",
+    "native failure and repeated-format-error exit statuses remain intact",
+    "actual call/cost counters appear in budget reminders without changing configured limits",
+    "9 MiB clipping, raw output preservation, explicit template overrides and Unicode regressions",
+    "real Docker persistent developer containers, prior history, local market tests and validation",
+    "upstream shared-code hash checks except explicitly enumerated integration changes"
+  ],
+  "source_sha256": {
+    "codeclash/agents/minisweagent.py": "aa70210afad9169efcb9c5f4fd6405b69ec05fa416a830af5b577f4f7c898783",
+    "configs/mini/model_defaults.yaml": "21b8c07d07cf1d408fb64ef1c09095a030022a520b896223c2828c4e3bd74e1e",
+    "tests/test_mini_defaults.py": "0adf06341f0febf73b9f0b092f9d22453f697d1f46e858e172f9a59ec90fc3f0",
+    "tests/test_mini_observations.py": "a78da1c83fc990f035856297df0001cd0e412c6b72be3eb7d1a9a007d10de532",
+    "tests/arenas/test_marketclash_native.py": "39b1f3bc6b720d8d78da9aa4d1ac5f4a218e25416ff6a1425b137d157bb9a59f"
+  },
+  "notes": [
+    "The focused regression is included in the broader offline count, not an additional independent suite.",
+    "The offline run skipped seven Docker opt-in cases; two native PvP cases were separately run with Docker.",
+    "Dependency deprecation and LiteLLM ModelResponse serializer warnings were emitted; there were no test failures.",
+    "Per-step saving uses the existing mini implementation, not a new resumption or checkpoint system."
+  ]
+}

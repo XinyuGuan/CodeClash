@@ -1,0 +1,56 @@
+{
+  "status": "prepared",
+  "code_base_commit": "3fda880f2677bd0a8d3fa6d6e4dbe01d660f8b18",
+  "server": "168.144.61.52",
+  "parallel_runs": 2,
+  "rounds": 5,
+  "players_per_run": 4,
+  "step_limit": 30,
+  "cost_limit": 1.0,
+  "market": "multi-s5-v2",
+  "sims_per_round": 32,
+  "steps_per_day": 1000,
+  "information_mode": "market",
+  "transparent": false,
+  "initial_round": 0,
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t30-rep01",
+      "config": "experiments/2026-11-29-native-d41-r5-t30-pilot/configs/d41-s5-r05-t30-rep01.yaml",
+      "config_sha256": "4eb0db0322db6298809fe45dc3b8cc7e47701ea7c5d2048967ae3c1ef52f5506",
+      "unit": "marketclash-native-d41-s5-r05-t30-rep01",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-r5-t30/runs/d41-s5-r05-t30-rep01"
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep02",
+      "config": "experiments/2026-11-29-native-d41-r5-t30-pilot/configs/d41-s5-r05-t30-rep02.yaml",
+      "config_sha256": "25a4bda1337377ffb8f984c94503f8d5d491d9d0ed51a2dccb395813c88578a9",
+      "unit": "marketclash-native-d41-s5-r05-t30-rep02",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-r5-t30/runs/d41-s5-r05-t30-rep02"
+    }
+  ],
+  "model": {
+    "model_class": "openrouter",
+    "model_name": "deepseek/deepseek-v4.1-flash",
+    "cost_tracking": "default",
+    "model_kwargs": {
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "low"
+      }
+    }
+  },
+  "notes": [
+    "Use native codeclash run, persistent developer containers and native validation; no custom training runner.",
+    "One native four-player match per development day; the retired runner double-seat evaluation is not used.",
+    "Only these two runs are authorized here. Successful unchanged runs can be retained as the first two repetitions of R5/T30.",
+    "The remaining 198 grid runs are not launched by this pilot.",
+    "Operator keeps containers after completion to export native Git commits and all round tags."
+  ]
+}

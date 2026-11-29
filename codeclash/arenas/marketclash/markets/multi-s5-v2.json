@@ -1,0 +1,85 @@
+{
+  "symbols": {
+    "A": {
+      "fundamental": {
+        "kappa": 0.0
+      },
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 0.8669,
+          "flow_persistence": 0.1458
+        }
+      }
+    },
+    "B": {
+      "same_value_as": "A",
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 0.7866,
+          "flow_persistence": 0.1287
+        }
+      }
+    },
+    "C1": {
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 1.074,
+          "flow_persistence": 0.1615
+        }
+      },
+      "fundamental": {
+        "kappa": 0.0
+      }
+    },
+    "C2": {
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 1.074,
+          "flow_persistence": 0.1615
+        }
+      },
+      "fundamental": {
+        "kappa": 0.0
+      }
+    },
+    "C3": {
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 1.074,
+          "flow_persistence": 0.1615
+        }
+      },
+      "fundamental": {
+        "kappa": 0.0
+      }
+    }
+  },
+  "conversions": [
+    {
+      "symbol": "B",
+      "basket": {
+        "A": 1
+      },
+      "unit": 1,
+      "fee": 10
+    }
+  ],
+  "limits": {
+    "max_position": {
+      "A": 30,
+      "B": 30,
+      "C1": 30,
+      "C2": 30,
+      "C3": 30
+    },
+    "max_order_qty": 10,
+    "max_orders_per_step": 25,
+    "max_open_orders": 50
+  },
+  "engine_version": "multi-v2"
+}

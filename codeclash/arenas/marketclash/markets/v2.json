@@ -1,0 +1,11 @@
+{
+ "fundamental": {
+  "kappa": 0.0
+ },
+ "traders": {
+  "mm": {
+   "belief_impact": 0.8105,
+   "flow_persistence": 0.1364
+  }
+ }
+}

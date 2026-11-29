@@ -1,0 +1,43 @@
+{
+  "symbols": {
+    "A": {
+      "fundamental": {
+        "kappa": 0.0
+      },
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 0.8669,
+          "flow_persistence": 0.1458
+        }
+      }
+    },
+    "B": {
+      "same_value_as": "A",
+      "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+      "traders": {
+        "mm": {
+          "belief_impact": 0.7866,
+          "flow_persistence": 0.1287
+        }
+      }
+    }
+  },
+  "conversions": [
+    {
+      "symbol": "B",
+      "basket": {
+        "A": 1
+      },
+      "unit": 1,
+      "fee": 10
+    }
+  ],
+  "limits": {
+    "max_position": {
+      "A": 30,
+      "B": 30
+    }
+  },
+  "engine_version": "multi-v2"
+}

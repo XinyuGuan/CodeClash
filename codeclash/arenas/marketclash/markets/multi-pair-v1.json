@@ -1,0 +1,30 @@
+{
+  "symbols": {
+    "A": {
+      "fundamental": {
+        "kappa": 0.0
+      },
+      "background": "noise=10,mm=2,fundamental=3"
+    },
+    "B": {
+      "same_value_as": "A",
+      "background": "noise=3,mm=1,fundamental=1"
+    }
+  },
+  "conversions": [
+    {
+      "symbol": "B",
+      "basket": {
+        "A": 1
+      },
+      "unit": 1,
+      "fee": 10
+    }
+  ],
+  "limits": {
+    "max_position": {
+      "A": 30,
+      "B": 30
+    }
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "markets": {
+    "v1": {},
+    "v2": {
+      "fundamental": {
+        "kappa": 0.0
+      },
+      "traders": {
+        "mm": {
+          "belief_impact": 0.8105,
+          "flow_persistence": 0.1364
+        }
+      }
+    },
+    "multi-pair-v2": {
+      "symbols": {
+        "A": {
+          "fundamental": {
+            "kappa": 0.0
+          },
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.8669,
+              "flow_persistence": 0.1458
+            }
+          }
+        },
+        "B": {
+          "same_value_as": "A",
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.7866,
+              "flow_persistence": 0.1287
+            }
+          }
+        }
+      },
+      "conversions": [
+        {
+          "symbol": "B",
+          "basket": {
+            "A": 1
+          },
+          "unit": 1,
+          "fee": 10
+        }
+      ],
+      "limits": {
+        "max_position": {
+          "A": 30,
+          "B": 30
+        }
+      },
+      "engine_version": "multi-v2"
+    },
+    "multi-basket-v2": {
+      "symbols": {
+        "A": {
+          "fundamental": {
+            "kappa": 0.0
+          },
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.8136,
+              "flow_persistence": 0.1305
+            }
+          }
+        },
+        "B": {
+          "fundamental": {
+            "kappa": 0.0
+          },
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.7984,
+              "flow_persistence": 0.1337
+            }
+          }
+        },
+        "F": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          }
+        }
+      },
+      "conversions": [
+        {
+          "symbol": "F",
+          "basket": {
+            "A": 1,
+            "B": 1
+          },
+          "unit": 1,
+          "fee": 10
+        }
+      ],
+      "limits": {
+        "max_position": {
+          "A": 30,
+          "B": 30,
+          "F": 30
+        }
+      },
+      "engine_version": "multi-v2"
+    },
+    "multi-s5-v2": {
+      "symbols": {
+        "A": {
+          "fundamental": {
+            "kappa": 0.0
+          },
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.8669,
+              "flow_persistence": 0.1458
+            }
+          }
+        },
+        "B": {
+          "same_value_as": "A",
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.7866,
+              "flow_persistence": 0.1287
+            }
+          }
+        },
+        "C1": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          },
+          "fundamental": {
+            "kappa": 0.0
+          }
+        },
+        "C2": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          },
+          "fundamental": {
+            "kappa": 0.0
+          }
+        },
+        "C3": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          },
+          "fundamental": {
+            "kappa": 0.0
+          }
+        }
+      },
+      "conversions": [
+        {
+          "symbol": "B",
+          "basket": {
+            "A": 1
+          },
+          "unit": 1,
+          "fee": 10
+        }
+      ],
+      "limits": {
+        "max_position": {
+          "A": 30,
+          "B": 30,
+          "C1": 30,
+          "C2": 30,
+          "C3": 30
+        },
+        "max_order_qty": 10,
+        "max_orders_per_step": 25,
+        "max_open_orders": 50
+      },
+      "engine_version": "multi-v2"
+    }
+  },
+  "cases": [
+    {
+      "id": "v1-legacy-fundamental-seed17",
+      "market": "v1",
+      "rng_mode": "legacy",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v1-legacy-fundamental-seed91",
+      "market": "v1",
+      "rng_mode": "legacy",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v1-legacy-last-seed17",
+      "market": "v1",
+      "rng_mode": "legacy",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v1-legacy-last-seed91",
+      "market": "v1",
+      "rng_mode": "legacy",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v1-legacy-mid-seed17",
+      "market": "v1",
+      "rng_mode": "legacy",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v1-legacy-mid-seed91",
+      "market": "v1",
+      "rng_mode": "legacy",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v1-keyed_v1-fundamental-seed17",
+      "market": "v1",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v1-keyed_v1-fundamental-seed91",
+      "market": "v1",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v1-keyed_v1-last-seed17",
+      "market": "v1",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v1-keyed_v1-last-seed91",
+      "market": "v1",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v1-keyed_v1-mid-seed17",
+      "market": "v1",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v1-keyed_v1-mid-seed91",
+      "market": "v1",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v2-legacy-fundamental-seed17",
+      "market": "v2",
+      "rng_mode": "legacy",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v2-legacy-fundamental-seed91",
+      "market": "v2",
+      "rng_mode": "legacy",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v2-legacy-last-seed17",
+      "market": "v2",
+      "rng_mode": "legacy",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v2-legacy-last-seed91",
+      "market": "v2",
+      "rng_mode": "legacy",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v2-legacy-mid-seed17",
+      "market": "v2",
+      "rng_mode": "legacy",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v2-legacy-mid-seed91",
+      "market": "v2",
+      "rng_mode": "legacy",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v2-keyed_v1-fundamental-seed17",
+      "market": "v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v2-keyed_v1-fundamental-seed91",
+      "market": "v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v2-keyed_v1-last-seed17",
+      "market": "v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v2-keyed_v1-last-seed91",
+      "market": "v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "v2-keyed_v1-mid-seed17",
+      "market": "v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "v2-keyed_v1-mid-seed91",
+      "market": "v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-pair-v2-keyed_v1-fundamental-seed17",
+      "market": "multi-pair-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-pair-v2-keyed_v1-fundamental-seed91",
+      "market": "multi-pair-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-pair-v2-keyed_v1-last-seed17",
+      "market": "multi-pair-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-pair-v2-keyed_v1-last-seed91",
+      "market": "multi-pair-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-pair-v2-keyed_v1-mid-seed17",
+      "market": "multi-pair-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-pair-v2-keyed_v1-mid-seed91",
+      "market": "multi-pair-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-basket-v2-keyed_v1-fundamental-seed17",
+      "market": "multi-basket-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-basket-v2-keyed_v1-fundamental-seed91",
+      "market": "multi-basket-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-basket-v2-keyed_v1-last-seed17",
+      "market": "multi-basket-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-basket-v2-keyed_v1-last-seed91",
+      "market": "multi-basket-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-basket-v2-keyed_v1-mid-seed17",
+      "market": "multi-basket-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-basket-v2-keyed_v1-mid-seed91",
+      "market": "multi-basket-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-s5-v2-keyed_v1-fundamental-seed17",
+      "market": "multi-s5-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-s5-v2-keyed_v1-fundamental-seed91",
+      "market": "multi-s5-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "fundamental",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-s5-v2-keyed_v1-last-seed17",
+      "market": "multi-s5-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-s5-v2-keyed_v1-last-seed91",
+      "market": "multi-s5-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "last",
+      "seed": 91,
+      "steps": 1000
+    },
+    {
+      "id": "multi-s5-v2-keyed_v1-mid-seed17",
+      "market": "multi-s5-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 17,
+      "steps": 1000
+    },
+    {
+      "id": "multi-s5-v2-keyed_v1-mid-seed91",
+      "market": "multi-s5-v2",
+      "rng_mode": "keyed_v1",
+      "mark": "mid",
+      "seed": 91,
+      "steps": 1000
+    }
+  ]
+}

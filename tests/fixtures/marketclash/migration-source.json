@@ -1,0 +1,151 @@
+{
+  "source_commit": "d4421e5731039354cf42ea840aed0d8e4dea86c3",
+  "byte_identical_files": {
+    "codeclash/arenas/marketclash/runtime/README.md": "6bafb2545a52b5b68301d7e10fa1496aa752118a731e36ef6a6abdf245aaa61b",
+    "codeclash/arenas/marketclash/runtime/market/__init__.py": "d737e677dcfbef28629dbff75cabee3ce80321ed85fad2e0378c5cf0ed18406a",
+    "codeclash/arenas/marketclash/runtime/market/background.py": "7061795c0a193ed6b65707ab3198a1584547a0ac2117b802b3b8df547bf646f3",
+    "codeclash/arenas/marketclash/runtime/market/fundamental.py": "e24f52d589eea2085f60cfda0f8f5907dd35aac9d1f743d384093ecff148255c",
+    "codeclash/arenas/marketclash/runtime/market/multi_asset.py": "f3f78dc945dbbddf3107a15c8b7d534c43f1bd156504d53e846a45361c1bea7a",
+    "codeclash/arenas/marketclash/runtime/market/orderbook.py": "d971f38858b23a1c89bfcaac5f1458e4a47fdb4e0fb5684ece95119c71eaab38",
+    "codeclash/arenas/marketclash/runtime/market/random_inputs.py": "541923e654d4b6f7c9be3e2cc7cb0c144bbb7cb44cb06814ea844799edfc3d2d",
+    "codeclash/arenas/marketclash/runtime/market/sandbox.py": "6a0d6112c43e9bf3b7f0efcb7c7108aded3780e8c63bec3955afecd77c5b4141",
+    "codeclash/arenas/marketclash/runtime/market/simulation.py": "2432ad66047e037fd0c5bb85803b7f09ffc6ede3b3647da391bf6ab4f75542c9",
+    "codeclash/arenas/marketclash/runtime/market_params.json": "d36a2832c487a3f45ccd69ae7f08f958d07c5d97dd009c9d6e8c404e64f05096",
+    "codeclash/arenas/marketclash/runtime/multi/README.md": "ef87c7d530950dd89102944e1838ba41b11d4abbaf822df2404d8cfb658b9130",
+    "codeclash/arenas/marketclash/runtime/multi/trader.py": "4faf43b669e5aa02e9fb36293d3527859b5ae175f4b4cfbed3dd2bcf0aad34e9",
+    "codeclash/arenas/marketclash/runtime/multi_asset_spec.py": "497605e9a08502d79c977f9349672becb8bee54dcd09324b06dbc70de1fb1764",
+    "codeclash/arenas/marketclash/runtime/run_market.py": "30afedbad70331a8692e5af08c44c04d6b1438202dbd97e3c3a3a14c884f03a6",
+    "codeclash/arenas/marketclash/runtime/trader.py": "de8e52bbc7b05bdb64eb374d44eb8454edc1a1a93a0b3c9196e2494a593a9e27",
+    "codeclash/arenas/marketclash/baselines/inventory_mm.py": "c15d533dbf0030f003c24621dc1b976acb08244d05cde1abd4223790134e97cb",
+    "codeclash/arenas/marketclash/baselines/mean_reversion.py": "fafd7e3fee65333918dc764f72a9100110c5d18a1421c43441dbbc60b930a207",
+    "codeclash/arenas/marketclash/baselines/momentum.py": "19dc861206fcc998d3d9e2e4333c893bf67d59cafa4ff00d32184212f0a54255",
+    "codeclash/arenas/marketclash/baselines/naive_mm.py": "ea4df5589d5caa80421d4dd4b5aeb016ba6c46fdf1a186aa06c2936893f395bc",
+    "codeclash/arenas/marketclash/baselines/noop.py": "0acd00c00a549b3d8d1a356b419f0693904094e5822066b44ab6787e94daf174",
+    "codeclash/arenas/marketclash/baselines/probes/close_marker.py": "4cbece4dc9f47731a0e8494b1d019fbe7a1d5a41ba18ccfd2466ed70b7ce0423",
+    "codeclash/arenas/marketclash/baselines/probes/long_holder.py": "248b7fac3e72999cc4709a523ea522d24f37995c746982b6632accb4ebc4b3f9",
+    "codeclash/arenas/marketclash/baselines/probes/spammer.py": "73793b2b25ab1135ed60ed95f17af2f0f968d2bfe0d625fdfdef2707aa905d01",
+    "codeclash/arenas/marketclash/multi_baselines/arbitrage.py": "4b3ee7f2225684413447f38d5225e63261e4f66dd056148a61f30c338004babc",
+    "codeclash/arenas/marketclash/multi_baselines/idle.py": "ca3cfa35434f0de24c099c8f8dec3ef81831f5e85387d354be68b00f6318feae",
+    "codeclash/arenas/marketclash/multi_baselines/market_maker.py": "bd7257219e297c99fbf90f50be7c7a5239c383dce41e89f088fdc5503032bfdc",
+    "codeclash/arenas/marketclash/multi_baselines/momentum.py": "c5d94362a479858adca84c522271303ef5860657bf1048f59fb40af216ee8166",
+    "codeclash/arenas/marketclash/multi_baselines/multi_asset_strategy.py": "5960c670122140a389ba03ecf023b38df947af243824bc5541853bd22a71a570",
+    "codeclash/arenas/marketclash/markets/multi-basket-v1.json": "f82bf2ba1e1ff499b5f949e6a84665b64a2de53c6ceb25688136dcdfb437bc99",
+    "codeclash/arenas/marketclash/markets/multi-basket-v2.json": "f585710dc6955c8d42768f19163aa210bcf530f0c78dabeccce196e19a43e79e",
+    "codeclash/arenas/marketclash/markets/multi-pair-v1.json": "aebfeb4fa1b2ee86f4bb7e9d416b6ba5b27a89147b3c7aacf6d956957baaa7f3",
+    "codeclash/arenas/marketclash/markets/multi-pair-v2.json": "2082b61051a8aebfc5ca0a486520e310ee83531c245341cdb63063f69435808e",
+    "codeclash/arenas/marketclash/markets/v2.json": "0ed5ce3c1d322dbcbe05c4a88b9d132a90e045a4801434fca34668f0f03babda",
+    "tests/arenas/test_marketclash_engine.py": "49df75db8717334d94966015cbc04f6d173c6f63a97adce511787b9b6a30ab89"
+  },
+  "test_extraction": {
+    "tests/arenas/test_marketclash_multi.py": {
+      "source_sha256": "f192be60c0d4237d3f60d575dae502a224d60736c83f9ca5973ac4e0a2ab63f9",
+      "omitted_non_engine_tests": [
+        "test_arena_workspace_image_validation_and_legacy_defaults",
+        "test_plain_v1_nondefault_steps_are_not_lost",
+        "test_progress_preserves_market_semantics_and_separates_timeout",
+        "test_public_baselines_load_and_panel_keeps_old_members",
+        "test_rebuilt_workspace_uses_multi_starter"
+      ],
+      "removed_analysis_assertion": "completed_cycles; actual ETF PnL and positions assertions retained"
+    },
+    "tests/arenas/test_marketclash_multi_v2.py": {
+      "source_sha256": "8313808a20aef98f73aa6f8653b72fc71854f806459fe946c0bbc76689c9360b",
+      "retained_functions": [
+        "test_audit_without_strategy_dependency_and_optional_trusted_probe",
+        "test_random_actions_preserve_accounts_limits_and_failed_conversions",
+        "test_unrelated_symbol_preserves_prices_for_a_policy_that_ignores_it"
+      ]
+    }
+  },
+  "derived_market": {
+    "file": "codeclash/arenas/marketclash/markets/multi-s5-v2.json",
+    "source_file": "docs/plans/code-adaptation-generalization-markets.json",
+    "source_sha256": "1076d51f0d6431eb5b493f25b3b44b933da3fe59e8d7c24712a0448fcd919aa0",
+    "market_id": "S5",
+    "params": {
+      "symbols": {
+        "A": {
+          "fundamental": {
+            "kappa": 0.0
+          },
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.8669,
+              "flow_persistence": 0.1458
+            }
+          }
+        },
+        "B": {
+          "same_value_as": "A",
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 0.7866,
+              "flow_persistence": 0.1287
+            }
+          }
+        },
+        "C1": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          },
+          "fundamental": {
+            "kappa": 0.0
+          }
+        },
+        "C2": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          },
+          "fundamental": {
+            "kappa": 0.0
+          }
+        },
+        "C3": {
+          "background": "noise=10,mm=2,momentum=3,fundamental=5,informed=1",
+          "traders": {
+            "mm": {
+              "belief_impact": 1.074,
+              "flow_persistence": 0.1615
+            }
+          },
+          "fundamental": {
+            "kappa": 0.0
+          }
+        }
+      },
+      "conversions": [
+        {
+          "symbol": "B",
+          "basket": {
+            "A": 1
+          },
+          "unit": 1,
+          "fee": 10
+        }
+      ],
+      "limits": {
+        "max_position": {
+          "A": 30,
+          "B": 30,
+          "C1": 30,
+          "C2": 30,
+          "C3": 30
+        },
+        "max_order_qty": 10,
+        "max_orders_per_step": 25,
+        "max_open_orders": 50
+      },
+      "engine_version": "multi-v2"
+    }
+  }
+}

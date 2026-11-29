@@ -52,3 +52,10 @@ container storage management. Nothing is automatically deleted by these launch/s
 
 The previous pilots took 55m33s and 59m30s at two-way concurrency. They do not establish the
 runtime at twelve-way concurrency; actual batch throughput will be recorded here.
+
+## Verified startup
+
+At 2026-11-29T23:20:52.299854+00:00, all 12 services were active; all 48 developer agents had
+received model responses (316 calls recorded). All twelve initial round-0
+evaluations had completed 32 days with zero trading errors and zero timeouts.
+No MarketClash service error logs or host orchestration errors were observed.

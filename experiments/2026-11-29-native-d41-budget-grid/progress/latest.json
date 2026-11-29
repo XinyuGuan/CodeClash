@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-29T23:17:28.691171+00:00",
+  "observed_at_utc": "2026-11-29T23:20:52.299854+00:00",
   "runs": [
     {
       "run_id": "d41-s5-r05-t20-rep01",
@@ -14,31 +14,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 2,
+              "exit_status": "",
+              "cost_usd": 0.0004424392,
+              "mtime": 1795994429.772861
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0032432232,
+              "mtime": 1795994451.2250674
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0028827848,
+              "mtime": 1795994450.4040594
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0030764720000000002,
+              "mtime": 1795994447.4010305
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 23,
+      "cost_usd": 0.009644919200000001,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -54,31 +88,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0029790544,
+              "mtime": 1795994451.372069
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0025021864,
+              "mtime": 1795994447.982036
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 2,
+              "exit_status": "",
+              "cost_usd": 0.0005149648,
+              "mtime": 1795994430.9348722
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 6,
+              "exit_status": "",
+              "cost_usd": 0.0025821712,
+              "mtime": 1795994447.0840275
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 23,
+      "cost_usd": 0.0085783768,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -94,31 +162,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.00251482,
+              "mtime": 1795994449.4850507
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 5,
+              "exit_status": "",
+              "cost_usd": 0.0014511391999999998,
+              "mtime": 1795994437.3059332
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.002317084,
+              "mtime": 1795994445.9630167
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 6,
+              "exit_status": "",
+              "cost_usd": 0.0022490496,
+              "mtime": 1795994448.0950372
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 26,
+      "cost_usd": 0.0085320928,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -134,31 +236,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 9,
+              "exit_status": "",
+              "cost_usd": 0.0026193719999999996,
+              "mtime": 1795994448.076037
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 3,
+              "exit_status": "",
+              "cost_usd": 0.0007209216,
+              "mtime": 1795994452.005075
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 9,
+              "exit_status": "",
+              "cost_usd": 0.0026352479999999998,
+              "mtime": 1795994449.6210518
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0025066104,
+              "mtime": 1795994444.445002
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 28,
+      "cost_usd": 0.008482152,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -174,31 +310,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 6,
+              "exit_status": "",
+              "cost_usd": 0.0019758088,
+              "mtime": 1795994444.1809995
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 9,
+              "exit_status": "",
+              "cost_usd": 0.0025104968,
+              "mtime": 1795994447.5060315
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 4,
+              "exit_status": "",
+              "cost_usd": 0.0008716232,
+              "mtime": 1795994433.5628974
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0030425471999999997,
+              "mtime": 1795994448.069037
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 27,
+      "cost_usd": 0.008400476,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -214,31 +384,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0024987144,
+              "mtime": 1795994446.2890198
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0021269528,
+              "mtime": 1795994450.4570599
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 2,
+              "exit_status": "",
+              "cost_usd": 0.0004626272,
+              "mtime": 1795994431.2088747
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0026143992,
+              "mtime": 1795994450.4820602
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 24,
+      "cost_usd": 0.0077026936,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -254,31 +458,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 3,
+              "exit_status": "",
+              "cost_usd": 0.0006750128,
+              "mtime": 1795994451.805073
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 6,
+              "exit_status": "",
+              "cost_usd": 0.0030840544000000003,
+              "mtime": 1795994447.980036
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 3,
+              "exit_status": "",
+              "cost_usd": 0.0006575127999999999,
+              "mtime": 1795994452.0520754
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0026856984000000004,
+              "mtime": 1795994450.987065
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 19,
+      "cost_usd": 0.0071022784,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -294,31 +532,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0025347336,
+              "mtime": 1795994451.2280674
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0024630311999999997,
+              "mtime": 1795994444.9000063
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 9,
+              "exit_status": "",
+              "cost_usd": 0.0022831199999999996,
+              "mtime": 1795994446.30602
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0027383608000000003,
+              "mtime": 1795994452.1490762
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 31,
+      "cost_usd": 0.0100192456,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -334,31 +606,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 5,
+              "exit_status": "",
+              "cost_usd": 0.0016552759999999998,
+              "mtime": 1795994442.5969841
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0025380208,
+              "mtime": 1795994444.9320068
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0024824072,
+              "mtime": 1795994446.937026
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0026771696,
+              "mtime": 1795994451.405069
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 26,
+      "cost_usd": 0.009352873599999999,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -374,31 +680,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 9,
+              "exit_status": "",
+              "cost_usd": 0.0027362104,
+              "mtime": 1795994444.0599983
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 10,
+              "exit_status": "",
+              "cost_usd": 0.0029466192,
+              "mtime": 1795994450.2540581
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0027605368000000003,
+              "mtime": 1795994449.9890554
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0021881328,
+              "mtime": 1795994448.37704
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 34,
+      "cost_usd": 0.010631499199999998,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -414,31 +754,65 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 7,
+              "exit_status": "",
+              "cost_usd": 0.0032991504000000004,
+              "mtime": 1795994451.3210683
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 2,
+              "exit_status": "",
+              "cost_usd": 0.0003913392,
+              "mtime": 1795994430.080864
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0031552136,
+              "mtime": 1795994450.563061
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 4,
+              "exit_status": "",
+              "cost_usd": 0.0009659384,
+              "mtime": 1795994433.012892
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 21,
+      "cost_usd": 0.0078116416000000004,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -454,42 +828,76 @@
         "ActiveState": "active",
         "SubState": "running"
       },
-      "scored_rounds": [],
+      "scored_rounds": [
+        0
+      ],
       "players": [
         {
           "player": "alpha",
-          "phases": []
+          "phases": [
+            {
+              "file": "alpha_r1.traj.json",
+              "calls": 10,
+              "exit_status": "",
+              "cost_usd": 0.0026309975999999997,
+              "mtime": 1795994450.565061
+            }
+          ]
         },
         {
           "player": "beta",
-          "phases": []
+          "phases": [
+            {
+              "file": "beta_r1.traj.json",
+              "calls": 6,
+              "exit_status": "",
+              "cost_usd": 0.0022671656,
+              "mtime": 1795994446.2720196
+            }
+          ]
         },
         {
           "player": "delta",
-          "phases": []
+          "phases": [
+            {
+              "file": "delta_r1.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0024797863999999996,
+              "mtime": 1795994447.3720303
+            }
+          ]
         },
         {
           "player": "gamma",
-          "phases": []
+          "phases": [
+            {
+              "file": "gamma_r1.traj.json",
+              "calls": 10,
+              "exit_status": "",
+              "cost_usd": 0.0025690392,
+              "mtime": 1795994450.2080576
+            }
+          ]
         }
       ],
-      "calls": 0,
-      "cost_usd": 0,
+      "calls": 34,
+      "cost_usd": 0.009946988799999999,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 5,
+      "initial_days_saved": 0,
       "log_error_lines": []
     }
   ],
   "active": 12,
-  "api_calls": 0,
+  "api_calls": 316,
   "storage": {
     "/": {
-      "free_gib": 23.02
+      "free_gib": 22.29
     },
     "/data": {
-      "free_gib": 288.67
+      "free_gib": 287.92
     }
   }
 }

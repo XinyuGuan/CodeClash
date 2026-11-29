@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-29T23:20:52.299854+00:00",
+  "observed_at_utc": "2026-11-29T23:29:37.019489+00:00",
   "runs": [
     {
       "run_id": "d41-s5-r05-t20-rep01",
@@ -23,10 +23,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 2,
-              "exit_status": "",
-              "cost_usd": 0.0004424392,
-              "mtime": 1795994429.772861
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.019314568,
+              "mtime": 1795994795.0614736
             }
           ]
         },
@@ -35,10 +35,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0032432232,
-              "mtime": 1795994451.2250674
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.012875116800000001,
+              "mtime": 1795994679.1783082
             }
           ]
         },
@@ -47,10 +47,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0028827848,
-              "mtime": 1795994450.4040594
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.012391405599999999,
+              "mtime": 1795994634.4328625
             }
           ]
         },
@@ -59,21 +59,24 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0030764720000000002,
-              "mtime": 1795994447.4010305
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.021170195200000002,
+              "mtime": 1795994752.8390474
             }
           ]
         }
       ],
-      "calls": 23,
-      "cost_usd": 0.009644919200000001,
+      "calls": 80,
+      "cost_usd": 0.0657512856,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
-      "log_error_lines": []
+      "initial_days_saved": 19,
+      "log_error_lines": [
+        "2026-11-29 23:21:10 [gamma] DEBUG ({'content': '<limit_note>This is the output of step 10 (20 limit). You\\'ve used 0.0 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output_head\": \"\\\\\"\\\\\"\\\\\"Runs one submitted bot in an isolated worker process.\\\\n\\\\nThe bot\\\\u0027s `on_step(observation)",
+        "  \"output_head\": \"\\\"\\\"\\\"Runs one submitted bot in an isolated worker process.\\n\\nThe bot\\u0027s `on_step(observation)` executes in a child process. Messages cross the process\\nboundary as JSON bytes (never pickle), so bot code cannot smuggle objects into the runner.\\nWhen the runner is root (inside "
+      ]
     },
     {
       "run_id": "d41-s5-r05-t20-rep02",
@@ -97,10 +100,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0029790544,
-              "mtime": 1795994451.372069
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0143176768,
+              "mtime": 1795994649.0070074
             }
           ]
         },
@@ -109,10 +112,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0025021864,
-              "mtime": 1795994447.982036
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.013861366400000002,
+              "mtime": 1795994661.1711285
             }
           ]
         },
@@ -121,10 +124,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 2,
-              "exit_status": "",
-              "cost_usd": 0.0005149648,
-              "mtime": 1795994430.9348722
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.008812238399999998,
+              "mtime": 1795994659.529112
             }
           ]
         },
@@ -133,20 +136,20 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 6,
-              "exit_status": "",
-              "cost_usd": 0.0025821712,
-              "mtime": 1795994447.0840275
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.014928149600000001,
+              "mtime": 1795994706.1865785
             }
           ]
         }
       ],
-      "calls": 23,
-      "cost_usd": 0.0085783768,
+      "calls": 80,
+      "cost_usd": 0.051919431200000005,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 24,
       "log_error_lines": []
     },
     {
@@ -171,10 +174,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.00251482,
-              "mtime": 1795994449.4850507
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0153796664,
+              "mtime": 1795994678.8163047
             }
           ]
         },
@@ -183,10 +186,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 5,
-              "exit_status": "",
-              "cost_usd": 0.0014511391999999998,
-              "mtime": 1795994437.3059332
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.011401907999999997,
+              "mtime": 1795994715.9416764
             }
           ]
         },
@@ -195,10 +198,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.002317084,
-              "mtime": 1795994445.9630167
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.009652501599999998,
+              "mtime": 1795994572.6772516
             }
           ]
         },
@@ -207,20 +210,20 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 6,
-              "exit_status": "",
-              "cost_usd": 0.0022490496,
-              "mtime": 1795994448.0950372
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0173800704,
+              "mtime": 1795994727.7297947
             }
           ]
         }
       ],
-      "calls": 26,
-      "cost_usd": 0.0085320928,
+      "calls": 80,
+      "cost_usd": 0.0538141464,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 25,
       "log_error_lines": []
     },
     {
@@ -245,10 +248,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 9,
-              "exit_status": "",
-              "cost_usd": 0.0026193719999999996,
-              "mtime": 1795994448.076037
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0148053864,
+              "mtime": 1795994698.9885066
             }
           ]
         },
@@ -257,10 +260,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 3,
-              "exit_status": "",
-              "cost_usd": 0.0007209216,
-              "mtime": 1795994452.005075
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020020588,
+              "mtime": 1795994804.484569
             }
           ]
         },
@@ -269,10 +272,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 9,
-              "exit_status": "",
-              "cost_usd": 0.0026352479999999998,
-              "mtime": 1795994449.6210518
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.010168591999999999,
+              "mtime": 1795994569.757223
             }
           ]
         },
@@ -281,20 +284,20 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0025066104,
-              "mtime": 1795994444.445002
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019250576800000002,
+              "mtime": 1795994754.1240604
             }
           ]
         }
       ],
-      "calls": 28,
-      "cost_usd": 0.008482152,
+      "calls": 100,
+      "cost_usd": 0.0642451432,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 19,
       "log_error_lines": []
     },
     {
@@ -319,10 +322,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 6,
-              "exit_status": "",
-              "cost_usd": 0.0019758088,
-              "mtime": 1795994444.1809995
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0186746112,
+              "mtime": 1795994724.1217585
             }
           ]
         },
@@ -331,10 +334,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 9,
-              "exit_status": "",
-              "cost_usd": 0.0025104968,
-              "mtime": 1795994447.5060315
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0188605312,
+              "mtime": 1795994742.0979393
             }
           ]
         },
@@ -343,10 +346,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 4,
-              "exit_status": "",
-              "cost_usd": 0.0008716232,
-              "mtime": 1795994433.5628974
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.017172204,
+              "mtime": 1795994769.0302107
             }
           ]
         },
@@ -355,21 +358,28 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0030425471999999997,
-              "mtime": 1795994448.069037
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.017798088,
+              "mtime": 1795994616.6826863
             }
           ]
         }
       ],
-      "calls": 27,
-      "cost_usd": 0.008400476,
+      "calls": 100,
+      "cost_usd": 0.0725054344,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
-      "log_error_lines": []
+      "initial_days_saved": 22,
+      "log_error_lines": [
+        "2026-11-29 23:20:58 [delta] DEBUG ({'content': '<limit_note>This is the output of step 6 (25 limit). You\\'ve used 0.0 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output\": \"mark fundamental\\\\nmark_price {\\\\u0027A\\\\u0027: 9760, \\\\u0027B\\\\u0027: 9760, \\\\u0027C1\\\\u0027: 9216, \\\\u0027C2\\",
+        "  \"output\": \"total 24\\ndrwxr-xr-x 2 root root 4096 Nov 29 21:33 .\\ndrwxr-xr-x 1 root root 4096 Nov 29 21:33 ..\\n-rw-r--r-- 1 root root 9590 Nov 29 21:33 sandbox.py\\n-rw-r--r-- 1 root root 1299 Nov 29 21:33 worker.py\\n===worker===\\n\\\"\\\"\\\"Only generic policy loading and byte transport live in the trad",
+        "2026-11-29 23:21:12 [gamma] DEBUG ({'content': '<limit_note>This is the output of step 12 (25 limit). You\\'ve used 0.01 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output_head\": \"\\\\\"\\\\\"\\\\\"Only generic policy loading and byte transport live in the trading container.\\\\\"\\\\\"\\\\\"\\\\n\\\\nimp",
+        "  \"output_head\": \"\\\"\\\"\\\"Only generic policy loading and byte transport live in the trading container.\\\"\\\"\\\"\\n\\nimport os\\nimport struct\\nimport sys\\n\\nfrom sandbox import policy_worker\\n\\n\\nclass Connection:\\n    def __init__(self):\\n        self.reader = os.fdopen(os.dup(0), \\\"rb\\\", buffering=0)\\n ",
+        "2026-11-29 23:21:41 [alpha] DEBUG ({'content': '<limit_note>This is the output of step 14 (25 limit). You\\'ve used 0.01 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output\": \"  256 /opt/marketclash/sandbox.py\\\\n   42 /opt/marketclash/worker.py\\\\n  298 total\\\\n==== sandbox ====\\\\n\\\\\"\\",
+        "  \"output\": \"  256 /opt/marketclash/sandbox.py\\n   42 /opt/marketclash/worker.py\\n  298 total\\n==== sandbox ====\\n\\\"\\\"\\\"Runs one submitted bot in an isolated worker process.\\n\\nThe bot\\u0027s `on_step(observation)` executes in a child process. Messages cross the process\\nboundary as JSON bytes (neve"
+      ]
     },
     {
       "run_id": "d41-s5-r05-t25-rep03",
@@ -393,10 +403,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0024987144,
-              "mtime": 1795994446.2890198
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0221350248,
+              "mtime": 1795994806.961594
             }
           ]
         },
@@ -405,10 +415,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0021269528,
-              "mtime": 1795994450.4570599
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0122016832,
+              "mtime": 1795994701.735534
             }
           ]
         },
@@ -417,10 +427,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 2,
-              "exit_status": "",
-              "cost_usd": 0.0004626272,
-              "mtime": 1795994431.2088747
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0136523688,
+              "mtime": 1795994725.841776
             }
           ]
         },
@@ -429,20 +439,20 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0026143992,
-              "mtime": 1795994450.4820602
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0136464776,
+              "mtime": 1795994703.7675543
             }
           ]
         }
       ],
-      "calls": 24,
-      "cost_usd": 0.0077026936,
+      "calls": 100,
+      "cost_usd": 0.0616355544,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 17,
       "log_error_lines": []
     },
     {
@@ -467,10 +477,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 3,
-              "exit_status": "",
-              "cost_usd": 0.0006750128,
-              "mtime": 1795994451.805073
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0204941072,
+              "mtime": 1795994836.5898945
             }
           ]
         },
@@ -479,10 +489,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 6,
-              "exit_status": "",
-              "cost_usd": 0.0030840544000000003,
-              "mtime": 1795994447.980036
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.027389107200000002,
+              "mtime": 1795994888.497423
             }
           ]
         },
@@ -491,10 +501,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 3,
-              "exit_status": "",
-              "cost_usd": 0.0006575127999999999,
-              "mtime": 1795994452.0520754
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0217815528,
+              "mtime": 1795994882.3093598
             }
           ]
         },
@@ -503,20 +513,20 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0026856984000000004,
-              "mtime": 1795994450.987065
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.02257304,
+              "mtime": 1795994846.9409997
             }
           ]
         }
       ],
-      "calls": 19,
-      "cost_usd": 0.0071022784,
+      "calls": 120,
+      "cost_usd": 0.09223780720000001,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 10,
       "log_error_lines": []
     },
     {
@@ -541,10 +551,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0025347336,
-              "mtime": 1795994451.2280674
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.018923144800000007,
+              "mtime": 1795994759.0741103
             }
           ]
         },
@@ -553,10 +563,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0024630311999999997,
-              "mtime": 1795994444.9000063
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.020570636800000004,
+              "mtime": 1795994962.0441751
             }
           ]
         },
@@ -565,10 +575,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 9,
-              "exit_status": "",
-              "cost_usd": 0.0022831199999999996,
-              "mtime": 1795994446.30602
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020986117599999996,
+              "mtime": 1795994910.1856444
             }
           ]
         },
@@ -577,16 +587,16 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0027383608000000003,
-              "mtime": 1795994452.1490762
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.021416186400000002,
+              "mtime": 1795994864.6371799
             }
           ]
         }
       ],
-      "calls": 31,
-      "cost_usd": 0.0100192456,
+      "calls": 140,
+      "cost_usd": 0.0818960856,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -615,10 +625,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 5,
+              "calls": 31,
               "exit_status": "",
-              "cost_usd": 0.0016552759999999998,
-              "mtime": 1795994442.5969841
+              "cost_usd": 0.023862714399999995,
+              "mtime": 1795994970.9412663
             }
           ]
         },
@@ -627,10 +637,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0025380208,
-              "mtime": 1795994444.9320068
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.02444555679999999,
+              "mtime": 1795994859.9691322
             }
           ]
         },
@@ -639,10 +649,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0024824072,
-              "mtime": 1795994446.937026
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.018993576000000005,
+              "mtime": 1795994783.1773536
             }
           ]
         },
@@ -651,21 +661,24 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 7,
+              "calls": 28,
               "exit_status": "",
-              "cost_usd": 0.0026771696,
-              "mtime": 1795994451.405069
+              "cost_usd": 0.0285309136,
+              "mtime": 1795994952.4580767
             }
           ]
         }
       ],
-      "calls": 26,
-      "cost_usd": 0.009352873599999999,
+      "calls": 129,
+      "cost_usd": 0.09583276079999999,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
       "initial_days_saved": 0,
-      "log_error_lines": []
+      "log_error_lines": [
+        "2026-11-29 23:20:59 [delta] DEBUG ({'content': '<limit_note>This is the output of step 11 (35 limit). You\\'ve used 0.0 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output_head\": \"\\\\\"\\\\\"\\\\\"Runs one submitted bot in an isolated worker process.\\\\n\\\\nThe bot\\\\u0027s `on_step(observation)",
+        "  \"output_head\": \"\\\"\\\"\\\"Runs one submitted bot in an isolated worker process.\\n\\nThe bot\\u0027s `on_step(observation)` executes in a child process. Messages cross the process\\nboundary as JSON bytes (never pickle), so bot code cannot smuggle objects into the runner.\\nWhen the runner is root (inside "
+      ]
     },
     {
       "run_id": "d41-s5-r05-t35-rep03",
@@ -689,10 +702,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 9,
-              "exit_status": "",
-              "cost_usd": 0.0027362104,
-              "mtime": 1795994444.0599983
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0200139464,
+              "mtime": 1795994791.6864395
             }
           ]
         },
@@ -701,10 +714,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 10,
-              "exit_status": "",
-              "cost_usd": 0.0029466192,
-              "mtime": 1795994450.2540581
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0228464488,
+              "mtime": 1795994874.0882761
             }
           ]
         },
@@ -713,10 +726,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0027605368000000003,
-              "mtime": 1795994449.9890554
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0166052712,
+              "mtime": 1795994895.9014986
             }
           ]
         },
@@ -725,20 +738,20 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0021881328,
-              "mtime": 1795994448.37704
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.023197333599999995,
+              "mtime": 1795994902.606567
             }
           ]
         }
       ],
-      "calls": 34,
-      "cost_usd": 0.010631499199999998,
+      "calls": 140,
+      "cost_usd": 0.08266299999999999,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 8,
       "log_error_lines": []
     },
     {
@@ -763,10 +776,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 7,
-              "exit_status": "",
-              "cost_usd": 0.0032991504000000004,
-              "mtime": 1795994451.3210683
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.022904106400000002,
+              "mtime": 1795994927.7128234
             }
           ]
         },
@@ -775,10 +788,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 2,
-              "exit_status": "",
-              "cost_usd": 0.0003913392,
-              "mtime": 1795994430.080864
+              "calls": 39,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019207652799999995,
+              "mtime": 1795994895.1414907
             }
           ]
         },
@@ -787,10 +800,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 8,
+              "calls": 37,
               "exit_status": "",
-              "cost_usd": 0.0031552136,
-              "mtime": 1795994450.563061
+              "cost_usd": 0.021276276,
+              "mtime": 1795994972.2122793
             }
           ]
         },
@@ -799,16 +812,16 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 4,
+              "calls": 34,
               "exit_status": "",
-              "cost_usd": 0.0009659384,
-              "mtime": 1795994433.012892
+              "cost_usd": 0.022032331999999995,
+              "mtime": 1795994968.085237
             }
           ]
         }
       ],
-      "calls": 21,
-      "cost_usd": 0.0078116416000000004,
+      "calls": 150,
+      "cost_usd": 0.08542036719999999,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -837,10 +850,10 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 10,
-              "exit_status": "",
-              "cost_usd": 0.0026309975999999997,
-              "mtime": 1795994450.565061
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.022039931199999994,
+              "mtime": 1795994761.9101388
             }
           ]
         },
@@ -849,10 +862,10 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
-              "calls": 6,
+              "calls": 38,
               "exit_status": "",
-              "cost_usd": 0.0022671656,
-              "mtime": 1795994446.2720196
+              "cost_usd": 0.027312863200000002,
+              "mtime": 1795994964.6392016
             }
           ]
         },
@@ -861,10 +874,10 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0024797863999999996,
-              "mtime": 1795994447.3720303
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.024172719199999998,
+              "mtime": 1795994942.0979707
             }
           ]
         },
@@ -873,16 +886,16 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 10,
+              "calls": 38,
               "exit_status": "",
-              "cost_usd": 0.0025690392,
-              "mtime": 1795994450.2080576
+              "cost_usd": 0.025303812800000006,
+              "mtime": 1795994960.9261637
             }
           ]
         }
       ],
-      "calls": 34,
-      "cost_usd": 0.009946988799999999,
+      "calls": 156,
+      "cost_usd": 0.0988293264,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -891,13 +904,13 @@
     }
   ],
   "active": 12,
-  "api_calls": 316,
+  "api_calls": 1375,
   "storage": {
     "/": {
-      "free_gib": 22.29
+      "free_gib": 21.53
     },
     "/data": {
-      "free_gib": 287.92
+      "free_gib": 286.25
     }
   }
 }

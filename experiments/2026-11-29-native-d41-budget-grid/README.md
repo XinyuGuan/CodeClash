@@ -9,6 +9,15 @@ At 2026-11-29 23:16:42 UTC (15:16:42 PST), 12 further trajectories started concu
 These are full R5 trajectories from the grid, not extra pilots. Status: 2 completed, 12 running,
 186 prepared and not yet launched. Automatic replacement of completed jobs is not enabled.
 
+## Dispatch order — user update, 2026-11-29
+
+Finish the twelve already running trajectories with their existing settings. Do not
+start additional trajectories automatically when slots open. The user will choose the
+subsequent order. Their preferred next setting is **R25 / T40, eight repetitions**:
+`d41-s5-r25-t40-rep01` through `d41-s5-r25-t40-rep08`. These eight are recorded as the
+next preference; none has been launched or scheduled. Other pending settings retain
+no automatic launch order. Training configurations and current services are unchanged.
+
 ## Frozen training settings
 
 - Four persistent native CodeClash developer containers: alpha, beta, gamma, delta.

@@ -2064,5 +2064,27 @@
   ],
   "running_runs": 12,
   "started_at_utc": "2026-11-29T23:16:42Z",
-  "automatic_queue_enabled": false
+  "automatic_queue_enabled": false,
+  "dispatch_policy": {
+    "updated_on": "2026-11-29",
+    "current_batch": "Let the twelve launched trajectories finish unchanged.",
+    "automatic_dispatch": false,
+    "subsequent_order": "User chooses the order after this batch.",
+    "preferred_next_setting": {
+      "rounds": 25,
+      "step_limit": 40,
+      "repetitions": 8,
+      "run_ids": [
+        "d41-s5-r25-t40-rep01",
+        "d41-s5-r25-t40-rep02",
+        "d41-s5-r25-t40-rep03",
+        "d41-s5-r25-t40-rep04",
+        "d41-s5-r25-t40-rep05",
+        "d41-s5-r25-t40-rep06",
+        "d41-s5-r25-t40-rep07",
+        "d41-s5-r25-t40-rep08"
+      ],
+      "status": "recorded_preference_not_launched_or_scheduled"
+    }
+  }
 }

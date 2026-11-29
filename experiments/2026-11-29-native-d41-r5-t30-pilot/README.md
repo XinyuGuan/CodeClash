@@ -3,6 +3,8 @@
 Prepared 2026-11-29 on `codex/marketclash-native-rebuild` after the native scaffold regression checks.
 These are two real-model runs on the 16-core server, not a launch of the remaining grid.
 
+**Both trials completed successfully on 2026-11-29.** Elapsed times: 55m33s and 59m30s. All 40 developed programs passed validation and executed without errors or timeouts. See [final results](results/summary.json) and the [completion record](progress/README.md).
+
 | Setting | Value |
 |---|---|
 | Players | alpha, beta, gamma, delta; four independent DeepSeek V4.1 Flash coding agents |

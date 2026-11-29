@@ -1,0 +1,265 @@
+{
+  "observed_at_utc": "2026-11-29T21:50:35.719910+00:00",
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t30-rep01",
+      "unit": {
+        "MainPID": "1548289",
+        "ExecMainStartTimestamp": "Sun 2026-11-29 21:35:14 UTC",
+        "ExecMainStatus": "0",
+        "MemoryCurrent": "974938112",
+        "CPUUsageNSec": "1234999729000",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "path": "/data/marketclash-native/2026-11-29-d41-r5-t30/runs/d41-s5-r05-t30-rep01/PvpTournament.MarketClash.r5.s32.p4.alpha.beta.delta.gamma.261129213515",
+      "scored_rounds": [
+        0,
+        1
+      ],
+      "scores": {
+        "0": {
+          "gamma": 0.0,
+          "delta": 0.0,
+          "alpha": 0.0,
+          "beta": 0.0
+        },
+        "1": {
+          "gamma": 148.58,
+          "delta": -10.84,
+          "alpha": 8.38,
+          "beta": 10.8
+        }
+      },
+      "scoring_in_progress": [],
+      "agents": {
+        "gamma": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.019919838400000004,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 841690,
+            "output_tokens": 32112,
+            "updated_at_utc": "2026-11-29T21:44:47.974720+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 16,
+            "recorded_cost_usd": 0.0086496704,
+            "exit_status": "",
+            "assistant_responses": 16,
+            "input_tokens": 225017,
+            "output_tokens": 11973,
+            "updated_at_utc": "2026-11-29T21:50:29.334404+00:00"
+          }
+        ],
+        "alpha": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0318231256,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1149054,
+            "output_tokens": 52029,
+            "updated_at_utc": "2026-11-29T21:45:49.831403+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 18,
+            "recorded_cost_usd": 0.0085069376,
+            "exit_status": "",
+            "assistant_responses": 18,
+            "input_tokens": 345673,
+            "output_tokens": 9573,
+            "updated_at_utc": "2026-11-29T21:50:06.968168+00:00"
+          }
+        ],
+        "beta": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0238976192,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 945082,
+            "output_tokens": 38490,
+            "updated_at_utc": "2026-11-29T21:45:14.469013+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 13,
+            "recorded_cost_usd": 0.0077532448,
+            "exit_status": "",
+            "assistant_responses": 13,
+            "input_tokens": 159927,
+            "output_tokens": 12663,
+            "updated_at_utc": "2026-11-29T21:50:34.638460+00:00"
+          }
+        ],
+        "delta": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.027021752799999996,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 988726,
+            "output_tokens": 46321,
+            "updated_at_utc": "2026-11-29T21:45:22.425101+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 16,
+            "recorded_cost_usd": 0.009797765600000001,
+            "exit_status": "",
+            "assistant_responses": 16,
+            "input_tokens": 274642,
+            "output_tokens": 12733,
+            "updated_at_utc": "2026-11-29T21:50:18.101285+00:00"
+          }
+        ]
+      },
+      "recorded_cost_usd": 0.13737,
+      "api_calls": 183,
+      "service_error_logs": []
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep02",
+      "unit": {
+        "MainPID": "1548294",
+        "ExecMainStartTimestamp": "Sun 2026-11-29 21:35:14 UTC",
+        "ExecMainStatus": "0",
+        "MemoryCurrent": "752111616",
+        "CPUUsageNSec": "626585026000",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "path": "/data/marketclash-native/2026-11-29-d41-r5-t30/runs/d41-s5-r05-t30-rep02/PvpTournament.MarketClash.r5.s32.p4.alpha.beta.delta.gamma.261129213515",
+      "scored_rounds": [
+        0,
+        1
+      ],
+      "scores": {
+        "0": {
+          "alpha": 0.0,
+          "gamma": 0.0,
+          "delta": 0.0,
+          "beta": 0.0
+        },
+        "1": {
+          "alpha": -3.73,
+          "gamma": -1.23,
+          "delta": 27.05,
+          "beta": 54.05
+        }
+      },
+      "scoring_in_progress": [],
+      "agents": {
+        "gamma": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.025807017600000003,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1006716,
+            "output_tokens": 41488,
+            "updated_at_utc": "2026-11-29T21:44:43.325668+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 10,
+            "recorded_cost_usd": 0.006028204,
+            "exit_status": "",
+            "assistant_responses": 10,
+            "input_tokens": 152175,
+            "output_tokens": 6670,
+            "updated_at_utc": "2026-11-29T21:50:33.374447+00:00"
+          }
+        ],
+        "alpha": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.029234996,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 948141,
+            "output_tokens": 51958,
+            "updated_at_utc": "2026-11-29T21:47:04.988222+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 12,
+            "recorded_cost_usd": 0.0063900536,
+            "exit_status": "",
+            "assistant_responses": 12,
+            "input_tokens": 167763,
+            "output_tokens": 8378,
+            "updated_at_utc": "2026-11-29T21:50:29.414405+00:00"
+          }
+        ],
+        "beta": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.023633864799999998,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 696580,
+            "output_tokens": 41275,
+            "updated_at_utc": "2026-11-29T21:43:19.795730+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 9,
+            "recorded_cost_usd": 0.0052198439999999995,
+            "exit_status": "",
+            "assistant_responses": 9,
+            "input_tokens": 94916,
+            "output_tokens": 7277,
+            "updated_at_utc": "2026-11-29T21:50:31.664429+00:00"
+          }
+        ],
+        "delta": [
+          {
+            "round": 1,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.024089262400000002,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 811077,
+            "output_tokens": 41483,
+            "updated_at_utc": "2026-11-29T21:45:13.399001+00:00"
+          },
+          {
+            "round": 2,
+            "api_calls": 14,
+            "recorded_cost_usd": 0.0052576944,
+            "exit_status": "",
+            "assistant_responses": 14,
+            "input_tokens": 164614,
+            "output_tokens": 6028,
+            "updated_at_utc": "2026-11-29T21:50:17.802282+00:00"
+          }
+        ]
+      },
+      "recorded_cost_usd": 0.125661,
+      "api_calls": 165,
+      "service_error_logs": []
+    }
+  ],
+  "storage": {
+    "/": {
+      "free_gib": 24.76,
+      "used_gib": 51.67
+    },
+    "/data": {
+      "free_gib": 290.82,
+      "used_gib": 175.25
+    }
+  }
+}

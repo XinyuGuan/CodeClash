@@ -1,21 +1,25 @@
 {
-  "observed_at_utc": "2026-11-29T21:50:35.719910+00:00",
+  "observed_at_utc": "2026-11-29T22:36:22.861280+00:00",
   "runs": [
     {
       "run_id": "d41-s5-r05-t30-rep01",
       "unit": {
-        "MainPID": "1548289",
-        "ExecMainStartTimestamp": "Sun 2026-11-29 21:35:14 UTC",
+        "MainPID": "0",
+        "ExecMainStartTimestamp": "",
         "ExecMainStatus": "0",
-        "MemoryCurrent": "974938112",
-        "CPUUsageNSec": "1234999729000",
-        "ActiveState": "active",
-        "SubState": "running"
+        "MemoryCurrent": "[not set]",
+        "CPUUsageNSec": "[not set]",
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "path": "/data/marketclash-native/2026-11-29-d41-r5-t30/runs/d41-s5-r05-t30-rep01/PvpTournament.MarketClash.r5.s32.p4.alpha.beta.delta.gamma.261129213515",
       "scored_rounds": [
         0,
-        1
+        1,
+        2,
+        3,
+        4,
+        5
       ],
       "scores": {
         "0": {
@@ -29,6 +33,30 @@
           "delta": -10.84,
           "alpha": 8.38,
           "beta": 10.8
+        },
+        "2": {
+          "gamma": 16.07,
+          "delta": 228.08,
+          "alpha": 76.82,
+          "beta": 17.66
+        },
+        "3": {
+          "gamma": 88.96,
+          "delta": 229.13,
+          "alpha": 60.52,
+          "beta": 11.13
+        },
+        "4": {
+          "gamma": 80.64,
+          "delta": 471.39,
+          "alpha": 226.48,
+          "beta": 76.38
+        },
+        "5": {
+          "gamma": 18.63,
+          "delta": 373.04,
+          "alpha": 269.87,
+          "beta": 49.15
         }
       },
       "scoring_in_progress": [],
@@ -46,13 +74,43 @@
           },
           {
             "round": 2,
-            "api_calls": 16,
-            "recorded_cost_usd": 0.0086496704,
-            "exit_status": "",
-            "assistant_responses": 16,
-            "input_tokens": 225017,
-            "output_tokens": 11973,
-            "updated_at_utc": "2026-11-29T21:50:29.334404+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.017918359199999997,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 792020,
+            "output_tokens": 26645,
+            "updated_at_utc": "2026-11-29T21:54:58.981210+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.024174948,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1132656,
+            "output_tokens": 35105,
+            "updated_at_utc": "2026-11-29T22:06:23.529147+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.028470534399999997,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1211853,
+            "output_tokens": 44345,
+            "updated_at_utc": "2026-11-29T22:15:56.025850+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0239846992,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1084890,
+            "output_tokens": 34516,
+            "updated_at_utc": "2026-11-29T22:26:34.408258+00:00"
           }
         ],
         "alpha": [
@@ -68,13 +126,43 @@
           },
           {
             "round": 2,
-            "api_calls": 18,
-            "recorded_cost_usd": 0.0085069376,
-            "exit_status": "",
-            "assistant_responses": 18,
-            "input_tokens": 345673,
-            "output_tokens": 9573,
-            "updated_at_utc": "2026-11-29T21:50:06.968168+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.017701952799999997,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 863526,
+            "output_tokens": 23443,
+            "updated_at_utc": "2026-11-29T21:53:24.665236+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.023123156000000002,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1097886,
+            "output_tokens": 34051,
+            "updated_at_utc": "2026-11-29T22:05:54.818859+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0344893304,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1318170,
+            "output_tokens": 58829,
+            "updated_at_utc": "2026-11-29T22:18:03.423967+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.021161952,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1166542,
+            "output_tokens": 25534,
+            "updated_at_utc": "2026-11-29T22:27:37.187070+00:00"
           }
         ],
         "beta": [
@@ -90,13 +178,43 @@
           },
           {
             "round": 2,
-            "api_calls": 13,
-            "recorded_cost_usd": 0.0077532448,
-            "exit_status": "",
-            "assistant_responses": 13,
-            "input_tokens": 159927,
-            "output_tokens": 12663,
-            "updated_at_utc": "2026-11-29T21:50:34.638460+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0249581752,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 874657,
+            "output_tokens": 43176,
+            "updated_at_utc": "2026-11-29T21:55:48.638720+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.020534516799999996,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 874878,
+            "output_tokens": 30128,
+            "updated_at_utc": "2026-11-29T22:03:59.750702+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.025589989599999998,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1320907,
+            "output_tokens": 35362,
+            "updated_at_utc": "2026-11-29T22:14:58.603836+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.032026629599999995,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 973290,
+            "output_tokens": 53781,
+            "updated_at_utc": "2026-11-29T22:28:18.079592+00:00"
           }
         ],
         "delta": [
@@ -112,35 +230,69 @@
           },
           {
             "round": 2,
-            "api_calls": 16,
-            "recorded_cost_usd": 0.009797765600000001,
-            "exit_status": "",
-            "assistant_responses": 16,
-            "input_tokens": 274642,
-            "output_tokens": 12733,
-            "updated_at_utc": "2026-11-29T21:50:18.101285+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.027075277600000003,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1014000,
+            "output_tokens": 44149,
+            "updated_at_utc": "2026-11-29T21:56:01.950857+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 29,
+            "recorded_cost_usd": 0.020253743999999997,
+            "exit_status": "Submitted",
+            "assistant_responses": 29,
+            "input_tokens": 820930,
+            "output_tokens": 31798,
+            "updated_at_utc": "2026-11-29T22:04:52.372231+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.021224783999999997,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1171933,
+            "output_tokens": 28853,
+            "updated_at_utc": "2026-11-29T22:16:23.787326+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0138917968,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 848575,
+            "output_tokens": 15837,
+            "updated_at_utc": "2026-11-29T22:27:16.199800+00:00"
           }
         ]
       },
-      "recorded_cost_usd": 0.13737,
-      "api_calls": 183,
+      "recorded_cost_usd": 0.479242,
+      "api_calls": 599,
       "service_error_logs": []
     },
     {
       "run_id": "d41-s5-r05-t30-rep02",
       "unit": {
-        "MainPID": "1548294",
-        "ExecMainStartTimestamp": "Sun 2026-11-29 21:35:14 UTC",
+        "MainPID": "0",
+        "ExecMainStartTimestamp": "",
         "ExecMainStatus": "0",
-        "MemoryCurrent": "752111616",
-        "CPUUsageNSec": "626585026000",
-        "ActiveState": "active",
-        "SubState": "running"
+        "MemoryCurrent": "[not set]",
+        "CPUUsageNSec": "[not set]",
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "path": "/data/marketclash-native/2026-11-29-d41-r5-t30/runs/d41-s5-r05-t30-rep02/PvpTournament.MarketClash.r5.s32.p4.alpha.beta.delta.gamma.261129213515",
       "scored_rounds": [
         0,
-        1
+        1,
+        2,
+        3,
+        4,
+        5
       ],
       "scores": {
         "0": {
@@ -154,6 +306,30 @@
           "gamma": -1.23,
           "delta": 27.05,
           "beta": 54.05
+        },
+        "2": {
+          "alpha": 14.44,
+          "gamma": 24.72,
+          "delta": 39.0,
+          "beta": 39.82
+        },
+        "3": {
+          "alpha": 13.86,
+          "gamma": -11.45,
+          "delta": 25.14,
+          "beta": 34.99
+        },
+        "4": {
+          "alpha": 15.23,
+          "gamma": 17.92,
+          "delta": 14.67,
+          "beta": 12.18
+        },
+        "5": {
+          "alpha": 11.18,
+          "gamma": 56.56,
+          "delta": 41.33,
+          "beta": 17.76
         }
       },
       "scoring_in_progress": [],
@@ -171,13 +347,43 @@
           },
           {
             "round": 2,
-            "api_calls": 10,
-            "recorded_cost_usd": 0.006028204,
-            "exit_status": "",
-            "assistant_responses": 10,
-            "input_tokens": 152175,
-            "output_tokens": 6670,
-            "updated_at_utc": "2026-11-29T21:50:33.374447+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0249460064,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1023469,
+            "output_tokens": 39565,
+            "updated_at_utc": "2026-11-29T21:55:35.483585+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0216549984,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1015862,
+            "output_tokens": 30954,
+            "updated_at_utc": "2026-11-29T22:06:08.028991+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0156596832,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1056088,
+            "output_tokens": 15604,
+            "updated_at_utc": "2026-11-29T22:18:54.386770+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.035454092799999996,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1158862,
+            "output_tokens": 59350,
+            "updated_at_utc": "2026-11-29T22:31:39.116100+00:00"
           }
         ],
         "alpha": [
@@ -193,13 +399,43 @@
           },
           {
             "round": 2,
-            "api_calls": 12,
-            "recorded_cost_usd": 0.0063900536,
-            "exit_status": "",
-            "assistant_responses": 12,
-            "input_tokens": 167763,
-            "output_tokens": 8378,
-            "updated_at_utc": "2026-11-29T21:50:29.414405+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.024142501599999998,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 981418,
+            "output_tokens": 38301,
+            "updated_at_utc": "2026-11-29T21:57:17.057625+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0336339304,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1468251,
+            "output_tokens": 54360,
+            "updated_at_utc": "2026-11-29T22:10:56.324016+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0253107736,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1091803,
+            "output_tokens": 40294,
+            "updated_at_utc": "2026-11-29T22:20:17.639037+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.030992449599999996,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 1466040,
+            "output_tokens": 44338,
+            "updated_at_utc": "2026-11-29T22:32:03.714401+00:00"
           }
         ],
         "beta": [
@@ -215,13 +451,43 @@
           },
           {
             "round": 2,
-            "api_calls": 9,
-            "recorded_cost_usd": 0.0052198439999999995,
-            "exit_status": "",
-            "assistant_responses": 9,
-            "input_tokens": 94916,
-            "output_tokens": 7277,
-            "updated_at_utc": "2026-11-29T21:50:31.664429+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.023947005599999995,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 981698,
+            "output_tokens": 38363,
+            "updated_at_utc": "2026-11-29T21:57:48.029941+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.024392838400000002,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 977333,
+            "output_tokens": 36865,
+            "updated_at_utc": "2026-11-29T22:07:13.962652+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.015914080000000004,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 835925,
+            "output_tokens": 19985,
+            "updated_at_utc": "2026-11-29T22:17:58.866894+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 28,
+            "recorded_cost_usd": 0.024969778400000003,
+            "exit_status": "Submitted",
+            "assistant_responses": 28,
+            "input_tokens": 1077563,
+            "output_tokens": 34834,
+            "updated_at_utc": "2026-11-29T22:29:10.712258+00:00"
           }
         ],
         "delta": [
@@ -237,29 +503,59 @@
           },
           {
             "round": 2,
-            "api_calls": 14,
-            "recorded_cost_usd": 0.0052576944,
-            "exit_status": "",
-            "assistant_responses": 14,
-            "input_tokens": 164614,
-            "output_tokens": 6028,
-            "updated_at_utc": "2026-11-29T21:50:17.802282+00:00"
+            "api_calls": 30,
+            "recorded_cost_usd": 0.021188496000000005,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 781927,
+            "output_tokens": 33367,
+            "updated_at_utc": "2026-11-29T21:56:41.729264+00:00"
+          },
+          {
+            "round": 3,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0166457592,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 858208,
+            "output_tokens": 24315,
+            "updated_at_utc": "2026-11-29T22:06:44.248354+00:00"
+          },
+          {
+            "round": 4,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.0171304,
+            "exit_status": "Submitted",
+            "assistant_responses": 30,
+            "input_tokens": 774593,
+            "output_tokens": 24701,
+            "updated_at_utc": "2026-11-29T22:18:21.033247+00:00"
+          },
+          {
+            "round": 5,
+            "api_calls": 30,
+            "recorded_cost_usd": 0.022579412800000007,
+            "exit_status": "LimitsExceeded",
+            "assistant_responses": 30,
+            "input_tokens": 1125091,
+            "output_tokens": 30641,
+            "updated_at_utc": "2026-11-29T22:28:46.661955+00:00"
           }
         ]
       },
-      "recorded_cost_usd": 0.125661,
-      "api_calls": 165,
+      "recorded_cost_usd": 0.481327,
+      "api_calls": 598,
       "service_error_logs": []
     }
   ],
   "storage": {
     "/": {
-      "free_gib": 24.76,
-      "used_gib": 51.67
+      "free_gib": 23.05,
+      "used_gib": 53.38
     },
     "/data": {
-      "free_gib": 290.82,
-      "used_gib": 175.25
+      "free_gib": 288.71,
+      "used_gib": 177.36
     }
   }
 }

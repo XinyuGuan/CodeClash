@@ -1,0 +1,171 @@
+{
+  "observed_at_utc": "2026-11-29T22:35:09.944202+00:00",
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t30-rep01",
+      "round_archives": [
+        {
+          "file": "round_0.tar.gz",
+          "bytes": 2410448,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_1.tar.gz",
+          "bytes": 4374285,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_2.tar.gz",
+          "bytes": 5368470,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_3.tar.gz",
+          "bytes": 5235609,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_4.tar.gz",
+          "bytes": 5418021,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_5.tar.gz",
+          "bytes": 5364454,
+          "members": 204,
+          "day_files": 32
+        }
+      ],
+      "containers": [
+        {
+          "container": "cbf2c1cded177973f7708a600e8333c0c56a07dab4d8bb732d67e72eed075170",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "29c4e6ae277c7f0e5f15334375f41a7255ea07b043b5eb2a8d44735986b49ced",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "1f78243c52aeda6ecfe8f25eed3e3c8830d09cd635669ebe46809587b56f367d",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "73a4569c6700638cb7b8078f54a76eff4dfda5568536a4ba6431c9dca380ce70",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "3259d7cb8de1031af686a8d76ce147ad06ff2c655e30b5b59c0fe1352130c826",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        }
+      ],
+      "service_events": [
+        {
+          "utc": "2026-11-29T21:35:14.057922+00:00",
+          "message": "Started marketclash-native-d41-s5-r05-t30-rep01.service - Native CodeClash authorized two-run trial d41-s5-r05-t30-rep01."
+        },
+        {
+          "utc": "2026-11-29T22:30:47.417982+00:00",
+          "message": "marketclash-native-d41-s5-r05-t30-rep01.service: Deactivated successfully."
+        }
+      ]
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep02",
+      "round_archives": [
+        {
+          "file": "round_0.tar.gz",
+          "bytes": 2414876,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_1.tar.gz",
+          "bytes": 2751201,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_2.tar.gz",
+          "bytes": 3046187,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_3.tar.gz",
+          "bytes": 3099318,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_4.tar.gz",
+          "bytes": 2887293,
+          "members": 204,
+          "day_files": 32
+        },
+        {
+          "file": "round_5.tar.gz",
+          "bytes": 2972893,
+          "members": 204,
+          "day_files": 32
+        }
+      ],
+      "containers": [
+        {
+          "container": "0d368e6696b6b23a85fa987dda3d3294a1585bfc6a1096c4c4172a648d2665dd",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "d1ef72f639d55e8fb9fd4d596bdc783917fe2143467869212a915ddf3e21af9c",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "6234404419fcd8180e63dabf574e94676818bc523df6848fb0e38f6767c206e7",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "90341999a73134f0f2d8b246d2930aca21a0cfeb1c2f2ed2f260155a941ce40d",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        },
+        {
+          "container": "e20d522c499fdcfc9ec4e7682f4e556120adaa711902531680404846d5377de8",
+          "running": false,
+          "oom_killed": false,
+          "exit_code": 137
+        }
+      ],
+      "service_events": [
+        {
+          "utc": "2026-11-29T21:35:14.068705+00:00",
+          "message": "Started marketclash-native-d41-s5-r05-t30-rep02.service - Native CodeClash authorized two-run trial d41-s5-r05-t30-rep02."
+        },
+        {
+          "utc": "2026-11-29T22:34:43.652029+00:00",
+          "message": "marketclash-native-d41-s5-r05-t30-rep02.service: Deactivated successfully."
+        }
+      ]
+    }
+  ]
+}

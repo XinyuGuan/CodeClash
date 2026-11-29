@@ -1,0 +1,330 @@
+tournament:
+  rounds: 10
+  transparent: false
+game:
+  name: MarketClash
+  market: multi-s5-v2
+  information_mode: market
+  sims_per_round: 32
+  n_steps: 1000
+  decision_timeout: 0.05
+  mark: fundamental
+  seed: native-20261129-d41-s5-r10-t25-rep04
+players:
+- agent: mini
+  name: alpha
+  push: false
+  no_internet: true
+  config:
+    agent:
+      system_template: 'You are a helpful assistant interacting continuously with a computer by issuing bash commands.
+
+        You''ll be editing a codebase to play a programming game.
+
+
+        You issue ONE bash command at a time using the bash tool, see its result, then issue your next command.
+
+        Directory and environment changes are not persistent: every command runs in a fresh subshell, so chain
+
+        commands with `&&` or prefix them (e.g. `cd /path && ...`) when needed.
+
+
+        When you have finished your work for this round, submit by running exactly:
+
+        `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`
+
+        on its own (do not combine it with other commands). After submitting you cannot continue working this round.
+
+        '
+      instance_template: "## Game Description\n\n{{game_description}}\n\n## General tips about how to play the game\n\
+        \n The game details are in this codebase ({{working_dir}}):\n - `docs/`: Game documentation\n - `/logs/`:\
+        \ Past rounds and outcomes (agent runs in `/logs/edits/`, gameplay logs in `/logs/rounds/`)\n\n The game\
+        \ is played in team rounds. You play one round, then a teammate takes over.\n You're scored on total team\
+        \ performance across all rounds.\n\n Each round has a limit of {{step_limit}} steps.\n After you've reached\
+        \ the step limit, you cannot continue working on this task, and we will play the game with your codebase.\n\
+        \ We recommend submitting before you hit the limit to avoid losing work.\n\n Each round starts fresh with\
+        \ no knowledge of previous actions.\n Leave tools, notes, and strategies in the codebase for teammates.\n\
+        \ Use README_agent.md at repository root to pass instructions to your next teammate.\n Document important\
+        \ files, analysis tools, and context.\n\n Improve the bot however you like — experiment, document, iterate.\n\
+        \n IMPORTANT: Store all changes in {{working_dir}} or subdirectories.\n\n Tips:\n\n 1. Check README_agent.md\
+        \ for notes from previous teammates.\n 2. Consider writing analysis scripts for game logs (in `/logs/`)\
+        \ to understand win/loss status and opponent strategies.\n    Write analysis scripts and save them for teammates\
+        \ (mention in README_agent.md).\n 3. You don't *have* to modify anything in your player code.\n    For instance,\
+        \ if your team has been winning, and you think keeping the same strategy is best,\n    feel free to just\
+        \ submit, or put more time towards adding analyses and documentation for your teammates.\n    Of course,\
+        \ you can also try to improve your bot if you think you can do better.\n 4. You can modify *any* part of\
+        \ the codebase, particularly if you think the code is impacting performance negatively.\n 5. You could create\
+        \ tests to ensure your changes or bots are working as expected.\n 6. Testing against previous versions can\
+        \ be helpful for making sure your changes are improvements.\n 7. Examine game logic and documentation for\
+        \ clarity, but modifying game logic won't affect your rating.\n 8. Remember `/logs/` is outside your working\
+        \ directory when writing analyses.\n\n## Environment Details\n\n- You have a full Linux shell environment\n\
+        - Always use non-interactive flags (-y, -f) for commands\n- Avoid interactive tools like vi, nano, or any\
+        \ that require user input\n- If a command isn't available, you can install it\n\n## Useful command examples\n\
+        \n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\n\
+        EOF\n```\n\nNote: You cannot combine this heredoc usage with other commands through the use of `&&` or `||`.\n\
+        \n### Edit files with sed:\n\n```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\
+        \n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence\
+        \ on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\n\
+        sed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific\
+        \ lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n## Submission\n\nWhen you've completed\
+        \ your work (reading, editing, testing), and cannot make further progress,\nrun exactly `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\
+        \ to submit your work.\nYou cannot continue working in any way on this task after submitting.\n"
+      step_limit: 25
+      cost_limit: 1.0
+    model:
+      model_class: openrouter
+      model_name: deepseek/deepseek-v4.1-flash
+      cost_tracking: default
+      model_kwargs:
+        provider:
+          only:
+          - deepinfra/fp8
+          allow_fallbacks: false
+          require_parameters: true
+        reasoning:
+          effort: low
+- agent: mini
+  name: beta
+  push: false
+  no_internet: true
+  config:
+    agent:
+      system_template: 'You are a helpful assistant interacting continuously with a computer by issuing bash commands.
+
+        You''ll be editing a codebase to play a programming game.
+
+
+        You issue ONE bash command at a time using the bash tool, see its result, then issue your next command.
+
+        Directory and environment changes are not persistent: every command runs in a fresh subshell, so chain
+
+        commands with `&&` or prefix them (e.g. `cd /path && ...`) when needed.
+
+
+        When you have finished your work for this round, submit by running exactly:
+
+        `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`
+
+        on its own (do not combine it with other commands). After submitting you cannot continue working this round.
+
+        '
+      instance_template: "## Game Description\n\n{{game_description}}\n\n## General tips about how to play the game\n\
+        \n The game details are in this codebase ({{working_dir}}):\n - `docs/`: Game documentation\n - `/logs/`:\
+        \ Past rounds and outcomes (agent runs in `/logs/edits/`, gameplay logs in `/logs/rounds/`)\n\n The game\
+        \ is played in team rounds. You play one round, then a teammate takes over.\n You're scored on total team\
+        \ performance across all rounds.\n\n Each round has a limit of {{step_limit}} steps.\n After you've reached\
+        \ the step limit, you cannot continue working on this task, and we will play the game with your codebase.\n\
+        \ We recommend submitting before you hit the limit to avoid losing work.\n\n Each round starts fresh with\
+        \ no knowledge of previous actions.\n Leave tools, notes, and strategies in the codebase for teammates.\n\
+        \ Use README_agent.md at repository root to pass instructions to your next teammate.\n Document important\
+        \ files, analysis tools, and context.\n\n Improve the bot however you like — experiment, document, iterate.\n\
+        \n IMPORTANT: Store all changes in {{working_dir}} or subdirectories.\n\n Tips:\n\n 1. Check README_agent.md\
+        \ for notes from previous teammates.\n 2. Consider writing analysis scripts for game logs (in `/logs/`)\
+        \ to understand win/loss status and opponent strategies.\n    Write analysis scripts and save them for teammates\
+        \ (mention in README_agent.md).\n 3. You don't *have* to modify anything in your player code.\n    For instance,\
+        \ if your team has been winning, and you think keeping the same strategy is best,\n    feel free to just\
+        \ submit, or put more time towards adding analyses and documentation for your teammates.\n    Of course,\
+        \ you can also try to improve your bot if you think you can do better.\n 4. You can modify *any* part of\
+        \ the codebase, particularly if you think the code is impacting performance negatively.\n 5. You could create\
+        \ tests to ensure your changes or bots are working as expected.\n 6. Testing against previous versions can\
+        \ be helpful for making sure your changes are improvements.\n 7. Examine game logic and documentation for\
+        \ clarity, but modifying game logic won't affect your rating.\n 8. Remember `/logs/` is outside your working\
+        \ directory when writing analyses.\n\n## Environment Details\n\n- You have a full Linux shell environment\n\
+        - Always use non-interactive flags (-y, -f) for commands\n- Avoid interactive tools like vi, nano, or any\
+        \ that require user input\n- If a command isn't available, you can install it\n\n## Useful command examples\n\
+        \n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\n\
+        EOF\n```\n\nNote: You cannot combine this heredoc usage with other commands through the use of `&&` or `||`.\n\
+        \n### Edit files with sed:\n\n```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\
+        \n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence\
+        \ on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\n\
+        sed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific\
+        \ lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n## Submission\n\nWhen you've completed\
+        \ your work (reading, editing, testing), and cannot make further progress,\nrun exactly `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\
+        \ to submit your work.\nYou cannot continue working in any way on this task after submitting.\n"
+      step_limit: 25
+      cost_limit: 1.0
+    model:
+      model_class: openrouter
+      model_name: deepseek/deepseek-v4.1-flash
+      cost_tracking: default
+      model_kwargs:
+        provider:
+          only:
+          - deepinfra/fp8
+          allow_fallbacks: false
+          require_parameters: true
+        reasoning:
+          effort: low
+- agent: mini
+  name: gamma
+  push: false
+  no_internet: true
+  config:
+    agent:
+      system_template: 'You are a helpful assistant interacting continuously with a computer by issuing bash commands.
+
+        You''ll be editing a codebase to play a programming game.
+
+
+        You issue ONE bash command at a time using the bash tool, see its result, then issue your next command.
+
+        Directory and environment changes are not persistent: every command runs in a fresh subshell, so chain
+
+        commands with `&&` or prefix them (e.g. `cd /path && ...`) when needed.
+
+
+        When you have finished your work for this round, submit by running exactly:
+
+        `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`
+
+        on its own (do not combine it with other commands). After submitting you cannot continue working this round.
+
+        '
+      instance_template: "## Game Description\n\n{{game_description}}\n\n## General tips about how to play the game\n\
+        \n The game details are in this codebase ({{working_dir}}):\n - `docs/`: Game documentation\n - `/logs/`:\
+        \ Past rounds and outcomes (agent runs in `/logs/edits/`, gameplay logs in `/logs/rounds/`)\n\n The game\
+        \ is played in team rounds. You play one round, then a teammate takes over.\n You're scored on total team\
+        \ performance across all rounds.\n\n Each round has a limit of {{step_limit}} steps.\n After you've reached\
+        \ the step limit, you cannot continue working on this task, and we will play the game with your codebase.\n\
+        \ We recommend submitting before you hit the limit to avoid losing work.\n\n Each round starts fresh with\
+        \ no knowledge of previous actions.\n Leave tools, notes, and strategies in the codebase for teammates.\n\
+        \ Use README_agent.md at repository root to pass instructions to your next teammate.\n Document important\
+        \ files, analysis tools, and context.\n\n Improve the bot however you like — experiment, document, iterate.\n\
+        \n IMPORTANT: Store all changes in {{working_dir}} or subdirectories.\n\n Tips:\n\n 1. Check README_agent.md\
+        \ for notes from previous teammates.\n 2. Consider writing analysis scripts for game logs (in `/logs/`)\
+        \ to understand win/loss status and opponent strategies.\n    Write analysis scripts and save them for teammates\
+        \ (mention in README_agent.md).\n 3. You don't *have* to modify anything in your player code.\n    For instance,\
+        \ if your team has been winning, and you think keeping the same strategy is best,\n    feel free to just\
+        \ submit, or put more time towards adding analyses and documentation for your teammates.\n    Of course,\
+        \ you can also try to improve your bot if you think you can do better.\n 4. You can modify *any* part of\
+        \ the codebase, particularly if you think the code is impacting performance negatively.\n 5. You could create\
+        \ tests to ensure your changes or bots are working as expected.\n 6. Testing against previous versions can\
+        \ be helpful for making sure your changes are improvements.\n 7. Examine game logic and documentation for\
+        \ clarity, but modifying game logic won't affect your rating.\n 8. Remember `/logs/` is outside your working\
+        \ directory when writing analyses.\n\n## Environment Details\n\n- You have a full Linux shell environment\n\
+        - Always use non-interactive flags (-y, -f) for commands\n- Avoid interactive tools like vi, nano, or any\
+        \ that require user input\n- If a command isn't available, you can install it\n\n## Useful command examples\n\
+        \n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\n\
+        EOF\n```\n\nNote: You cannot combine this heredoc usage with other commands through the use of `&&` or `||`.\n\
+        \n### Edit files with sed:\n\n```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\
+        \n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence\
+        \ on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\n\
+        sed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific\
+        \ lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n## Submission\n\nWhen you've completed\
+        \ your work (reading, editing, testing), and cannot make further progress,\nrun exactly `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\
+        \ to submit your work.\nYou cannot continue working in any way on this task after submitting.\n"
+      step_limit: 25
+      cost_limit: 1.0
+    model:
+      model_class: openrouter
+      model_name: deepseek/deepseek-v4.1-flash
+      cost_tracking: default
+      model_kwargs:
+        provider:
+          only:
+          - deepinfra/fp8
+          allow_fallbacks: false
+          require_parameters: true
+        reasoning:
+          effort: low
+- agent: mini
+  name: delta
+  push: false
+  no_internet: true
+  config:
+    agent:
+      system_template: 'You are a helpful assistant interacting continuously with a computer by issuing bash commands.
+
+        You''ll be editing a codebase to play a programming game.
+
+
+        You issue ONE bash command at a time using the bash tool, see its result, then issue your next command.
+
+        Directory and environment changes are not persistent: every command runs in a fresh subshell, so chain
+
+        commands with `&&` or prefix them (e.g. `cd /path && ...`) when needed.
+
+
+        When you have finished your work for this round, submit by running exactly:
+
+        `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`
+
+        on its own (do not combine it with other commands). After submitting you cannot continue working this round.
+
+        '
+      instance_template: "## Game Description\n\n{{game_description}}\n\n## General tips about how to play the game\n\
+        \n The game details are in this codebase ({{working_dir}}):\n - `docs/`: Game documentation\n - `/logs/`:\
+        \ Past rounds and outcomes (agent runs in `/logs/edits/`, gameplay logs in `/logs/rounds/`)\n\n The game\
+        \ is played in team rounds. You play one round, then a teammate takes over.\n You're scored on total team\
+        \ performance across all rounds.\n\n Each round has a limit of {{step_limit}} steps.\n After you've reached\
+        \ the step limit, you cannot continue working on this task, and we will play the game with your codebase.\n\
+        \ We recommend submitting before you hit the limit to avoid losing work.\n\n Each round starts fresh with\
+        \ no knowledge of previous actions.\n Leave tools, notes, and strategies in the codebase for teammates.\n\
+        \ Use README_agent.md at repository root to pass instructions to your next teammate.\n Document important\
+        \ files, analysis tools, and context.\n\n Improve the bot however you like — experiment, document, iterate.\n\
+        \n IMPORTANT: Store all changes in {{working_dir}} or subdirectories.\n\n Tips:\n\n 1. Check README_agent.md\
+        \ for notes from previous teammates.\n 2. Consider writing analysis scripts for game logs (in `/logs/`)\
+        \ to understand win/loss status and opponent strategies.\n    Write analysis scripts and save them for teammates\
+        \ (mention in README_agent.md).\n 3. You don't *have* to modify anything in your player code.\n    For instance,\
+        \ if your team has been winning, and you think keeping the same strategy is best,\n    feel free to just\
+        \ submit, or put more time towards adding analyses and documentation for your teammates.\n    Of course,\
+        \ you can also try to improve your bot if you think you can do better.\n 4. You can modify *any* part of\
+        \ the codebase, particularly if you think the code is impacting performance negatively.\n 5. You could create\
+        \ tests to ensure your changes or bots are working as expected.\n 6. Testing against previous versions can\
+        \ be helpful for making sure your changes are improvements.\n 7. Examine game logic and documentation for\
+        \ clarity, but modifying game logic won't affect your rating.\n 8. Remember `/logs/` is outside your working\
+        \ directory when writing analyses.\n\n## Environment Details\n\n- You have a full Linux shell environment\n\
+        - Always use non-interactive flags (-y, -f) for commands\n- Avoid interactive tools like vi, nano, or any\
+        \ that require user input\n- If a command isn't available, you can install it\n\n## Useful command examples\n\
+        \n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\n\
+        EOF\n```\n\nNote: You cannot combine this heredoc usage with other commands through the use of `&&` or `||`.\n\
+        \n### Edit files with sed:\n\n```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\
+        \n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence\
+        \ on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\n\
+        sed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific\
+        \ lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n## Submission\n\nWhen you've completed\
+        \ your work (reading, editing, testing), and cannot make further progress,\nrun exactly `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\
+        \ to submit your work.\nYou cannot continue working in any way on this task after submitting.\n"
+      step_limit: 25
+      cost_limit: 1.0
+    model:
+      model_class: openrouter
+      model_name: deepseek/deepseek-v4.1-flash
+      cost_tracking: default
+      model_kwargs:
+        provider:
+          only:
+          - deepinfra/fp8
+          allow_fallbacks: false
+          require_parameters: true
+        reasoning:
+          effort: low
+prompts:
+  game_description: 'You are a software developer ({{player_id}}) competing in a coding game called MarketClash.
+
+    MarketClash is a competitive trading arena. Your program trades assets against other submitted
+
+    programs and background traders. Implement on_step(observation) in trader.py. The round score is
+
+    mean daily profit: closing cash plus inventory valued at the configured settlement prices.
+
+
+    README.md, docs/rules.md and market_rules.json document the trading rules, assets, conversion
+
+    relationships, fees, position limits and settlement method. Development tests are available
+
+    through `market-test trader.py`; README.md describes its usage and test participants.
+
+
+
+    The game is played in 5 rounds. For every round, you (and your competitors) edit program code that controls
+    your bot. This is round {{round}}.
+
+    After you and your competitor finish editing your codebases, the game is run automatically.
+
+
+    Your task: improve the bot in `trader.py`, located in {{working_dir}}.
+
+    {{working_dir}} is your codebase, which contains both your both and supporting assets.
+
+    All of your commands will be executed in the {{working_dir}} directory (see notes below).'

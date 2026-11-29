@@ -1,0 +1,495 @@
+{
+  "observed_at_utc": "2026-11-29T23:17:28.691171+00:00",
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t20-rep01",
+      "unit": "marketclash-native-d41-s5-r05-t20-rep01",
+      "launched_at_utc": "2026-11-29T23:16:42.159376+00:00",
+      "config_sha256": "486115a4f0a50bf7a92afb863719414ac243e47a242f4d372031a097983ef709",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t20-rep01",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164769",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t20-rep02",
+      "unit": "marketclash-native-d41-s5-r05-t20-rep02",
+      "launched_at_utc": "2026-11-29T23:16:42.204002+00:00",
+      "config_sha256": "ac74cf16881514e7d70319fb7b97ded628010a8e0168024b3e59beca3f6ec69f",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t20-rep02",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164781",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t20-rep03",
+      "unit": "marketclash-native-d41-s5-r05-t20-rep03",
+      "launched_at_utc": "2026-11-29T23:16:42.248875+00:00",
+      "config_sha256": "66c5044c9792e9bcb04817c36b8e94d6d08eab858fd435f2202259c643478b19",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t20-rep03",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164793",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t25-rep01",
+      "unit": "marketclash-native-d41-s5-r05-t25-rep01",
+      "launched_at_utc": "2026-11-29T23:16:42.170431+00:00",
+      "config_sha256": "737d6174a1053f1d1e4b1ed4083665bd5351753dd08e088954d2cc7ec1ede3af",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t25-rep01",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164772",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t25-rep02",
+      "unit": "marketclash-native-d41-s5-r05-t25-rep02",
+      "launched_at_utc": "2026-11-29T23:16:42.215836+00:00",
+      "config_sha256": "902e01d38aa336825c5c710f06ee4df595053d3c18e90611d5e027f460a1eb49",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t25-rep02",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164784",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t25-rep03",
+      "unit": "marketclash-native-d41-s5-r05-t25-rep03",
+      "launched_at_utc": "2026-11-29T23:16:42.259818+00:00",
+      "config_sha256": "4d7242a738a8fd2227e00b68b50c9d6cb62353f7ee95a25eb66fa03098e468e7",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t25-rep03",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164796",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep03",
+      "unit": "marketclash-native-d41-s5-r05-t30-rep03",
+      "launched_at_utc": "2026-11-29T23:16:42.273260+00:00",
+      "config_sha256": "ae3c034337675e72ef69cc9463e988d799996646c6002e030c4ddd5bf1cd4e9a",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t30-rep03",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164799",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t35-rep01",
+      "unit": "marketclash-native-d41-s5-r05-t35-rep01",
+      "launched_at_utc": "2026-11-29T23:16:42.179949+00:00",
+      "config_sha256": "3e44610e0e3e55ef7b31d8ecc3a94f6556241340967a858cacbef8fc40b08de5",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t35-rep01",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164775",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t35-rep02",
+      "unit": "marketclash-native-d41-s5-r05-t35-rep02",
+      "launched_at_utc": "2026-11-29T23:16:42.227043+00:00",
+      "config_sha256": "56d6ae4654d653ef9d903a3c97e6702bca97cf381d877ee199985c703317271a",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t35-rep02",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164787",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t35-rep03",
+      "unit": "marketclash-native-d41-s5-r05-t35-rep03",
+      "launched_at_utc": "2026-11-29T23:16:42.287589+00:00",
+      "config_sha256": "cb31d16a7aa8c45995499b36ddf8f04a982e4ef0ada85db2ff87648358875bfd",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t35-rep03",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164802",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t40-rep01",
+      "unit": "marketclash-native-d41-s5-r05-t40-rep01",
+      "launched_at_utc": "2026-11-29T23:16:42.191745+00:00",
+      "config_sha256": "f28638d7983bcbd7b50ba38b855d09b9eb1b218b184395fc7741067d60101810",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t40-rep01",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164778",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    },
+    {
+      "run_id": "d41-s5-r05-t40-rep02",
+      "unit": "marketclash-native-d41-s5-r05-t40-rep02",
+      "launched_at_utc": "2026-11-29T23:16:42.238299+00:00",
+      "config_sha256": "61b19e5cdeb7ed8e87c3991963b873d78d5c6dc3d6a34b9ed8360e4148a54a35",
+      "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t40-rep02",
+      "auto_restart": false,
+      "unit_state": {
+        "MainPID": "2164790",
+        "ExecMainStatus": "0",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "scored_rounds": [],
+      "players": [
+        {
+          "player": "alpha",
+          "phases": []
+        },
+        {
+          "player": "beta",
+          "phases": []
+        },
+        {
+          "player": "delta",
+          "phases": []
+        },
+        {
+          "player": "gamma",
+          "phases": []
+        }
+      ],
+      "calls": 0,
+      "cost_usd": 0,
+      "runtime_errors": 0,
+      "runtime_timeouts": 0,
+      "service_error_logs": [],
+      "initial_days_saved": 5,
+      "log_error_lines": []
+    }
+  ],
+  "active": 12,
+  "api_calls": 0,
+  "storage": {
+    "/": {
+      "free_gib": 23.02
+    },
+    "/data": {
+      "free_gib": 288.67
+    }
+  }
+}

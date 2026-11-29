@@ -1,0 +1,195 @@
+{
+  "observed_at_utc": "2026-11-29T21:39:09.634820+00:00",
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t30-rep01",
+      "initial_players": [
+        {
+          "player": "alpha",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        },
+        {
+          "player": "beta",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        },
+        {
+          "player": "delta",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        },
+        {
+          "player": "gamma",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        }
+      ],
+      "containers": [
+        {
+          "id": "cbf2c1cded177973f7708a600e8333c0c56a07dab4d8bb732d67e72eed075170",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": []
+        },
+        {
+          "id": "29c4e6ae277c7f0e5f15334375f41a7255ea07b043b5eb2a8d44735986b49ced",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        },
+        {
+          "id": "1f78243c52aeda6ecfe8f25eed3e3c8830d09cd635669ebe46809587b56f367d",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        },
+        {
+          "id": "73a4569c6700638cb7b8078f54a76eff4dfda5568536a4ba6431c9dca380ce70",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        },
+        {
+          "id": "3259d7cb8de1031af686a8d76ce147ad06ff2c655e30b5b59c0fe1352130c826",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        }
+      ],
+      "internet_disabled_events": 4,
+      "internet_disable_failure": false,
+      "initial_valid_submissions": {
+        "alpha": true,
+        "delta": true,
+        "beta": true,
+        "gamma": true
+      },
+      "development_test_count": 7
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep02",
+      "initial_players": [
+        {
+          "player": "alpha",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        },
+        {
+          "player": "beta",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        },
+        {
+          "player": "delta",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        },
+        {
+          "player": "gamma",
+          "mean_pnl": 0.0,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "days_disabled": 0,
+          "orders": 0
+        }
+      ],
+      "containers": [
+        {
+          "id": "0d368e6696b6b23a85fa987dda3d3294a1585bfc6a1096c4c4172a648d2665dd",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": []
+        },
+        {
+          "id": "d1ef72f639d55e8fb9fd4d596bdc783917fe2143467869212a915ddf3e21af9c",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        },
+        {
+          "id": "6234404419fcd8180e63dabf574e94676818bc523df6848fb0e38f6767c206e7",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        },
+        {
+          "id": "90341999a73134f0f2d8b246d2930aca21a0cfeb1c2f2ed2f260155a941ce40d",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        },
+        {
+          "id": "e20d522c499fdcfc9ec4e7682f4e556120adaa711902531680404846d5377de8",
+          "running": true,
+          "credential_env_present": false,
+          "docker_socket_mounted": false,
+          "mount_destinations": [
+            "/market-service"
+          ]
+        }
+      ],
+      "internet_disabled_events": 4,
+      "internet_disable_failure": false,
+      "initial_valid_submissions": {
+        "gamma": true,
+        "delta": true,
+        "beta": true,
+        "alpha": true
+      },
+      "development_test_count": 4
+    }
+  ]
+}

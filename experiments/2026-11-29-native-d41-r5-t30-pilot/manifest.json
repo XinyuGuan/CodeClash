@@ -1,5 +1,5 @@
 {
-  "status": "prepared",
+  "status": "running",
   "code_base_commit": "3fda880f2677bd0a8d3fa6d6e4dbe01d660f8b18",
   "server": "168.144.61.52",
   "parallel_runs": 2,
@@ -52,5 +52,7 @@
     "Only these two runs are authorized here. Successful unchanged runs can be retained as the first two repetitions of R5/T30.",
     "The remaining 198 grid runs are not launched by this pilot.",
     "Operator keeps containers after completion to export native Git commits and all round tags."
-  ]
+  ],
+  "deployment_source_commit": "1b98c2c",
+  "started_at_utc": "2026-11-29T21:35:14Z"
 }

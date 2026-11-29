@@ -1,0 +1,165 @@
+{
+  "observed_at_utc": "2026-11-29T21:49:34.708455+00:00",
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t30-rep01",
+      "round_1_scored": true,
+      "valid_submissions": {
+        "beta": true,
+        "delta": true,
+        "alpha": true,
+        "gamma": true
+      },
+      "scores": {
+        "gamma": 148.58,
+        "delta": -10.84,
+        "alpha": 8.38,
+        "beta": 10.8
+      },
+      "execution": [
+        {
+          "player": "alpha",
+          "mean_pnl": 8.38,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 10138,
+          "orders": 11400,
+          "days_disabled": 0
+        },
+        {
+          "player": "beta",
+          "mean_pnl": 10.8,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 15339,
+          "orders": 20454,
+          "days_disabled": 0
+        },
+        {
+          "player": "delta",
+          "mean_pnl": -10.84,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 10900,
+          "orders": 9086,
+          "days_disabled": 0
+        },
+        {
+          "player": "gamma",
+          "mean_pnl": 148.58,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 172085,
+          "orders": 327570,
+          "days_disabled": 0
+        }
+      ],
+      "history": [
+        {
+          "player": "alpha",
+          "original_container": "29c4e6ae277c7f0e5f15334375f41a7255ea07b043b5eb2a8d44735986b49ced",
+          "round_1_history_and_feedback_available": true
+        },
+        {
+          "player": "beta",
+          "original_container": "1f78243c52aeda6ecfe8f25eed3e3c8830d09cd635669ebe46809587b56f367d",
+          "round_1_history_and_feedback_available": true
+        },
+        {
+          "player": "gamma",
+          "original_container": "73a4569c6700638cb7b8078f54a76eff4dfda5568536a4ba6431c9dca380ce70",
+          "round_1_history_and_feedback_available": true
+        },
+        {
+          "player": "delta",
+          "original_container": "3259d7cb8de1031af686a8d76ce147ad06ff2c655e30b5b59c0fe1352130c826",
+          "round_1_history_and_feedback_available": true
+        }
+      ]
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep02",
+      "round_1_scored": true,
+      "valid_submissions": {
+        "gamma": true,
+        "beta": true,
+        "alpha": true,
+        "delta": true
+      },
+      "scores": {
+        "alpha": -3.73,
+        "gamma": -1.23,
+        "delta": 27.05,
+        "beta": 54.05
+      },
+      "execution": [
+        {
+          "player": "alpha",
+          "mean_pnl": -3.73,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 816,
+          "orders": 739,
+          "days_disabled": 0
+        },
+        {
+          "player": "beta",
+          "mean_pnl": 54.05,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 5840,
+          "orders": 7991,
+          "days_disabled": 0
+        },
+        {
+          "player": "delta",
+          "mean_pnl": 27.05,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 8182,
+          "orders": 13609,
+          "days_disabled": 0
+        },
+        {
+          "player": "gamma",
+          "mean_pnl": -1.23,
+          "decisions": 32000,
+          "errors": 0,
+          "timeouts": 0,
+          "fills": 4027,
+          "orders": 4560,
+          "days_disabled": 0
+        }
+      ],
+      "history": [
+        {
+          "player": "alpha",
+          "original_container": "d1ef72f639d55e8fb9fd4d596bdc783917fe2143467869212a915ddf3e21af9c",
+          "round_1_history_and_feedback_available": true
+        },
+        {
+          "player": "beta",
+          "original_container": "6234404419fcd8180e63dabf574e94676818bc523df6848fb0e38f6767c206e7",
+          "round_1_history_and_feedback_available": true
+        },
+        {
+          "player": "gamma",
+          "original_container": "90341999a73134f0f2d8b246d2930aca21a0cfeb1c2f2ed2f260155a941ce40d",
+          "round_1_history_and_feedback_available": true
+        },
+        {
+          "player": "delta",
+          "original_container": "e20d522c499fdcfc9ec4e7682f4e556120adaa711902531680404846d5377de8",
+          "round_1_history_and_feedback_available": true
+        }
+      ]
+    }
+  ]
+}

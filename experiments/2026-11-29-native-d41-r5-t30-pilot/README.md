@@ -36,3 +36,17 @@ boot enablement. They use the existing root-readable OpenRouter environment file
 not copied into the checkout or developer containers. Logs and temporary files are on `/data`.
 [Manifest](manifest.json) records semantic run IDs and configuration checksums.
 [Progress](progress/README.md) records live observations and measured resource use.
+
+## Deployment evidence
+
+The server runs source commit `1b98c2c`. Python 3.11.18 and mini-SWE-agent 2.4.2 are recorded
+in [deployment.json](analysis/deployment.json), together with all installed package versions,
+configuration hashes and the built market-image ID. The host lacked a C compiler, so pinned
+`cdifflib==1.2.9` was built in the existing `python:3.11` image and installed as a wheel;
+other packages came from `uv sync --frozen --no-dev --no-install-package cdifflib`.
+
+[scripts/launch.sh](scripts/launch.sh) contains the exact two transient service commands.
+It is an operator script invoking `codeclash run`, not an alternative agent loop. Existing
+launch markers prevent accidental duplicate launches. [scripts/status.py](scripts/status.py)
+reads progress; [scripts/export_tags.py](scripts/export_tags.py) exports committed code using
+`git archive` and records semantic snapshot IDs. Neither modifies training state.

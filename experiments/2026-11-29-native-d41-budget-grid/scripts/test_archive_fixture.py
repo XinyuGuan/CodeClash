@@ -1,5 +1,5 @@
 """GNU/Linux end-to-end archive fixture. Fake Docker/systemd; real Git, tar and checksums."""
-import json,os,shutil,subprocess,tarfile,tempfile,unittest
+import gzip,json,os,shutil,subprocess,tarfile,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 import archive_completed
@@ -46,6 +46,7 @@ else:raise RuntimeError(args)
                     players.append({'name':name,'config':{'agent':{'step_limit':40},'model':{'model_name':'fixture'}}})
                     folder=root/'players'/name;folder.mkdir(parents=True)
                     (folder/'changes_r2.json').write_text('{"large_diff":"preserve me"}')
+                    (folder/'changes_r1.json.gz').write_bytes(gzip.compress(b'{"old_diff":"preserve compressed bytes"}'))
                     (folder/(name+'_r2.traj.json')).write_text('{"conversation":"keep directly"}')
             metadata={'config':{'tournament':{'rounds':2},'game':{'market':'fixture'},'players':players},'round_stats':{str(i):{} for i in range(3)},'game':{'game_id':'game'},'agents':agents}
             (root/'metadata.json').write_text(json.dumps(metadata))
@@ -57,10 +58,12 @@ else:raise RuntimeError(args)
             self.assertTrue(all(json.loads((registry/(cid+'.json')).read_text())['removed'] for cid in ids))
             self.assertFalse((root/'feedback').exists());self.assertFalse((root/'development-tests').exists())
             self.assertFalse((root/'players/alpha/changes_r2.json').exists())
+            self.assertFalse((root/'players/alpha/changes_r1.json.gz').exists())
             self.assertTrue((root/'players/alpha/alpha_r2.traj.json').exists());self.assertTrue((root/'rounds/scores.json').exists())
             self.assertEqual(unrelated.read_text(),'preserve unrelated data')
             with tarfile.open(base/'archives/fixture/native-records.tar.gz') as archive:
                 self.assertIn(b'preserve me',archive.extractfile(root.name+'/players/alpha/changes_r2.json').read())
+                self.assertIn(b'preserve compressed bytes',gzip.decompress(archive.extractfile(root.name+'/players/alpha/changes_r1.json.gz').read()))
             with tarfile.open(base/'snapshots/fixture/alpha/round-02.tar.gz') as archive:
                 self.assertEqual(archive.extractfile('trader.py').read(),b'round_number = 2\n')
 

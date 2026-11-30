@@ -6,9 +6,10 @@ from collections.abc import Callable
 import yaml
 from minisweagent.agents.default import AgentConfig, DefaultAgent
 from minisweagent.environments.docker import DockerEnvironment
-from minisweagent.models import Model, get_model
+from minisweagent.models import Model, get_model as _get_model
 
 from codeclash import REPO_DIR
+from codeclash.agents.mini_openrouter_model import ReliableOpenRouterModel, protect_openrouter
 from codeclash.agents.player import Player
 from codeclash.agents.utils import GameContext
 from codeclash.utils.environment import copy_to_container
@@ -18,6 +19,10 @@ os.environ["MSWEA_MODEL_RETRY_STOP_AFTER_ATTEMPT"] = "90"
 os.environ["LITELLM_MODEL_REGISTRY_PATH"] = str(
     (REPO_DIR / "configs" / "mini" / "litellm_custom_model_config.yaml").resolve()
 )
+
+
+def get_model(*args, **kwargs):
+    return protect_openrouter(_get_model(*args, **kwargs))
 
 
 class ClashAgent(DefaultAgent):
@@ -58,6 +63,8 @@ class MiniSWEAgent(Player):
         )
         model_defaults = yaml.safe_load((REPO_DIR / "configs/mini/model_defaults.yaml").read_text())
         model = get_model(config=model_defaults | self.config["config"]["model"])
+        if isinstance(model, ReliableOpenRouterModel):
+            model.provider_events_path = traj_path.with_suffix(".provider-events.jsonl")
         self.agent = ClashAgent(
             model=model,
             env=self.environment,

@@ -1,6 +1,7 @@
 """Archive terminal native runs, verify copies, then remove only redundant completed data."""
 import argparse
 import gzip
+import fcntl
 import hashlib
 import json
 import os
@@ -82,14 +83,15 @@ def finish_cleanup(receipt, receipt_path, root):
         path=root/name
         if path.is_symlink():raise RuntimeError('Unexpected symlink at cleanup target '+str(path))
         if path.exists():shutil.rmtree(path)
-    for path in (root/'players').glob('*/changes_r*.json'):
+    for path in (root/'players').glob('*/changes_r*.json*'):
+        if not (path.name.endswith('.json') or path.name.endswith('.json.gz')): continue
         if path.is_file() and not path.is_symlink():path.unlink()
     receipt['cleanup_complete']=True
     receipt['finished_at_utc']=datetime.now(timezone.utc).isoformat()
     save(receipt_path,receipt)
 
 
-def archive(base,rid):
+def _archive_locked(base,rid):
     root,meta=ensure_terminal(base,rid)
     dest=base/'archives'/rid;dest.mkdir(parents=True,exist_ok=True)
     receipt_path=dest/'receipt.json'
@@ -147,6 +149,13 @@ def archive(base,rid):
     save(receipt_path,receipt)
     finish_cleanup(receipt,receipt_path,root)
     print(json.dumps({'archived':rid,'snapshots':len(snapshots),'containers_removed':len(ids)}),flush=True)
+
+
+def archive(base,rid):
+    # Serialize final archival with lossless compression of host-only round records.
+    with (base/'operator'/(rid+'.maintenance.lock')).open('a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        return _archive_locked(base,rid)
 
 
 if __name__=='__main__':

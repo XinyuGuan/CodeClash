@@ -126,7 +126,7 @@ def create_environment(arena, branch_name):
         image=image,
         cwd="/workspace",
         env={"PAGER": "cat", "MANPAGER": "cat", "LESS": "-R", "PIP_PROGRESS_BAR": "off", "TQDM_DISABLE": "1"},
-        container_timeout="10h",
+        container_timeout="48h",
         logger=arena.logger,
         run_args=run_args,
     )

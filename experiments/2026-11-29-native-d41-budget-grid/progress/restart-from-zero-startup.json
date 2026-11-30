@@ -1,0 +1,64 @@
+{
+  "observed_at_utc": "2026-11-30T09:39:02.916510+00:00",
+  "queue_phase": "running",
+  "max_parallel": 12,
+  "active_runs": 12,
+  "completed_runs": 6,
+  "pending_runs": 22,
+  "restarted_runs": [
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "launched_at_utc": "2026-11-30T09:38:04.425560+00:00",
+      "source_commit": "18c76c7",
+      "native_fresh_launch": true,
+      "state": "active",
+      "new_native_containers": 5,
+      "framework_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "launched_at_utc": "2026-11-30T09:38:04.439916+00:00",
+      "source_commit": "18c76c7",
+      "native_fresh_launch": true,
+      "state": "active",
+      "new_native_containers": 5,
+      "framework_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "launched_at_utc": "2026-11-30T09:38:04.451226+00:00",
+      "source_commit": "18c76c7",
+      "native_fresh_launch": true,
+      "state": "active",
+      "new_native_containers": 5,
+      "framework_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep01",
+      "launched_at_utc": "2026-11-30T09:38:04.466348+00:00",
+      "source_commit": "18c76c7",
+      "native_fresh_launch": true,
+      "state": "active",
+      "new_native_containers": 5,
+      "framework_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep03",
+      "launched_at_utc": "2026-11-30T09:38:04.497028+00:00",
+      "source_commit": "18c76c7",
+      "native_fresh_launch": true,
+      "state": "active",
+      "new_native_containers": 5,
+      "framework_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "launched_at_utc": "2026-11-30T09:38:04.521172+00:00",
+      "source_commit": "18c76c7",
+      "native_fresh_launch": true,
+      "state": "active",
+      "new_native_containers": 5,
+      "framework_errors": []
+    }
+  ]
+}

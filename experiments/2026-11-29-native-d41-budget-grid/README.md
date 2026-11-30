@@ -10,8 +10,11 @@ index entries were removed from the working dataset. The corresponding planned s
 remain unstarted with the new 5.0-second limit; they have not been added to the active queue.
 Git history and the retained containerd storage rollback copy are not rewritten.
 
-Current checkpoint (2026-11-29 22:20 PST): **0 completed under the current protocol,
-6 running, 6 failed, 28 queued, 160 unscheduled**. New dispatch is held because of failed runs. Timestamped progress observations are in `progress/`.
+Current checkpoint (2026-11-30 01:38 PST): **6 completed/archived, 12 running,
+22 queued, 160 unscheduled**. The six resumed attempts were stopped and their dedicated
+results, conversations, code, containers and operator records deleted at the user's request.
+Their replacements started from round 0 through the native CLI with unchanged configurations;
+the other six running trajectories were not stopped. Timestamped observations are in `progress/`.
 
 ## Authorized queue
 
@@ -46,13 +49,15 @@ never automatically resumed, restarted, or counted as successful.
 The five-second limit is a wall-clock maximum, not a fixed delay. Earlier responses
 proceed immediately. No training-loop or prompt code changed when the limit increased.
 Config hashes and per-run settings are in `manifest.json`; the deployed training source
-remains commit `1b98c2c`. The retired custom training runner is not used.
+for new starts is commit `18c76c7`, including the host record-writing fix. The retired custom training runner is not used.
 
 ## Commands and storage
 
 Server experiment base: `/data/marketclash-native/2026-11-29-d41-budget-grid`.
-The independent native CLI processes use the shared source and virtual environment at
-`/data/marketclash-native/2026-11-29-d41-r5-t30/source`. This shared runtime is preserved.
+New native CLI processes use
+`/data/marketclash-native/2026-11-29-d41-budget-grid/source-resume-20261130` (commit `18c76c7`).
+The directory name reflects the runtime deployment; fresh starts call `codeclash run`,
+without the recovery adapter. Earlier source directories are preserved.
 
 ```sh
 systemctl status marketclash-native-long-queue.service
@@ -177,7 +182,10 @@ full-file validation; subsequent process RSS peaks include the deliberate full J
 validation of prior records. No failed trajectory was marked complete or resumed.
 
 
-## Native continuation after the six successful runs (2026-11-30)
+## Native continuation attempt — discarded (2026-11-30)
+
+**Superseded by the restart decision below.** This section records the discarded recovery
+attempt, not the current dataset.
 
 All six surviving trajectories completed round 25 before recovery work started. Their
 results remain intact. The remaining six interrupted runs keep their original Docker
@@ -213,7 +221,7 @@ under its paused state to the same validated runtime `18c76c7` used for continua
 Fresh trajectories retain the native default round loop; the parallel limit stays 12.
 
 
-Recovery and dispatch are active. At the recorded startup check, the 40-run batch has
+Recovery and dispatch were active at that historical startup check; at that point, the 40-run batch has
 6 completed/archived runs, 12 running (6 continuations + 6 fresh runs), and 22 pending.
 Completed developer rounds were not replayed. Two continuations resumed development
 at round 13 and four at round 12, after their pending round scores were recovered.
@@ -229,3 +237,73 @@ python3 scripts/launch_native_resume.py --base /data/marketclash-native/2026-11-
 This explicit command requires successful score-recovery evidence and refuses duplicate
 continuation launches. It preserves the original launch marker and adds the runtime
 version and continuation round. Ordinary new runs continue through `scripts/dispatch.py`.
+
+
+## Six recovered attempts discarded and restarted (2026-11-30 01:38 PST)
+
+The user requested fresh uninterrupted runs instead of continuations. The following
+six attempts were stopped, their dedicated run directories and operator records deleted,
+and their 30 original native containers removed:
+
+- T40: repetitions 02, 03, 06.
+- T35: repetitions 01, 03, 04.
+
+All six replacements were launched at 01:38 PST through ordinary `codeclash run`,
+starting with the initial code and round 0. Run IDs retain their setting/seed meaning;
+the new launch timestamps identify the replacements. No prior conversations, scores,
+round tags or workspace state were restored. All 200 YAML hashes still match the manifest.
+The queue remains capped at 12; the other six active runs and six completed runs were
+preserved. The validated host-side record-writing fix remains deployed.
+
+Shared historical audit documents were retained because automatic approval rejected
+removing files that also contained other runs' evidence. They describe discarded attempts
+and must not be used as current experiment results. Current run data is under `runs/`;
+completed code snapshots are under `snapshots/`. See `analysis/restarted-from-zero.json`
+and `progress/restart-from-zero-startup.json` for the replacement launch checks.
+
+
+## Provider and storage reliability repair (2026-11-30)
+
+The retired runner validated HTTP 200 error bodies inside the retry loop. That check
+was omitted during native migration. The standard mini 2.4.2 OpenRouter model also
+calculates cost outside its transport retry loop. A T30 repetition failed during round 22
+with empty usage; its raw failing provider response was not preserved, so the exact
+response body cannot be reconstructed from the cost exception alone.
+
+The native adapter now rejects error bodies inside the existing retry loop. When a real
+completion has no valid cost, it retains that completion and retries the official
+`/api/v1/generation` billing lookup using its ID, without regenerating the answer.
+It uses the provider-reported cost, preserving strict budget checks; unknown costs are
+never silently replaced with zero. Provider incident records are host-side. Model,
+provider routing, prompts, step limits, cost limits and game settings remain unchanged.
+Already-running processes have loaded the old Python classes; replacing source files
+does not retrofit this protection into them.
+
+Host-only `changes_rN.json` files for already-scored older PvP rounds are now losslessly
+compressed into `changes_rN.json.gz`. Each file is decompressed and SHA-256 verified
+before removing the redundant uncompressed representation. The latest scored round and
+in-progress rounds remain untouched. The compressor and final archiver share a per-run
+lock. `gzip -dc PATH.json.gz` restores the exact original bytes for older analysis tools.
+Developer workspaces, Git tags, conversations and scores are not modified by compression.
+
+Completed full archives are transferred through the previously authorized restricted
+SSH connection to 159.223.134.84; transfer plus checksum dry-run verification precedes
+removal of the primary copy. Each archive receipt records `remote_host`, `remote_file`,
+and `local_removed`; code snapshots, metadata, scores and conversations remain on the
+primary host. No other project's retained archives are removed.
+
+New public MarketClash containers use a 48-hour infrastructure lifetime instead of the
+hard-coded 10-hour lifetime, because 25-round runs can exceed ten hours. This does not
+change the per-command 30-second limit, per-trade 5-second limit or any agent budget.
+
+
+For six already-running slow attempts, a separate offline Docker check verified that
+stopping only the idle PID 1 `sleep 10h` process preserves the container and permits
+agent subprocesses and subsequent commands to continue beyond that deadline. The
+operator protection uses a PID file descriptor, verifies the process's container cgroup,
+and never freezes the container or stops model/test/trader processes. Container IDs,
+filesystems and controller processes stay unchanged. New starts use 48h directly;
+no keepalive workaround is needed for them. This is recorded separately from training.
+
+The compression and archive offload services are ongoing, not one-time cleanup. They
+hold the same per-run lock as final archival and run without boot enablement.

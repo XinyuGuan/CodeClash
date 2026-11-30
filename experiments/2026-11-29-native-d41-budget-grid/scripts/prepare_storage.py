@@ -36,6 +36,20 @@ def change_root(dump,target):
     return old,changed
 
 
+def non_stopped_tasks(listing):
+    """ctr lists stopped tasks too; only non-stopped tasks prevent idle migration."""
+    lines = [line.split() for line in listing.splitlines() if line.strip()]
+    if not lines or lines[0] != ['TASK', 'PID', 'STATUS']:
+        raise RuntimeError('Unexpected containerd task listing')
+    tasks = []
+    for columns in lines[1:]:
+        if len(columns) != 3 or not columns[1].isdigit():
+            raise RuntimeError('Unexpected containerd task row')
+        if columns[2] != 'STOPPED':
+            tasks.append(columns[0])
+    return tasks
+
+
 def prepare(base):
     record=base/'operator/storage-ready.json'
     dump=output(['containerd','config','dump'])
@@ -48,7 +62,7 @@ def prepare(base):
     active=output(['systemctl','list-units','--type=service','--state=active,activating,deactivating,reloading','--no-legend','--plain','marketclash-native-d41-s5-*.service'])
     if active:raise RuntimeError('Native training services are still active')
     for namespace in output(['ctr','namespaces','list','-q']).splitlines():
-        if output(['ctr','-n',namespace,'tasks','list','-q']):raise RuntimeError('containerd has running tasks')
+        if non_stopped_tasks(output(['ctr','-n',namespace,'tasks','list'])):raise RuntimeError('containerd has non-stopped tasks')
     if not Path('/data').is_mount():raise RuntimeError('/data is not mounted')
     before_containers=set(output(['docker','ps','-aq','--no-trunc']).splitlines())
     before_images=set(output(['docker','image','ls','-aq','--no-trunc']).splitlines())

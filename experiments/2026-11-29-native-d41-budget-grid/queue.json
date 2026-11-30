@@ -68,5 +68,16 @@
       "idle copy and verification of containerd storage with original retained and rollback",
       "verified exports before deleting completed-run containers and redundant original logs"
     ]
+  },
+  "decision_timeout": 5.0,
+  "decision_timeout_authorization": {
+    "date": "2026-11-29",
+    "old_seconds": 0.05,
+    "new_seconds": 5.0,
+    "factor": 100,
+    "changed_unstarted_runs": 186,
+    "retained_completed_runs": 14,
+    "authorization": "\u653e\u677e\u81f3\u5c1110\u500d\uff0c\u751a\u81f3100\u500d",
+    "record": "analysis/decision-timeout-amendment.json"
   }
 }

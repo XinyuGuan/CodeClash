@@ -7,7 +7,7 @@ game:
   information_mode: market
   sims_per_round: 32
   n_steps: 1000
-  decision_timeout: 0.05
+  decision_timeout: 5.0
   mark: fundamental
   seed: native-20261129-d41-s5-r15-t25-rep02
 players:

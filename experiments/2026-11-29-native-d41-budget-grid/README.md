@@ -42,7 +42,8 @@ training runner: every trajectory still invokes the same native `codeclash run` 
 - No changes to the market engine, agent loop, prompts, model output settings or native retry policy.
 
 Each new config was parsed and compared with the validated pilot. The only changed fields
-are tournament rounds, each player's step_limit, and the run's seed. Config hashes are in
+were tournament rounds, each player's step_limit, and the run's seed. The subsequently
+authorized decision-timeout amendment below applies only to unstarted trajectories. Config hashes are in
 `manifest.json`. The deployed source remains the validated pilot source at commit `1b98c2c`;
 later local commits only add experiment/operator records.
 
@@ -119,3 +120,22 @@ by the archival stage. Eight trading-decision timeouts and one syntax-invalid su
 were recorded; the latter player passed validation in the following two rounds.
 Per-run timings, usage and round scores are in `results/first-batch-summary.json`.
 The queue is archiving the completed runs before the authorized idle storage migration.
+
+
+## Decision-timeout amendment — 2026-11-29
+
+The user authorized increasing the trading decision deadline by at least 10×, up to 100×.
+All 186 unstarted configurations now use **5.0 seconds** instead of 0.05 seconds (100×),
+including all forty queued R25 runs. All fourteen completed configurations and their
+results retain the original 0.05-second setting. Each manifest run records its own timeout;
+the top-level game settings describe the current settings for unstarted trajectories.
+This is a wall-clock maximum, not a fixed sleep: an earlier response proceeds immediately.
+The same configured timeout reaches official games, `market-test`, and public rules through
+the existing MarketClash interfaces. No training engine or agent prompt code was changed.
+Config hashes and the exact affected IDs are in `analysis/decision-timeout-amendment.json`.
+
+The first twelve archives finished verification (288 round snapshots). Before any R25
+launch, storage preparation encountered five stale containerd tasks marked `STOPPED`.
+The original check mistakenly counted any task entry as running. It now reads task status,
+permits stopped entries, and still blocks running, paused, unknown or malformed entries.
+No live training was interrupted by this correction.

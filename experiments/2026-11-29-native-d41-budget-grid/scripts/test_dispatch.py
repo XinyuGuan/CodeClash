@@ -57,6 +57,16 @@ class QueueTests(unittest.TestCase):
             root=b/'runs/run/PvpTournament.test';root.mkdir(parents=True);(root/'metadata.json').write_text(json.dumps({'round_stats':{'0':{},'1':{}}}))
             with patch.object(dispatch,'unit_state',return_value={'ActiveState':'inactive','ExecMainStatus':'0'}):
                 self.assertEqual(dispatch.run_state(b,{'run_id':'run','rounds':25}),'failed')
+    def test_storage_allows_empty_or_stopped_task_listing(self):
+        self.assertEqual(prepare_storage.non_stopped_tasks('TASK PID STATUS\n'), [])
+        self.assertEqual(prepare_storage.non_stopped_tasks('TASK PID STATUS\nold-task 123 STOPPED\n'), [])
+    def test_storage_blocks_running_paused_or_unknown_tasks(self):
+        for status in ('RUNNING', 'PAUSED', 'UNKNOWN', 'CREATED'):
+            self.assertEqual(prepare_storage.non_stopped_tasks('TASK PID STATUS\nbusy 123 ' + status), ['busy'])
+    def test_storage_rejects_unrecognized_task_listing(self):
+        for listing in ('', 'help output', 'TASK PID STATUS\ntruncated-row'):
+            with self.assertRaises(RuntimeError):
+                prepare_storage.non_stopped_tasks(listing)
     def test_storage_changes_only_root(self):
         text="version = 3\nroot = '/var/lib/containerd'\nstate = '/run/containerd'\n[grpc]\naddress = '/run/containerd/containerd.sock'\n"
         old,new=prepare_storage.change_root(text,Path('/data/marketclash-native/containerd'))

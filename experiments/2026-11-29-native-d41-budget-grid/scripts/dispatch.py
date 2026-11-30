@@ -9,8 +9,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 BASE = Path('/data/marketclash-native/2026-11-29-d41-budget-grid')
-SOURCE = Path('/data/marketclash-native/2026-11-29-d41-budget-grid/source-resume-20261130')
-SOURCE_COMMIT = '18c76c7'
+SOURCE = Path('/data/marketclash-native/2026-11-29-d41-budget-grid/source-reliability-20261130')
+SOURCE_COMMIT = '1a6a597'
 BUSY = {'active', 'activating', 'deactivating', 'reloading'}
 
 

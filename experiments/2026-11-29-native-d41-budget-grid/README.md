@@ -10,11 +10,13 @@ index entries were removed from the working dataset. The corresponding planned s
 remain unstarted with the new 5.0-second limit; they have not been added to the active queue.
 Git history and the retained containerd storage rollback copy are not rewritten.
 
-Current checkpoint (2026-11-30 01:38 PST): **6 completed/archived, 12 running,
-22 queued, 160 unscheduled**. The six resumed attempts were stopped and their dedicated
+Current checkpoint (2026-11-30 09:53 PST): **6 completed/archived, 12 running,
+22 queued, 160 unscheduled**. At 01:38 PST, the six resumed attempts were stopped and their dedicated
 results, conversations, code, containers and operator records deleted at the user's request.
 Their replacements started from round 0 through the native CLI with unchanged configurations;
-the other six running trajectories were not stopped. Timestamped observations are in `progress/`.
+the other six running trajectories were left running at that time. Separately, T30-G02 failed
+at 09:12 PST and was replaced from round 0 at 09:51 PST after the API reliability fix.
+Timestamped observations are in `progress/` and `analysis/`.
 
 ## Authorized queue
 
@@ -49,13 +51,13 @@ never automatically resumed, restarted, or counted as successful.
 The five-second limit is a wall-clock maximum, not a fixed delay. Earlier responses
 proceed immediately. No training-loop or prompt code changed when the limit increased.
 Config hashes and per-run settings are in `manifest.json`; the deployed training source
-for new starts is commit `18c76c7`, including the host record-writing fix. The retired custom training runner is not used.
+for new starts is commit `1a6a597`, including the host record-writing fix. The retired custom training runner is not used.
 
 ## Commands and storage
 
 Server experiment base: `/data/marketclash-native/2026-11-29-d41-budget-grid`.
 New native CLI processes use
-`/data/marketclash-native/2026-11-29-d41-budget-grid/source-resume-20261130` (commit `18c76c7`).
+`/data/marketclash-native/2026-11-29-d41-budget-grid/source-reliability-20261130` (commit `1a6a597`).
 The directory name reflects the runtime deployment; fresh starts call `codeclash run`,
 without the recovery adapter. Earlier source directories are preserved.
 
@@ -307,3 +309,23 @@ no keepalive workaround is needed for them. This is recorded separately from tra
 
 The compression and archive offload services are ongoing, not one-time cleanup. They
 hold the same per-run lock as final archival and run without boot enablement.
+
+
+At 09:51 PST, the failed T30-G02 attempt was retained under `failed-attempts/` and
+excluded from the active dataset; its replacement started from round 0 with source
+`1a6a597`. The other eleven controller processes were preserved. All 200 YAML hashes
+still match the manifest. At 09:53 PST the queue was again 6 completed, 12 running and
+22 pending. Verified compression had processed 949 records and released 80.22 GiB;
+primary available space was 119.52 GiB. Both ongoing maintenance services reported
+no errors. The six completed full archives were transferred and verified remotely.
+See `analysis/provider-storage-repair-state.json`, `analysis/provider-failure-restarted.json`
+and `analysis/native-keepalive-protection.json` for the observations and exact scope.
+
+Validation: 58 relevant local tests passed; the deployed server source also passed
+37 offline model/default/record tests, using isolated test dependencies without changing
+the shared training environment or calling a model API. The real archive fixture and a
+disposable Docker keepalive fixture passed. At 09:59 PST, primary data space was
+115.38 GiB and the archive host had approximately 157 GiB available. Compression had
+verified 960 records and released 82.90 GiB; both maintenance services had empty error
+lists. See `analysis/provider-storage-validation.json`. These are capacity observations,
+not a guarantee that the remaining batch has a fixed storage requirement.

@@ -1,0 +1,36 @@
+{
+  "recorded_at_utc": "2026-11-30T18:00:43.980961+00:00",
+  "runtime_commit": "1a6a5975517813c71e0195aacbfb2fe2b0e5f412",
+  "server_offline_tests": {
+    "passed": 37,
+    "seconds": 4.24,
+    "files": [
+      "tests/test_openrouter_reliability.py",
+      "tests/test_mini_defaults.py",
+      "tests/test_round_records.py"
+    ],
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=$PWD:../tmp/offline-test-deps .venv/bin/python -m pytest -q tests/test_openrouter_reliability.py tests/test_mini_defaults.py tests/test_round_records.py -W ignore",
+    "dependencies": "Isolated copied pytest packages; shared training environment unchanged; no model API calls"
+  },
+  "local_test_total": 58,
+  "archive_fixture": "passed with compressed round record retained in verified archive",
+  "docker_keepalive_fixture": "passed: stopped only idle PID 1, child process and subsequent exec continued",
+  "live_process_scope": "New T30-G02 and future starts use fixed model adapter. Other eleven controllers were not restarted and retain their previously loaded adapter.",
+  "storage_observation": {
+    "observed_at_utc": "2026-11-30T17:59:36.545653+00:00",
+    "primary_root_free_gib": 30.08,
+    "primary_data_free_gib": 115.38,
+    "compression_saved_gib": 82.9,
+    "compressed_records": 960,
+    "archive_host_free_gib_rounded": 157,
+    "archive_host_batch_gib_rounded": 32,
+    "compression_errors": [],
+    "offload_errors": []
+  },
+  "queue": {
+    "completed": 6,
+    "running": 12,
+    "pending": 22,
+    "phase": "running"
+  }
+}

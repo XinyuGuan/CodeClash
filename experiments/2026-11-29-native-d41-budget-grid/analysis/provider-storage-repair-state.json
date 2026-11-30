@@ -1,0 +1,31 @@
+{
+  "observed_at_utc": "2026-11-30T17:53:37.791266+00:00",
+  "free_gib": 119.52,
+  "compressed_records": 949,
+  "compression_saved_gib": 80.22,
+  "counts": {
+    "completed": 6,
+    "running": 12,
+    "pending": 22
+  },
+  "queue_phase": "running",
+  "replacement": {
+    "run_id": "d41-s5-r25-t30-rep02",
+    "source_commit": "1a6a597",
+    "launch": "2026-11-30T17:51:35.932634+00:00",
+    "scored": -1,
+    "restored_history": false
+  },
+  "compression-status.json": {
+    "observed_at_utc": "2026-11-30T17:52:26.072000+00:00",
+    "free_gib": 119.15,
+    "errors": []
+  },
+  "offload-status.json": {
+    "observed_at_utc": "2026-11-30T17:53:03.586226+00:00",
+    "free_gib": 121.01,
+    "errors": []
+  },
+  "compression_service": "active",
+  "offload_service": "active"
+}

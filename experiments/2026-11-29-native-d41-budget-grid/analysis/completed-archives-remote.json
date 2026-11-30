@@ -1,0 +1,261 @@
+{
+  "started_at_utc": "2026-11-30T17:20:57.999460+00:00",
+  "host": "159.223.134.84",
+  "files": [
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep01/arena-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep01-arena-filesystem.tar.gz",
+      "sha256": "418f198cb0ce196b457b54723d02eb1ef664e7f9657ee414ffe85c9875b91402",
+      "bytes": 327858743
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep01/alpha-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep01-alpha-filesystem.tar.gz",
+      "sha256": "e10eadb0dcb9dc13a448246653d5f99c9fbe955959fa9f3fbf402322ed1190b3",
+      "bytes": 359368305
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep01/beta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep01-beta-filesystem.tar.gz",
+      "sha256": "5f7af15a62036b29cb41607b0582b4d8e885de56efa14844eb5ae38531ea109d",
+      "bytes": 257402369
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep01/gamma-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep01-gamma-filesystem.tar.gz",
+      "sha256": "6e814c64c4c89d65fa0c2dac9200cc2fcd4014ae69994219e78a0ee42f161f39",
+      "bytes": 478584879
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep01/delta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep01-delta-filesystem.tar.gz",
+      "sha256": "de54dd72d6c9ef41ce47bc72d7131b323cb9e99545da9d814cfbc4006ad2b7ec",
+      "bytes": 302485900
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep01/native-records.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep01-native-records.tar.gz",
+      "sha256": "b4dc85972a1d73c66e842f436a8825f573c0949e5ab0b2a58e2a509fb344544d",
+      "bytes": 3326833818
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep04/arena-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep04-arena-filesystem.tar.gz",
+      "sha256": "c0103f3c1a54fe60444b396dedb5b4c43346f23f6d9284d0922599db5a6c2902",
+      "bytes": 424671925
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep04/alpha-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep04-alpha-filesystem.tar.gz",
+      "sha256": "f9c45e84ed5ec7cbb7583d318fea38528ba56093c57ec0baaa2494173a326e79",
+      "bytes": 412941816
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep04/beta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep04-beta-filesystem.tar.gz",
+      "sha256": "07b0b6eb60e7daffe9d36f40b22bd7b7ac6874454298ec404b5fb44e50784651",
+      "bytes": 548796366
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep04/gamma-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep04-gamma-filesystem.tar.gz",
+      "sha256": "d091d0d9a2c6487443416ee0c98edec89bad2aabb2165e42b37571deaa76d042",
+      "bytes": 364289942
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep04/delta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep04-delta-filesystem.tar.gz",
+      "sha256": "7c49dbe97924b2634bfaa921b3a1a687221f7f72c61c83686fa47f616e74b349",
+      "bytes": 292073806
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep04/native-records.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep04-native-records.tar.gz",
+      "sha256": "2fa1ba808dd9943b73ff2811ab001b4adb12812d1e4acb50886fc6b7131e3811",
+      "bytes": 5169752911
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep05/arena-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep05-arena-filesystem.tar.gz",
+      "sha256": "9989c21796db98751c21c46f32ed0230851d64e03cc717d0d520602e92ff6e5b",
+      "bytes": 244051537
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep05/alpha-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep05-alpha-filesystem.tar.gz",
+      "sha256": "4e08e9786f80d5bd1e1dcfa778a0b4209ea2778d7bb3b53f92c07e2c272be373",
+      "bytes": 324058992
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep05/beta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep05-beta-filesystem.tar.gz",
+      "sha256": "c51a26bf0386b1558cc3f698ddd39c5b666b8821ca1d90b3ca94bb1caa893b1a",
+      "bytes": 279486712
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep05/gamma-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep05-gamma-filesystem.tar.gz",
+      "sha256": "efeafdaa2b36fb80b109f35e6a5aa771ed9ba2dcb3375204cd07b18de4751b03",
+      "bytes": 311617836
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep05/delta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep05-delta-filesystem.tar.gz",
+      "sha256": "e15a4d2fed2b313872e92050d176ea93626d4b178da8fc721c3a53da933886bd",
+      "bytes": 259125008
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep05/native-records.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep05-native-records.tar.gz",
+      "sha256": "a71650ab515f333e738e559de340fd6f157cbc5cba37e244a9f387f08b73b299",
+      "bytes": 3099759494
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep07/arena-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep07-arena-filesystem.tar.gz",
+      "sha256": "5656281572a7534302eb7b83039a167862bb75b72a6edad551dfaf5a0d583f31",
+      "bytes": 446697018
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep07/alpha-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep07-alpha-filesystem.tar.gz",
+      "sha256": "9a72f2881bb84d97a9c7d57b3c0937cec13a37c3fe9d7c523d27d8a1595825d4",
+      "bytes": 298856561
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep07/beta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep07-beta-filesystem.tar.gz",
+      "sha256": "4a2e2fb691b1d48bb57b5be41bf97ff3f7be8a597f09b0f91d2d56eb2c585cbc",
+      "bytes": 479333359
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep07/gamma-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep07-gamma-filesystem.tar.gz",
+      "sha256": "dd1706245c5aabd123a5b5752fef443b89ae7f459900060f824c4f4ae9704f79",
+      "bytes": 338634056
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep07/delta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep07-delta-filesystem.tar.gz",
+      "sha256": "9e272837fd15e2e563ab4d4006ce16eea41d32e0fd498318a2ead8fef44eb754",
+      "bytes": 526210553
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep07/native-records.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep07-native-records.tar.gz",
+      "sha256": "ec6ed108be534f390bdcce0e6c7e1e066e7a3363dbcb016edfa165ae249abbb9",
+      "bytes": 3645435214
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep08/arena-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep08-arena-filesystem.tar.gz",
+      "sha256": "89536bf2cab8cc4d6e7633ff7a74b3ae874d03cc845f96b33eebe7a5c6acc5c7",
+      "bytes": 347747879
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep08/alpha-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep08-alpha-filesystem.tar.gz",
+      "sha256": "71ed73dfee9d72cc7b8685c532ef3ec66829e8749f7d1e62d641ac0e66b3a27c",
+      "bytes": 334123525
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep08/beta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep08-beta-filesystem.tar.gz",
+      "sha256": "8925d25a9b4851658f87a78c6a605bbe9a467cd2ccc84a568239bfb450a2aaf3",
+      "bytes": 323356295
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep08/gamma-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep08-gamma-filesystem.tar.gz",
+      "sha256": "57cfb5430dfccdae46ab112c5479e37f77fe4fe5dc9814652e9ce1459ecdbed7",
+      "bytes": 264843553
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep08/delta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep08-delta-filesystem.tar.gz",
+      "sha256": "d576f25ae8519e1ba43cae430be632518f7ec57b2fffd5e5573379d82005bee7",
+      "bytes": 445922367
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t40-rep08/native-records.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t40-rep08-native-records.tar.gz",
+      "sha256": "ed6a9fb1ca1cd96f9dc907340833e53467016e18218b0f944df26058296b0cd5",
+      "bytes": 4225474423
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t35-rep02/arena-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t35-rep02-arena-filesystem.tar.gz",
+      "sha256": "6fbe64ec94ca41d91581ab300fdc55df6339b18b253281dabed9d1d0b5e3bced",
+      "bytes": 274157673
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t35-rep02/alpha-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t35-rep02-alpha-filesystem.tar.gz",
+      "sha256": "ac295f43382ff11c41e7c8ab7b1983c0f9f2a8f2e02ba62c7e3b249e23b53387",
+      "bytes": 400481841
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t35-rep02/beta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t35-rep02-beta-filesystem.tar.gz",
+      "sha256": "150e88ba1b20bf2be43a2f3142d8af59b16ec704dc4715b21677117fee7365e4",
+      "bytes": 345870468
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t35-rep02/gamma-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t35-rep02-gamma-filesystem.tar.gz",
+      "sha256": "e39342b99c456a8b74fd94106ccfb4dc20333435b5bddde74eadb34e5b7f9b63",
+      "bytes": 411137241
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t35-rep02/delta-filesystem.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t35-rep02-delta-filesystem.tar.gz",
+      "sha256": "3ecaa1d7132286f2defd91ea2d3eaabadbb4ef33a105df3594913c6dd99f00e6",
+      "bytes": 322241534
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "original_file": "/data/marketclash-native/2026-11-29-d41-budget-grid/archives/d41-s5-r25-t35-rep02/native-records.tar.gz",
+      "remote_file": "/opt/marketclash-generalization/archives-r2-primary/native-20261129-d41-s5-r25-t35-rep02-native-records.tar.gz",
+      "sha256": "a3287caea606af9945e144e7f2fdc2e887096e4953e97f39244bbab11e010ac6",
+      "bytes": 3791017592
+    }
+  ],
+  "retained_locally": "all per-round code snapshots, scores, conversations, metadata and archive receipts",
+  "free_gib": 42.85,
+  "finished_at_utc": "2026-11-30T17:33:27.100361+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "preserved_at_utc": "2026-11-30T17:51:34.436622+00:00",
+  "run_id": "d41-s5-r25-t30-rep02",
+  "last_scored_round": 21,
+  "failed_development_round": 22,
+  "reason": "OpenRouter usage/cost missing",
+  "old_attempt": "/data/marketclash-native/2026-11-29-d41-budget-grid/failed-attempts/d41-s5-r25-t30-rep02-20261130-openrouter-usage-missing",
+  "preserved_stopped_containers": [
+    "131b27496c94f8f82a5c48ec00aad525786f646dbc761850fedcb066357112e0",
+    "27b3af3ada28adc57115774f11bdf3198f1338c7e23293efdf3a2d5335baf60f",
+    "a0883ba8387ad838cf54b2212d60309d84640982765f92dd5a1c5831b040d389",
+    "f370c0a90c0c626c4538b9414403998d421ac433e8fcbebee1b8dec9fa5fdae7",
+    "fc23cada65664472fc5f410d742456059c0a5599369112cce20cab79bca507c1"
+  ],
+  "replacement_from_round": 0,
+  "replacement_source": "1a6a597",
+  "all_200_config_hashes_unchanged": true,
+  "resumed": false
+}

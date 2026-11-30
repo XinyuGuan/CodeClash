@@ -175,3 +175,35 @@ The repair finished at 2026-11-29 23:48 PST: 7 missing records were restored and
 made. The first real 333 MB record was written with 120.7 MiB process peak RSS before
 full-file validation; subsequent process RSS peaks include the deliberate full JSON
 validation of prior records. No failed trajectory was marked complete or resumed.
+
+
+## Native continuation after the six successful runs (2026-11-30)
+
+All six surviving trajectories completed round 25 before recovery work started. Their
+results remain intact. The remaining six interrupted runs keep their original Docker
+containers, complete filesystems, Git histories, conversations and per-round usage.
+
+The native `PvpTournament.run` accepts an explicit continuation round. Its default path
+is unchanged. An already submitted round is scored once without another edit; subsequent
+rounds call the original native edit/competition methods. `scripts/resume_native.py`
+reattaches host bookkeeping to the original containers. It verifies the score/tag/usage
+boundary, current submitted code, last conversation and original market seed sequence.
+It neither creates replacement player containers nor replays an incomplete model turn.
+
+The market test service skips requests that already have responses when restarted.
+`scripts/drain_background_tests.py` first finishes the background requests that were
+already submitted by two interrupted tasks. No model calls are added. Containers may
+be restarted only after their only remaining process is the original `sleep 10h`,
+renewing their infrastructure lifetime while preserving their filesystems and IDs.
+
+Validation: 55 original/continuation checks passed with two local Docker tests skipped;
+seven additional recovery-boundary cases passed. A separate real Docker check with two
+native MiniSWE agents and deterministic model responses passed: no HTTP/model calls,
+no repeated first-round edits, unchanged configuration, same containers, retained
+history/outside-workspace files, and working local tests in the next round. See
+`analysis/native-resume-docker-validation.json` and `scripts/validate_native_resume.py`.
+
+Recovery first scores pending rounds with zero model calls, then resumes normal native
+training. The six interrupted runs have dispatch priority over the remaining 28; the
+configured parallel limit remains 12. Operator recovery records distinguish saved/scored
+rounds from fully completed trajectories. Original failures and metadata backups remain.

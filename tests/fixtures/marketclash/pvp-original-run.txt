@@ -1,0 +1,7 @@
+    def run(self) -> None:
+        """Main execution function that runs all rounds."""
+        try:
+            self.run_competition_phase(0)  # Initial round with identical codebases
+            last_round = self.rounds
+            for round_num in range(1, self.rounds + 1):
+                self.run_edit_phase(round_num)

@@ -128,6 +128,10 @@ class TestService:
                     job_fd = None
                     try:
                         job_fd = os.open(name, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=root_fd)
+                        # A restarted service must not execute a request whose response already exists.
+                        if "response.json" in os.listdir(job_fd):
+                            seen.add(name)
+                            continue
                         request_fd = os.open("request.json", os.O_RDONLY | os.O_NOFOLLOW, dir_fd=job_fd)
                         with os.fdopen(request_fd) as file:
                             request = json.loads(file.read(4096))

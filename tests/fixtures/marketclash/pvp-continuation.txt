@@ -1,0 +1,13 @@
+    def run(self, *, start_round: int = 0, first_edit_done: bool = False) -> None:
+        """Run native rounds, optionally continuing an already restored tournament."""
+        if not 0 <= start_round <= self.rounds or (first_edit_done and start_round == 0):
+            raise ValueError("Invalid continuation round")
+        if start_round and set(map(int, self._metadata.get("round_stats", {}))) != set(range(start_round)):
+            raise ValueError("Continuation requires every earlier score and no later score")
+        try:
+            if start_round == 0:
+                self.run_competition_phase(0)  # Initial round with identical codebases
+            last_round = self.rounds
+            for round_num in range(max(1, start_round), self.rounds + 1):
+                if not (first_edit_done and round_num == start_round):
+                    self.run_edit_phase(round_num)

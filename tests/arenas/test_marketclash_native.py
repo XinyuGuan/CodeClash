@@ -67,6 +67,10 @@ def test_shared_native_code_matches_upstream():
             assert extension in source and imported in source
             source = source.replace(imported, b"").replace(extension, b"")
         if name == "codeclash/tournaments/pvp.py":
+            continuation = (REPO_DIR / "tests/fixtures/marketclash/pvp-continuation.txt").read_bytes()
+            original = (REPO_DIR / "tests/fixtures/marketclash/pvp-original-run.txt").read_bytes()
+            assert continuation in source
+            source = source.replace(continuation, original)
             source = source.replace(b"self.game.feedback_dir(round_num - 1, agent.name)",
                                     b'self.game.log_local / "rounds" / str(round_num - 1)')
         if name == "codeclash/arenas/arena.py":

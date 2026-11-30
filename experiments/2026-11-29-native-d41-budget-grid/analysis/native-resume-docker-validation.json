@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "http_model_calls": 0,
+  "native_mini_players": 2,
+  "scored_after_recovery": [
+    1,
+    2
+  ],
+  "first_round_reedited": false,
+  "same_containers": true,
+  "history_and_outside_workspace_files_preserved": true,
+  "local_market_test_after_recovery": true,
+  "configuration_unchanged": true,
+  "round_tags": [
+    0,
+    1,
+    2
+  ],
+  "fixture_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/tmp/native-resume-check-iib8g5ej"
+}

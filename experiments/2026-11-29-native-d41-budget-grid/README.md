@@ -207,3 +207,25 @@ Recovery first scores pending rounds with zero model calls, then resumes normal 
 training. The six interrupted runs have dispatch priority over the remaining 28; the
 configured parallel limit remains 12. Operator recovery records distinguish saved/scored
 rounds from fully completed trajectories. Original failures and metadata backups remain.
+
+After the original six runs and their archival completed, the dispatcher was upgraded
+under its paused state to the same validated runtime `18c76c7` used for continuation.
+Fresh trajectories retain the native default round loop; the parallel limit stays 12.
+
+
+Recovery and dispatch are active. At the recorded startup check, the 40-run batch has
+6 completed/archived runs, 12 running (6 continuations + 6 fresh runs), and 22 pending.
+Completed developer rounds were not replayed. Two continuations resumed development
+at round 13 and four at round 12, after their pending round scores were recovered.
+The next fresh starts are T35 repetitions 05–08 and T30 repetitions 01–02.
+See `progress/recovery-startup.json` and `analysis/native-recovery-summary.json`.
+
+The actual continuation launch command is:
+
+```bash
+python3 scripts/launch_native_resume.py --base /data/marketclash-native/2026-11-29-d41-budget-grid RUN_ID
+```
+
+This explicit command requires successful score-recovery evidence and refuses duplicate
+continuation launches. It preserves the original launch marker and adds the runtime
+version and continuation round. Ordinary new runs continue through `scripts/dispatch.py`.

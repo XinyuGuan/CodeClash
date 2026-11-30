@@ -1,0 +1,128 @@
+{
+  "at_utc": "2026-11-30T08:45:57.626220+00:00",
+  "only_original_sleep_processes_before_restart": true,
+  "container_ids_unchanged": true,
+  "model_calls": 0,
+  "containers": [
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "container": "6df3e0e993565dea45bff0f53a4eeb2e79a03211b983f3196326a6f64e86104b",
+      "started_before": "2026-11-30T07:40:53.693051843Z",
+      "started_after": "2026-11-30T08:45:51.977513337Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "container": "b376e2850b26f624ac0ef278e064864a459eb0dc5f4f2a810cc7e19166e4256b",
+      "started_before": "2026-11-30T07:40:54.159845043Z",
+      "started_after": "2026-11-30T08:45:52.033735955Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "container": "45ee360b58273df1383e4306a91d5f126eb024f6634717452e8ec3482a69a15f",
+      "started_before": "2026-11-30T07:40:54.743946883Z",
+      "started_after": "2026-11-30T08:45:52.024305522Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "container": "9afd5c2de8f2e782e3196ab892356dcc4664bfd3bc0c2d31b8d1862f8617ab32",
+      "started_before": "2026-11-30T07:40:55.187877966Z",
+      "started_after": "2026-11-30T08:45:52.001041349Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "container": "25b6016e4a73f6d6e597af4e15386396064fe974a1b05cd8034052d574e47e20",
+      "started_before": "2026-11-30T07:40:55.634741738Z",
+      "started_after": "2026-11-30T08:45:53.294467692Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "container": "34298605aebe126cea909810d33027093546dd055ef72e839c042606e92acf6c",
+      "started_before": "2026-11-30T00:59:37.317253626Z",
+      "started_after": "2026-11-30T08:45:53.376552699Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "container": "a40efffd55a0301089e8b05d5b5e2cbb25c3aa629abe82ae15a465220d46d69d",
+      "started_before": "2026-11-30T00:59:38.156573042Z",
+      "started_after": "2026-11-30T08:45:53.425821907Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "container": "f8b81e28d48558b896f97d402d2fccadb5edea26c9f9eb21bc3b059f9eafecd3",
+      "started_before": "2026-11-30T00:59:39.266413623Z",
+      "started_after": "2026-11-30T08:45:53.388030808Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "container": "624ef087a84ad34165aa800064a0fa5acce08c01a945d688197f2a710c8d18b1",
+      "started_before": "2026-11-30T00:59:40.372961027Z",
+      "started_after": "2026-11-30T08:45:54.668619095Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "container": "236346108cd058cd61e72136f1ec9935383e955c59dd2eae50dbf8d40ad48448",
+      "started_before": "2026-11-30T00:59:41.533822901Z",
+      "started_after": "2026-11-30T08:45:54.731320906Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "container": "881e14d77d3747673d6012cd2b828180658b2b29c010102d13db00ce544504d1",
+      "started_before": "2026-11-30T00:59:37.365298602Z",
+      "started_after": "2026-11-30T08:45:54.767843328Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "container": "5fee2b09e56fef19221a043a8c1acaeded10946872272c83c90d3ced291fc6b5",
+      "started_before": "2026-11-30T00:59:38.383533827Z",
+      "started_after": "2026-11-30T08:45:54.795737268Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "container": "d1ef3e31f5e7457c949e0a5ab9526804283d6339c5fe0eee3403ce601377629e",
+      "started_before": "2026-11-30T00:59:39.509667877Z",
+      "started_after": "2026-11-30T08:45:56.000833432Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "container": "d276e05843004df54aeec013d9faaf29ed8f70f519f4249678b6bd7f2b22b61f",
+      "started_before": "2026-11-30T00:59:40.576554606Z",
+      "started_after": "2026-11-30T08:45:56.098977782Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "container": "de25d20342fea3421e0f99a72b8b7d4f25e47cd77e6c148d5796bebe022345ec",
+      "started_before": "2026-11-30T00:59:41.670674783Z",
+      "started_after": "2026-11-30T08:45:56.073773758Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "container": "27a9d1e1acd23d22b965f7745d23366bc05374b062a71981a8866abb71ed7b92",
+      "started_before": "2026-11-30T00:59:37.395227844Z",
+      "started_after": "2026-11-30T08:45:56.117672137Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "container": "6fb95258d353743adf8b5a781e376fe0346268fe6cbea422bc0bec0b393b085a",
+      "started_before": "2026-11-30T00:59:38.380076694Z",
+      "started_after": "2026-11-30T08:45:57.320307822Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "container": "5dce344074669eb64c1d88585a1bcad2a095f758d86d07bce9dabb038506b62e",
+      "started_before": "2026-11-30T00:59:39.494257363Z",
+      "started_after": "2026-11-30T08:45:57.385880781Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "container": "990ab08bdd252022c2b95dc990b88d112c56fa23dc67329a40bb6d64d3f69815",
+      "started_before": "2026-11-30T00:59:40.597718794Z",
+      "started_after": "2026-11-30T08:45:57.494533655Z"
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "container": "94ad95c6c0639b6e6c91b8c7b6f6589240d0a8fef92746e397ebbf9d9ff59e07",
+      "started_before": "2026-11-30T00:59:41.704447213Z",
+      "started_after": "2026-11-30T08:45:57.460581928Z"
+    }
+  ]
+}

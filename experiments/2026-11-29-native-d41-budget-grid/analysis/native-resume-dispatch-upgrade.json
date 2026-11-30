@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-11-30T09:04:09.501736+00:00",
+  "source_commit": "18c76c7",
+  "config_hashes_unchanged": 200,
+  "original_six_completed_and_archived": {
+    "d41-s5-r25-t40-rep01": true,
+    "d41-s5-r25-t40-rep04": true,
+    "d41-s5-r25-t40-rep05": true,
+    "d41-s5-r25-t40-rep07": true,
+    "d41-s5-r25-t40-rep08": true,
+    "d41-s5-r25-t35-rep02": true
+  },
+  "max_parallel": 12
+}

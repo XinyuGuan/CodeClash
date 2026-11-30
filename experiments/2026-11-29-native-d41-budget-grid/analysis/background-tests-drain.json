@@ -1,0 +1,34 @@
+{
+  "model_calls": 0,
+  "runs": [
+    {
+      "run_id": "d41-s5-r25-t35-rep01",
+      "pending_before": [
+        {
+          "player": "delta",
+          "job": "test-1796011626900787395-32315"
+        },
+        {
+          "player": "delta",
+          "job": "test-1796011626784795449-32312"
+        },
+        {
+          "player": "delta",
+          "job": "test-1796011626879790704-32318"
+        }
+      ]
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep03",
+      "pending_before": [
+        {
+          "player": "alpha",
+          "job": "test-1796012655660137473-33775"
+        }
+      ]
+    }
+  ],
+  "active_containers": {},
+  "observed_at": 1796028647.5960479,
+  "completed": true
+}

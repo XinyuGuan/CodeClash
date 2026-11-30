@@ -1,0 +1,94 @@
+{
+  "at": "2026-11-30T00:16:30.297003+00:00",
+  "active": 12,
+  "calls": 6023,
+  "cost_usd": 4.5853,
+  "storage": {
+    "/": {
+      "free_gib": 14.01
+    },
+    "/data": {
+      "free_gib": 273.01
+    }
+  },
+  "queue_phase": "waiting_for_current_batch",
+  "scored_development_rounds": 43,
+  "runtime_errors": 5,
+  "runtime_timeouts": 5,
+  "host_error_records": 0,
+  "invalid_submission_note": "R5/T20 rep03 gamma round3: Python syntax error; passed validation in rounds4 and5.",
+  "runs": [
+    {
+      "run_id": "d41-s5-r05-t20-rep01",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 7
+    },
+    {
+      "run_id": "d41-s5-r05-t20-rep02",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t20-rep03",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 15
+    },
+    {
+      "run_id": "d41-s5-r05-t25-rep01",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t25-rep02",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t25-rep03",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t30-rep03",
+      "state": "active",
+      "scored_rounds": 4,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t35-rep01",
+      "state": "active",
+      "scored_rounds": 3,
+      "evaluation_days_in_progress": 6
+    },
+    {
+      "run_id": "d41-s5-r05-t35-rep02",
+      "state": "active",
+      "scored_rounds": 3,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t35-rep03",
+      "state": "active",
+      "scored_rounds": 3,
+      "evaluation_days_in_progress": 13
+    },
+    {
+      "run_id": "d41-s5-r05-t40-rep01",
+      "state": "active",
+      "scored_rounds": 3,
+      "evaluation_days_in_progress": 0
+    },
+    {
+      "run_id": "d41-s5-r05-t40-rep02",
+      "state": "active",
+      "scored_rounds": 3,
+      "evaluation_days_in_progress": 0
+    }
+  ]
+}

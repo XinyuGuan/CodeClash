@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,subprocess,shutil,time
+import json,subprocess,shutil,time,re
 from datetime import datetime,timezone
 base=Path('/data/marketclash-native/2026-11-29-d41-budget-grid')
 def read(p):
@@ -36,7 +36,7 @@ for marker in sorted((base/'operator').glob('*.launched.json')):
   for p in (root/'everything.log',base/'operator'/f'{rid}.log'):
    if not p.exists():continue
    for l in p.read_text(errors='replace').splitlines():
-    if ('ERROR' in l or 'CRITICAL' in l) and ('MarketClash' in l or 'PvpTournament' in l or 'Traceback' in l):row['log_error_lines'].append(l[:300])
+    if re.match(r'^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2} \[[^\]]+\] (?:ERROR|CRITICAL)\b',l):row['log_error_lines'].append(l[:300])
  rows.append(row)
 out={'observed_at_utc':datetime.now(timezone.utc).isoformat(),'runs':rows,'active':sum(r['unit_state'].get('ActiveState')=='active' for r in rows),'api_calls':sum(r.get('calls',0) for r in rows),'storage':{str(p):{'free_gib':round(shutil.disk_usage(p).free/2**30,2)} for p in (Path('/'),Path('/data'))}}
 (base/'operator/status.json').write_text(json.dumps(out,indent=2)+'\n')

@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-29T23:29:37.019489+00:00",
+  "observed_at_utc": "2026-11-30T00:16:30.297003+00:00",
   "runs": [
     {
       "run_id": "d41-s5-r05-t20-rep01",
@@ -15,7 +15,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -27,6 +31,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.019314568,
               "mtime": 1795994795.0614736
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0201574632,
+              "mtime": 1795995425.2869818
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.014731007199999998,
+              "mtime": 1795996068.730756
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.017857078399999993,
+              "mtime": 1795996780.3456354
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0153615784,
+              "mtime": 1795997593.4915698
             }
           ]
         },
@@ -39,6 +71,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.012875116800000001,
               "mtime": 1795994679.1783082
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0191912784,
+              "mtime": 1795995390.2696154
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.017094223999999998,
+              "mtime": 1795996114.7422423
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0187497128,
+              "mtime": 1795996783.339669
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.012325353600000002,
+              "mtime": 1795997597.9276178
             }
           ]
         },
@@ -51,6 +111,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.012391405599999999,
               "mtime": 1795994634.4328625
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.013123213599999996,
+              "mtime": 1795995292.443594
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.016143383200000003,
+              "mtime": 1795996051.9615788
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.016542517599999997,
+              "mtime": 1795996867.7496138
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020016494399999998,
+              "mtime": 1795997659.2792826
             }
           ]
         },
@@ -63,20 +151,45 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.021170195200000002,
               "mtime": 1795994752.8390474
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.018989661600000003,
+              "mtime": 1795995325.5749395
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.020596402399999998,
+              "mtime": 1795996123.597336
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.015307812799999997,
+              "mtime": 1795996771.2765336
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0170453528,
+              "mtime": 1795997582.1464467
             }
           ]
         }
       ],
-      "calls": 80,
-      "cost_usd": 0.0657512856,
+      "calls": 400,
+      "cost_usd": 0.33898382,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 19,
-      "log_error_lines": [
-        "2026-11-29 23:21:10 [gamma] DEBUG ({'content': '<limit_note>This is the output of step 10 (20 limit). You\\'ve used 0.0 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output_head\": \"\\\\\"\\\\\"\\\\\"Runs one submitted bot in an isolated worker process.\\\\n\\\\nThe bot\\\\u0027s `on_step(observation)",
-        "  \"output_head\": \"\\\"\\\"\\\"Runs one submitted bot in an isolated worker process.\\n\\nThe bot\\u0027s `on_step(observation)` executes in a child process. Messages cross the process\\nboundary as JSON bytes (never pickle), so bot code cannot smuggle objects into the runner.\\nWhen the runner is root (inside "
-      ]
+      "initial_days_saved": 7,
+      "log_error_lines": []
     },
     {
       "run_id": "d41-s5-r05-t20-rep02",
@@ -92,7 +205,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -104,6 +221,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0143176768,
               "mtime": 1795994649.0070074
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0159631808,
+              "mtime": 1795995337.1380603
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.025839071999999998,
+              "mtime": 1795996185.0139856
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0179468856,
+              "mtime": 1795996903.5400126
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 17,
+              "exit_status": "",
+              "cost_usd": 0.018166097599999997,
+              "mtime": 1795997757.7593484
             }
           ]
         },
@@ -116,6 +261,34 @@
               "exit_status": "Submitted",
               "cost_usd": 0.013861366400000002,
               "mtime": 1795994661.1711285
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.018042852800000002,
+              "mtime": 1795995341.1061018
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.018563742399999996,
+              "mtime": 1795996120.2343004
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.010766728000000003,
+              "mtime": 1795996757.1063743
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.017128221599999997,
+              "mtime": 1795997731.8210678
             }
           ]
         },
@@ -128,6 +301,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.008812238399999998,
               "mtime": 1795994659.529112
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.014988573600000001,
+              "mtime": 1795995292.0335898
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0154673904,
+              "mtime": 1795996021.326255
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0129949008,
+              "mtime": 1795996877.2887201
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 18,
+              "exit_status": "",
+              "cost_usd": 0.0175172984,
+              "mtime": 1795997776.7645538
             }
           ]
         },
@@ -140,16 +341,44 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.014928149600000001,
               "mtime": 1795994706.1865785
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.027749792000000002,
+              "mtime": 1795995427.4670045
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.024705671199999994,
+              "mtime": 1795996193.389074
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.026430717599999994,
+              "mtime": 1795997034.0344586
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0154848512,
+              "mtime": 1795997641.2560875
             }
           ]
         }
       ],
-      "calls": 80,
-      "cost_usd": 0.051919431200000005,
-      "runtime_errors": 0,
-      "runtime_timeouts": 0,
+      "calls": 395,
+      "cost_usd": 0.3496754072,
+      "runtime_errors": 1,
+      "runtime_timeouts": 1,
       "service_error_logs": [],
-      "initial_days_saved": 24,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -166,7 +395,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -178,6 +411,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0153796664,
               "mtime": 1795994678.8163047
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.024338524000000004,
+              "mtime": 1795995346.3771567
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.023929136,
+              "mtime": 1795996108.1681728
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.014076882399999999,
+              "mtime": 1795996690.6036234
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0164075688,
+              "mtime": 1795997554.7591498
             }
           ]
         },
@@ -190,6 +451,34 @@
               "exit_status": "Submitted",
               "cost_usd": 0.011401907999999997,
               "mtime": 1795994715.9416764
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.025470155199999997,
+              "mtime": 1795995389.840611
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0153012888,
+              "mtime": 1795996009.5391307
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0164856496,
+              "mtime": 1795996775.7225835
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0204694896,
+              "mtime": 1795997510.3656678
             }
           ]
         },
@@ -202,6 +491,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.009652501599999998,
               "mtime": 1795994572.6772516
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0157216864,
+              "mtime": 1795995283.9795058
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.016676850400000002,
+              "mtime": 1795996031.8513663
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0187361496,
+              "mtime": 1795996753.4043324
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.018678116800000002,
+              "mtime": 1795997518.7807593
             }
           ]
         },
@@ -214,16 +531,44 @@
               "exit_status": "Submitted",
               "cost_usd": 0.0173800704,
               "mtime": 1795994727.7297947
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 20,
+              "exit_status": "Submitted",
+              "cost_usd": 0.021640007200000002,
+              "mtime": 1795995304.450719
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.02296798,
+              "mtime": 1795996063.0306957
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.015495530399999997,
+              "mtime": 1795996769.4915135
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.013785609599999998,
+              "mtime": 1795997522.9588046
             }
           ]
         }
       ],
-      "calls": 80,
-      "cost_usd": 0.0538141464,
-      "runtime_errors": 0,
-      "runtime_timeouts": 0,
+      "calls": 400,
+      "cost_usd": 0.3539947712,
+      "runtime_errors": 2,
+      "runtime_timeouts": 2,
       "service_error_logs": [],
-      "initial_days_saved": 25,
+      "initial_days_saved": 15,
       "log_error_lines": []
     },
     {
@@ -240,7 +585,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -252,6 +601,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0148053864,
               "mtime": 1795994698.9885066
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0268011016,
+              "mtime": 1795995382.781537
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.023395422400000004,
+              "mtime": 1795996178.336915
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.017051921600000002,
+              "mtime": 1795996915.8321493
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019995197600000004,
+              "mtime": 1795997688.9936044
             }
           ]
         },
@@ -264,6 +641,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.020020588,
               "mtime": 1795994804.484569
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.023155619199999998,
+              "mtime": 1795995424.3269718
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.018502775199999995,
+              "mtime": 1795996147.5715895
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0327578496,
+              "mtime": 1795997051.192648
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.020833674399999995,
+              "mtime": 1795997762.3553982
             }
           ]
         },
@@ -276,6 +681,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.010168591999999999,
               "mtime": 1795994569.757223
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0171069752,
+              "mtime": 1795995326.7339518
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0171475416,
+              "mtime": 1795996150.9376252
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 24,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0151005008,
+              "mtime": 1795996997.4480543
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 18,
+              "exit_status": "",
+              "cost_usd": 0.0156895032,
+              "mtime": 1795997764.36842
             }
           ]
         },
@@ -288,16 +721,44 @@
               "exit_status": "Submitted",
               "cost_usd": 0.019250576800000002,
               "mtime": 1795994754.1240604
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.028785724800000002,
+              "mtime": 1795995357.2682705
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0186587016,
+              "mtime": 1795996264.6698284
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0232327424,
+              "mtime": 1795996857.3314974
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0195800864,
+              "mtime": 1795997700.871733
             }
           ]
         }
       ],
-      "calls": 100,
-      "cost_usd": 0.0642451432,
+      "calls": 492,
+      "cost_usd": 0.4020404808,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 19,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -314,7 +775,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -326,6 +791,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0186746112,
               "mtime": 1795994724.1217585
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.016895547200000003,
+              "mtime": 1795995479.5665503
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.017287664800000005,
+              "mtime": 1795996265.4268363
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.019258937600000005,
+              "mtime": 1795997151.5697525
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 22,
+              "exit_status": "",
+              "cost_usd": 0.013567103200000001,
+              "mtime": 1795997784.4306366
             }
           ]
         },
@@ -338,6 +831,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0188605312,
               "mtime": 1795994742.0979393
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.013755145600000001,
+              "mtime": 1795995307.7897542
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0225957144,
+              "mtime": 1795996206.6022139
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.018107627999999997,
+              "mtime": 1795996970.7517588
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 16,
+              "exit_status": "",
+              "cost_usd": 0.012388493600000001,
+              "mtime": 1795997761.3743875
             }
           ]
         },
@@ -350,6 +871,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.017172204,
               "mtime": 1795994769.0302107
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.026567945600000004,
+              "mtime": 1795995466.9834185
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0213988208,
+              "mtime": 1795996162.0487428
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0173058536,
+              "mtime": 1795997001.2830968
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 15,
+              "exit_status": "",
+              "cost_usd": 0.0105202664,
+              "mtime": 1795997751.4192798
             }
           ]
         },
@@ -362,24 +911,45 @@
               "exit_status": "Submitted",
               "cost_usd": 0.017798088,
               "mtime": 1795994616.6826863
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020232900799999995,
+              "mtime": 1795995464.6293936
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.018078732,
+              "mtime": 1795996234.790512
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019151748,
+              "mtime": 1795997011.256207
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 16,
+              "exit_status": "",
+              "cost_usd": 0.01250718,
+              "mtime": 1795997786.386658
             }
           ]
         }
       ],
-      "calls": 100,
-      "cost_usd": 0.0725054344,
+      "calls": 469,
+      "cost_usd": 0.35212511599999996,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 22,
-      "log_error_lines": [
-        "2026-11-29 23:20:58 [delta] DEBUG ({'content': '<limit_note>This is the output of step 6 (25 limit). You\\'ve used 0.0 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output\": \"mark fundamental\\\\nmark_price {\\\\u0027A\\\\u0027: 9760, \\\\u0027B\\\\u0027: 9760, \\\\u0027C1\\\\u0027: 9216, \\\\u0027C2\\",
-        "  \"output\": \"total 24\\ndrwxr-xr-x 2 root root 4096 Nov 29 21:33 .\\ndrwxr-xr-x 1 root root 4096 Nov 29 21:33 ..\\n-rw-r--r-- 1 root root 9590 Nov 29 21:33 sandbox.py\\n-rw-r--r-- 1 root root 1299 Nov 29 21:33 worker.py\\n===worker===\\n\\\"\\\"\\\"Only generic policy loading and byte transport live in the trad",
-        "2026-11-29 23:21:12 [gamma] DEBUG ({'content': '<limit_note>This is the output of step 12 (25 limit). You\\'ve used 0.01 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output_head\": \"\\\\\"\\\\\"\\\\\"Only generic policy loading and byte transport live in the trading container.\\\\\"\\\\\"\\\\\"\\\\n\\\\nimp",
-        "  \"output_head\": \"\\\"\\\"\\\"Only generic policy loading and byte transport live in the trading container.\\\"\\\"\\\"\\n\\nimport os\\nimport struct\\nimport sys\\n\\nfrom sandbox import policy_worker\\n\\n\\nclass Connection:\\n    def __init__(self):\\n        self.reader = os.fdopen(os.dup(0), \\\"rb\\\", buffering=0)\\n ",
-        "2026-11-29 23:21:41 [alpha] DEBUG ({'content': '<limit_note>This is the output of step 14 (25 limit). You\\'ve used 0.01 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output\": \"  256 /opt/marketclash/sandbox.py\\\\n   42 /opt/marketclash/worker.py\\\\n  298 total\\\\n==== sandbox ====\\\\n\\\\\"\\",
-        "  \"output\": \"  256 /opt/marketclash/sandbox.py\\n   42 /opt/marketclash/worker.py\\n  298 total\\n==== sandbox ====\\n\\\"\\\"\\\"Runs one submitted bot in an isolated worker process.\\n\\nThe bot\\u0027s `on_step(observation)` executes in a child process. Messages cross the process\\nboundary as JSON bytes (neve"
-      ]
+      "initial_days_saved": 0,
+      "log_error_lines": []
     },
     {
       "run_id": "d41-s5-r05-t25-rep03",
@@ -395,7 +965,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -407,6 +981,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0221350248,
               "mtime": 1795994806.961594
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.015123130399999999,
+              "mtime": 1795995360.868308
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.018928554400000002,
+              "mtime": 1795996244.5046148
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.02919544319999999,
+              "mtime": 1795997096.5301476
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 17,
+              "exit_status": "",
+              "cost_usd": 0.0194245016,
+              "mtime": 1795997786.9006634
             }
           ]
         },
@@ -419,6 +1021,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0122016832,
               "mtime": 1795994701.735534
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020419571200000004,
+              "mtime": 1795995401.0627282
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.014701640800000002,
+              "mtime": 1795996257.25875
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.012267527999999998,
+              "mtime": 1795996932.465334
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 18,
+              "exit_status": "",
+              "cost_usd": 0.014581940800000002,
+              "mtime": 1795997786.0846546
             }
           ]
         },
@@ -431,6 +1061,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0136523688,
               "mtime": 1795994725.841776
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.016637179999999998,
+              "mtime": 1795995404.0067592
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.015465643200000002,
+              "mtime": 1795996190.654045
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0103047224,
+              "mtime": 1795996839.937303
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 23,
+              "exit_status": "",
+              "cost_usd": 0.0120462664,
+              "mtime": 1795997752.8232949
             }
           ]
         },
@@ -443,16 +1101,44 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0136464776,
               "mtime": 1795994703.7675543
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0253922984,
+              "mtime": 1795995575.6625586
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0208765704,
+              "mtime": 1795996299.9192014
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.015821881599999997,
+              "mtime": 1795996992.3299978
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 24,
+              "exit_status": "",
+              "cost_usd": 0.014267288000000001,
+              "mtime": 1795997787.6506715
             }
           ]
         }
       ],
-      "calls": 100,
-      "cost_usd": 0.0616355544,
-      "runtime_errors": 0,
-      "runtime_timeouts": 0,
+      "calls": 482,
+      "cost_usd": 0.3370897152,
+      "runtime_errors": 1,
+      "runtime_timeouts": 1,
       "service_error_logs": [],
-      "initial_days_saved": 17,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -469,7 +1155,11 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3,
+        4
       ],
       "players": [
         {
@@ -481,6 +1171,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0204941072,
               "mtime": 1795994836.5898945
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.027514536,
+              "mtime": 1795995574.4075453
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.018802291200000005,
+              "mtime": 1795996306.1842678
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0226862496,
+              "mtime": 1795996952.2545538
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 8,
+              "exit_status": "",
+              "cost_usd": 0.0047668712,
+              "mtime": 1795997769.0694706
             }
           ]
         },
@@ -493,6 +1211,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.027389107200000002,
               "mtime": 1795994888.497423
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0246910608,
+              "mtime": 1795995527.514053
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.022938428800000004,
+              "mtime": 1795996352.2747555
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.020166736799999998,
+              "mtime": 1795997021.120316
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 10,
+              "exit_status": "",
+              "cost_usd": 0.0047569312,
+              "mtime": 1795997783.6426282
             }
           ]
         },
@@ -505,6 +1251,34 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0217815528,
               "mtime": 1795994882.3093598
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.025476612,
+              "mtime": 1795995528.5660641
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0192339616,
+              "mtime": 1795996296.380164
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.014135116800000002,
+              "mtime": 1795996984.6909132
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 13,
+              "exit_status": "",
+              "cost_usd": 0.005234913600000001,
+              "mtime": 1795997787.408669
             }
           ]
         },
@@ -517,16 +1291,44 @@
               "exit_status": "Submitted",
               "cost_usd": 0.02257304,
               "mtime": 1795994846.9409997
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0213331664,
+              "mtime": 1795995519.5909698
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020803787199999996,
+              "mtime": 1795996338.9496145
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.027895610400000003,
+              "mtime": 1795997263.8109822
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 13,
+              "exit_status": "",
+              "cost_usd": 0.006254108,
+              "mtime": 1795997786.9766643
             }
           ]
         }
       ],
-      "calls": 120,
-      "cost_usd": 0.09223780720000001,
+      "calls": 524,
+      "cost_usd": 0.3789281888,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 10,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -543,7 +1345,10 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3
       ],
       "players": [
         {
@@ -555,6 +1360,27 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.018923144800000007,
               "mtime": 1795994759.0741103
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0257424496,
+              "mtime": 1795995639.2382267
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 34,
+              "exit_status": "Submitted",
+              "cost_usd": 0.022888913599999994,
+              "mtime": 1795996334.3445656
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0259170912,
+              "mtime": 1795997303.0234106
             }
           ]
         },
@@ -567,6 +1393,27 @@
               "exit_status": "Submitted",
               "cost_usd": 0.020570636800000004,
               "mtime": 1795994962.0441751
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.021307887999999994,
+              "mtime": 1795995513.2019029
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0163067912,
+              "mtime": 1795996482.4912376
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.021573132,
+              "mtime": 1795997441.7989228
             }
           ]
         },
@@ -579,6 +1426,27 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.020986117599999996,
               "mtime": 1795994910.1856444
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.027874952,
+              "mtime": 1795995632.7491584
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.031449084800000006,
+              "mtime": 1795996580.5453694
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.028373447199999995,
+              "mtime": 1795997384.502299
             }
           ]
         },
@@ -591,16 +1459,37 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.021416186400000002,
               "mtime": 1795994864.6371799
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.025759658400000003,
+              "mtime": 1795995621.1370363
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.023975033599999997,
+              "mtime": 1795996386.7271204
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.034972862399999985,
+              "mtime": 1795997673.5064366
             }
           ]
         }
       ],
-      "calls": 140,
-      "cost_usd": 0.0818960856,
+      "calls": 559,
+      "cost_usd": 0.3880373896,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 0,
+      "initial_days_saved": 6,
       "log_error_lines": []
     },
     {
@@ -617,7 +1506,10 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3
       ],
       "players": [
         {
@@ -625,10 +1517,31 @@
           "phases": [
             {
               "file": "alpha_r1.traj.json",
-              "calls": 31,
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.026007749599999998,
+              "mtime": 1795995015.374723
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.023344020000000004,
+              "mtime": 1795995698.0038447
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.026297639200000004,
+              "mtime": 1795996965.7657034
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 27,
               "exit_status": "",
-              "cost_usd": 0.023862714399999995,
-              "mtime": 1795994970.9412663
+              "cost_usd": 0.0239563296,
+              "mtime": 1795997787.49467
             }
           ]
         },
@@ -641,6 +1554,27 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.02444555679999999,
               "mtime": 1795994859.9691322
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.033581346399999996,
+              "mtime": 1795996063.5467012
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0347409608,
+              "mtime": 1795997035.8134782
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 24,
+              "exit_status": "",
+              "cost_usd": 0.0151580408,
+              "mtime": 1795997787.9936752
             }
           ]
         },
@@ -653,6 +1587,27 @@
               "exit_status": "Submitted",
               "cost_usd": 0.018993576000000005,
               "mtime": 1795994783.1773536
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.017246118400000003,
+              "mtime": 1795995775.1946578
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0173665912,
+              "mtime": 1795997068.2618363
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 27,
+              "exit_status": "",
+              "cost_usd": 0.015338820000000001,
+              "mtime": 1795997771.8075004
             }
           ]
         },
@@ -661,24 +1616,42 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 28,
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.03580969839999999,
+              "mtime": 1795995081.5684054
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0219095072,
+              "mtime": 1795995731.3981965
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.023495304,
+              "mtime": 1795996903.5510125
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 27,
               "exit_status": "",
-              "cost_usd": 0.0285309136,
-              "mtime": 1795994952.4580767
+              "cost_usd": 0.018000012799999996,
+              "mtime": 1795997785.7076507
             }
           ]
         }
       ],
-      "calls": 129,
-      "cost_usd": 0.09583276079999999,
+      "calls": 525,
+      "cost_usd": 0.3756912712,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
       "initial_days_saved": 0,
-      "log_error_lines": [
-        "2026-11-29 23:20:59 [delta] DEBUG ({'content': '<limit_note>This is the output of step 11 (35 limit). You\\'ve used 0.0 USD (1.0 USD limit).</limit_note>\\n{\\n  \"returncode\": 0,\\n  \"output_head\": \"\\\\\"\\\\\"\\\\\"Runs one submitted bot in an isolated worker process.\\\\n\\\\nThe bot\\\\u0027s `on_step(observation)",
-        "  \"output_head\": \"\\\"\\\"\\\"Runs one submitted bot in an isolated worker process.\\n\\nThe bot\\u0027s `on_step(observation)` executes in a child process. Messages cross the process\\nboundary as JSON bytes (never pickle), so bot code cannot smuggle objects into the runner.\\nWhen the runner is root (inside "
-      ]
+      "log_error_lines": []
     },
     {
       "run_id": "d41-s5-r05-t35-rep03",
@@ -694,7 +1667,10 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3
       ],
       "players": [
         {
@@ -706,6 +1682,27 @@
               "exit_status": "Submitted",
               "cost_usd": 0.0200139464,
               "mtime": 1795994791.6864395
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0222313224,
+              "mtime": 1795995564.463441
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.021871040800000005,
+              "mtime": 1795996406.1033447
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0219639672,
+              "mtime": 1795997607.4727213
             }
           ]
         },
@@ -718,6 +1715,27 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0228464488,
               "mtime": 1795994874.0882761
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0199107104,
+              "mtime": 1795995529.9560785
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.018190659199999997,
+              "mtime": 1795996264.3278246
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.028203811999999998,
+              "mtime": 1795997401.8954885
             }
           ]
         },
@@ -730,6 +1748,27 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0166052712,
               "mtime": 1795994895.9014986
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0275910544,
+              "mtime": 1795995697.0208344
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.03931827760000001,
+              "mtime": 1795996494.928382
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.048203316,
+              "mtime": 1795997549.4900925
             }
           ]
         },
@@ -742,16 +1781,37 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.023197333599999995,
               "mtime": 1795994902.606567
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 32,
+              "exit_status": "Submitted",
+              "cost_usd": 0.026047229600000003,
+              "mtime": 1795995592.368734
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 34,
+              "exit_status": "Submitted",
+              "cost_usd": 0.030635684799999997,
+              "mtime": 1795996460.794985
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.03509225999999999,
+              "mtime": 1795997396.5004296
             }
           ]
         }
       ],
-      "calls": 140,
-      "cost_usd": 0.08266299999999999,
-      "runtime_errors": 0,
-      "runtime_timeouts": 0,
+      "calls": 556,
+      "cost_usd": 0.4219223344,
+      "runtime_errors": 1,
+      "runtime_timeouts": 1,
       "service_error_logs": [],
-      "initial_days_saved": 8,
+      "initial_days_saved": 13,
       "log_error_lines": []
     },
     {
@@ -768,7 +1828,10 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3
       ],
       "players": [
         {
@@ -780,6 +1843,27 @@
               "exit_status": "Submitted",
               "cost_usd": 0.022904106400000002,
               "mtime": 1795994927.7128234
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0329518896,
+              "mtime": 1795995743.8813279
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0252003024,
+              "mtime": 1795996822.3091059
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 32,
+              "exit_status": "",
+              "cost_usd": 0.021654236799999997,
+              "mtime": 1795997776.6325524
             }
           ]
         },
@@ -792,6 +1876,27 @@
               "exit_status": "Submitted",
               "cost_usd": 0.019207652799999995,
               "mtime": 1795994895.1414907
+            },
+            {
+              "file": "beta_r2.traj.json",
+              "calls": 36,
+              "exit_status": "Submitted",
+              "cost_usd": 0.033176528,
+              "mtime": 1795995890.6028748
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.02608161359999999,
+              "mtime": 1795996741.0361931
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 35,
+              "exit_status": "",
+              "cost_usd": 0.029783202399999997,
+              "mtime": 1795997780.7035964
             }
           ]
         },
@@ -800,10 +1905,31 @@
           "phases": [
             {
               "file": "delta_r1.traj.json",
-              "calls": 37,
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0225158864,
+              "mtime": 1795995027.0798433
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0370766088,
+              "mtime": 1795995934.6153393
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.028475154400000004,
+              "mtime": 1795996731.0130801
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 24,
               "exit_status": "",
-              "cost_usd": 0.021276276,
-              "mtime": 1795994972.2122793
+              "cost_usd": 0.0224790272,
+              "mtime": 1795997785.4786482
             }
           ]
         },
@@ -812,16 +1938,37 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 34,
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.024987283999999995,
+              "mtime": 1795995042.3270004
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.02986195520000001,
+              "mtime": 1795995960.5536132
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 39,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0210124768,
+              "mtime": 1795996952.7665594
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 24,
               "exit_status": "",
-              "cost_usd": 0.022032331999999995,
-              "mtime": 1795994968.085237
+              "cost_usd": 0.013932463999999995,
+              "mtime": 1795997771.7394996
             }
           ]
         }
       ],
-      "calls": 150,
-      "cost_usd": 0.08542036719999999,
+      "calls": 589,
+      "cost_usd": 0.41130038879999997,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -842,7 +1989,10 @@
         "SubState": "running"
       },
       "scored_rounds": [
-        0
+        0,
+        1,
+        2,
+        3
       ],
       "players": [
         {
@@ -854,6 +2004,27 @@
               "exit_status": "Submitted",
               "cost_usd": 0.022039931199999994,
               "mtime": 1795994761.9101388
+            },
+            {
+              "file": "alpha_r2.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.03678388,
+              "mtime": 1795995797.1888895
+            },
+            {
+              "file": "alpha_r3.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.043258387200000005,
+              "mtime": 1795996573.8282921
+            },
+            {
+              "file": "alpha_r4.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.039353971999999994,
+              "mtime": 1795997787.51067
             }
           ]
         },
@@ -862,10 +2033,31 @@
           "phases": [
             {
               "file": "beta_r1.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0283002832,
+              "mtime": 1795994999.0835555
+            },
+            {
+              "file": "beta_r2.traj.json",
               "calls": 38,
+              "exit_status": "Submitted",
+              "cost_usd": 0.03587248,
+              "mtime": 1795995821.042141
+            },
+            {
+              "file": "beta_r3.traj.json",
+              "calls": 38,
+              "exit_status": "Submitted",
+              "cost_usd": 0.024044927200000003,
+              "mtime": 1795996533.8028316
+            },
+            {
+              "file": "beta_r4.traj.json",
+              "calls": 36,
               "exit_status": "",
-              "cost_usd": 0.027312863200000002,
-              "mtime": 1795994964.6392016
+              "cost_usd": 0.0186887904,
+              "mtime": 1795997778.3265707
             }
           ]
         },
@@ -878,6 +2070,27 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.024172719199999998,
               "mtime": 1795994942.0979707
+            },
+            {
+              "file": "delta_r2.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0268834496,
+              "mtime": 1795995634.6051779
+            },
+            {
+              "file": "delta_r3.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.021523762400000007,
+              "mtime": 1795996417.9344838
+            },
+            {
+              "file": "delta_r4.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0302133328,
+              "mtime": 1795997780.4065933
             }
           ]
         },
@@ -886,16 +2099,37 @@
           "phases": [
             {
               "file": "gamma_r1.traj.json",
-              "calls": 38,
-              "exit_status": "",
-              "cost_usd": 0.025303812800000006,
-              "mtime": 1795994960.9261637
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.026440484000000004,
+              "mtime": 1795994996.9275331
+            },
+            {
+              "file": "gamma_r2.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019216248799999995,
+              "mtime": 1795995615.1379733
+            },
+            {
+              "file": "gamma_r3.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.03913561680000001,
+              "mtime": 1795996699.4387233
+            },
+            {
+              "file": "gamma_r4.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.03962040320000001,
+              "mtime": 1795997678.1044865
             }
           ]
         }
       ],
-      "calls": 156,
-      "cost_usd": 0.0988293264,
+      "calls": 632,
+      "cost_usd": 0.47554866800000006,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -904,13 +2138,13 @@
     }
   ],
   "active": 12,
-  "api_calls": 1375,
+  "api_calls": 6023,
   "storage": {
     "/": {
-      "free_gib": 21.53
+      "free_gib": 14.01
     },
     "/data": {
-      "free_gib": 286.25
+      "free_gib": 273.01
     }
   }
 }

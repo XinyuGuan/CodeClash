@@ -113,7 +113,7 @@ No MarketClash service error logs or host orchestration errors were observed.
 ## First twelve completed
 
 All twelve trajectories completed five rounds and exited normally. This batch recorded
-6,984 model calls and $5.399866 provider-reported cost. It produced 240 developed player
+6,984 model calls and $5.399899 provider-reported cost. It produced 240 developed player
 versions (288 snapshots including round 0). Full snapshot export verification is performed
 by the archival stage. Eight trading-decision timeouts and one syntax-invalid submission
 were recorded; the latter player passed validation in the following two rounds.

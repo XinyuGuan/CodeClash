@@ -10,8 +10,8 @@ index entries were removed from the working dataset. The corresponding planned s
 remain unstarted with the new 5.0-second limit; they have not been added to the active queue.
 Git history and the retained containerd storage rollback copy are not rewritten.
 
-Current checkpoint: **0 completed under the current protocol, 12 running, 28 queued,
-160 unscheduled**. Timestamped progress observations are in `progress/`.
+Current checkpoint (2026-11-29 22:20 PST): **0 completed under the current protocol,
+6 running, 6 failed, 28 queued, 160 unscheduled**. New dispatch is held because of failed runs. Timestamped progress observations are in `progress/`.
 
 ## Authorized queue
 
@@ -86,3 +86,25 @@ New dispatch waits below 20 GiB free on `/data` or 5 GiB on `/`. These checks op
 between trajectories and do not alter model budgets or in-trajectory stopping rules.
 Sixteen operator unit tests passed after correcting the storage check to distinguish
 stopped containerd entries from running tasks. The earlier archive fixture also passed.
+
+
+## Failure checkpoint — 2026-11-29 22:20 PST
+
+Six trajectories remain active, each with eighteen completed development rounds and
+round nineteen in progress: T40 repetitions 01, 04, 05, 07, 08, and T35 repetition 02.
+Six others failed: T40 repetition 03 and T35 repetitions 01, 03, 04 after round ten;
+T40 repetitions 02 and 06 after round eleven. No trajectory has completed all 25 rounds.
+
+All six first raised errors in native `Player.post_run_hook()` while writing code-change
+records. Four failed in `_get_round_diff()` and subsequently received an OOM kill,
+confirmed by both systemd and kernel records; their service memory peaks were about
+19–50 GiB. Two exited after `_extract_modified_files_from_diff()` reported a failed
+command while reading modified file contents. The precise allocation path causing
+memory growth has not yet been reproduced. Completed market rounds recorded zero
+trading-decision timeouts. At diagnosis, `/data` still had approximately 152 GiB free.
+
+The queue is `held_failed_run`: the other six continue, and the remaining twenty-eight
+have not started. No failed trajectory was resumed, retried or deleted, and no training
+configuration or runtime implementation was changed during this diagnosis. Evidence is
+in `analysis/long-run-failures-20261129.json`. The earlier completion forecast no longer
+describes the full forty-run queue while dispatch is held.

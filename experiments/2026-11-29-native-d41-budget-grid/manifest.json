@@ -1,6 +1,6 @@
 {
   "experiment_id": "2026-11-29-native-d41-budget-grid",
-  "status": "five_second_protocol_twelve_r25_active",
+  "status": "held_failed_run_six_active_six_failed",
   "source_commit": "5f17c38",
   "deployment_source_commit": "1b98c2c",
   "engine_and_training_loop": "unchanged from both completed native pilots",
@@ -1838,13 +1838,16 @@
       "rounds": 25,
       "step_limit": 35,
       "repetition": 1,
-      "status": "running",
+      "status": "failed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep01.yaml",
       "config_sha256": "ca196f55902c006c33161c53abdcabee0d6ab3e48c0ad2dd16db71b20a2ca50f",
       "seed": "native-20261129-d41-s5-r25-t35-rep01",
       "queue_position": 9,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.172603+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.172603+00:00",
+      "completed_development_rounds": 10,
+      "failure_result": "oom-kill",
+      "failure_evidence": "analysis/long-run-failures-20261129.json"
     },
     {
       "run_id": "d41-s5-r25-t40-rep01",
@@ -1857,7 +1860,8 @@
       "seed": "native-20261129-d41-s5-r25-t40-rep01",
       "queue_position": 1,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.072285+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.072285+00:00",
+      "completed_development_rounds": 18
     },
     {
       "run_id": "d41-s5-r25-t20-rep02",
@@ -1906,20 +1910,24 @@
       "seed": "native-20261129-d41-s5-r25-t35-rep02",
       "queue_position": 10,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.190934+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.190934+00:00",
+      "completed_development_rounds": 18
     },
     {
       "run_id": "d41-s5-r25-t40-rep02",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 2,
-      "status": "running",
+      "status": "failed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep02.yaml",
       "config_sha256": "8b34baa666ef6c946bc7e4112f485bb7677883a5d66268b6bca017d6a4275274",
       "seed": "native-20261129-d41-s5-r25-t40-rep02",
       "queue_position": 2,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.096405+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.096405+00:00",
+      "completed_development_rounds": 11,
+      "failure_result": "exit-code",
+      "failure_evidence": "analysis/long-run-failures-20261129.json"
     },
     {
       "run_id": "d41-s5-r25-t20-rep03",
@@ -1962,26 +1970,32 @@
       "rounds": 25,
       "step_limit": 35,
       "repetition": 3,
-      "status": "running",
+      "status": "failed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep03.yaml",
       "config_sha256": "a74a13b7522a26dd814001df86557498cf45114fe4f244416369dd31b72e08de",
       "seed": "native-20261129-d41-s5-r25-t35-rep03",
       "queue_position": 11,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.213014+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.213014+00:00",
+      "completed_development_rounds": 10,
+      "failure_result": "oom-kill",
+      "failure_evidence": "analysis/long-run-failures-20261129.json"
     },
     {
       "run_id": "d41-s5-r25-t40-rep03",
       "rounds": 25,
       "step_limit": 40,
       "repetition": 3,
-      "status": "running",
+      "status": "failed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep03.yaml",
       "config_sha256": "fd6a7f8a4c4a8811051a7d5a800c0afb9531de2db09b41b4545b2dadb51f4f0b",
       "seed": "native-20261129-d41-s5-r25-t40-rep03",
       "queue_position": 3,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.104705+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.104705+00:00",
+      "completed_development_rounds": 10,
+      "failure_result": "oom-kill",
+      "failure_evidence": "analysis/long-run-failures-20261129.json"
     },
     {
       "run_id": "d41-s5-r25-t20-rep04",
@@ -2024,13 +2038,16 @@
       "rounds": 25,
       "step_limit": 35,
       "repetition": 4,
-      "status": "running",
+      "status": "failed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t35-rep04.yaml",
       "config_sha256": "de9f100283449f54607f3fd5397316259146e43e7a1832ab074c6ee3f8a21a91",
       "seed": "native-20261129-d41-s5-r25-t35-rep04",
       "queue_position": 12,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.231472+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.231472+00:00",
+      "completed_development_rounds": 10,
+      "failure_result": "oom-kill",
+      "failure_evidence": "analysis/long-run-failures-20261129.json"
     },
     {
       "run_id": "d41-s5-r25-t40-rep04",
@@ -2043,7 +2060,8 @@
       "seed": "native-20261129-d41-s5-r25-t40-rep04",
       "queue_position": 4,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.113968+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.113968+00:00",
+      "completed_development_rounds": 18
     },
     {
       "run_id": "d41-s5-r25-t20-rep05",
@@ -2104,7 +2122,8 @@
       "seed": "native-20261129-d41-s5-r25-t40-rep05",
       "queue_position": 5,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.124973+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.124973+00:00",
+      "completed_development_rounds": 18
     },
     {
       "run_id": "d41-s5-r25-t20-rep06",
@@ -2159,13 +2178,16 @@
       "rounds": 25,
       "step_limit": 40,
       "repetition": 6,
-      "status": "running",
+      "status": "failed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r25-t40-rep06.yaml",
       "config_sha256": "8c7665c78f4f299f1b559ced2269d7ab7076fc161ad7dd5d65bbef6f0742ed63",
       "seed": "native-20261129-d41-s5-r25-t40-rep06",
       "queue_position": 6,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.135735+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.135735+00:00",
+      "completed_development_rounds": 11,
+      "failure_result": "exit-code",
+      "failure_evidence": "analysis/long-run-failures-20261129.json"
     },
     {
       "run_id": "d41-s5-r25-t20-rep07",
@@ -2226,7 +2248,8 @@
       "seed": "native-20261129-d41-s5-r25-t40-rep07",
       "queue_position": 7,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.147382+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.147382+00:00",
+      "completed_development_rounds": 18
     },
     {
       "run_id": "d41-s5-r25-t20-rep08",
@@ -2287,10 +2310,11 @@
       "seed": "native-20261129-d41-s5-r25-t40-rep08",
       "queue_position": 8,
       "decision_timeout": 5.0,
-      "launched_at_utc": "2026-11-30T00:59:36.160409+00:00"
+      "launched_at_utc": "2026-11-30T00:59:36.160409+00:00",
+      "completed_development_rounds": 18
     }
   ],
-  "running_runs": 12,
+  "running_runs": 6,
   "started_at_utc": "2026-11-30T00:59:36.072285+00:00",
   "automatic_queue_enabled": true,
   "dispatch_policy": {
@@ -2343,6 +2367,7 @@
     "old_runs_deleted_by_user_request": 14,
     "record": "analysis/decision-timeout-amendment.json"
   },
-  "progress_observed_at_utc": "2026-11-30T01:12:53.580154+00:00",
-  "removed_old_data_record": "analysis/removed-50ms-r5.json"
+  "progress_observed_at_utc": "2026-11-30T06:20:39.083961+00:00",
+  "removed_old_data_record": "analysis/removed-50ms-r5.json",
+  "failed_runs": 6
 }

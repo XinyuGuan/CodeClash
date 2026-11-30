@@ -1,0 +1,295 @@
+{
+  "observed_at_utc": "2026-11-30T06:20:39.083961+00:00",
+  "queue_phase": "held_failed_run",
+  "completed_runs": 0,
+  "running_runs": 6,
+  "failed_runs": 6,
+  "queued_pending": 28,
+  "runs": [
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "state": "running",
+      "completed_development_rounds": 18,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "539521",
+        "Result": "success",
+        "ExecMainExitTimestamp": "",
+        "ExecMainCode": "0",
+        "ExecMainStatus": "0",
+        "MemoryPeak": "4207017984",
+        "ActiveState": "active"
+      }
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "state": "failed",
+      "completed_development_rounds": 11,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "0",
+        "Result": "exit-code",
+        "ExecMainExitTimestamp": "Mon 2026-11-30 04:51:17 UTC",
+        "ExecMainCode": "1",
+        "ExecMainStatus": "1",
+        "MemoryPeak": "3546603520",
+        "ActiveState": "failed"
+      },
+      "failure_stack_excerpt": [
+        "2026-11-30 04:36:43 [PvpTournament] CRITICAL Agent execution failed: Command failed with exit code -1:",
+        "Traceback (most recent call last):",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 160, in run_edit_phase",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 456, in result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py\", line 58, in run",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 172, in run_agent",
+        "    agent.post_run_hook(round=round_num)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 150, in post_run_hook",
+        "    self._write_changes_to_file(round=round)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 128, in _write_changes_to_file",
+        "    modified_files = self._extract_modified_files_from_diff(filtered_diff)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 278, in _extract_modified_files_from_diff",
+        "    out = assert_zero_exit_code(",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/utils/environment.py\", line 58, in assert_zero_exit_code",
+        "RuntimeError: Command failed with exit code -1:"
+      ]
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "state": "failed",
+      "completed_development_rounds": 10,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "0",
+        "Result": "oom-kill",
+        "ExecMainExitTimestamp": "Mon 2026-11-30 04:29:01 UTC",
+        "ExecMainCode": "2",
+        "ExecMainStatus": "9",
+        "MemoryPeak": "22147170304",
+        "ActiveState": "failed"
+      },
+      "failure_stack_excerpt": [
+        "2026-11-30 04:15:11 [PvpTournament] CRITICAL Agent execution failed: Command failed with exit code -1:",
+        "Traceback (most recent call last):",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 160, in run_edit_phase",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 449, in result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py\", line 58, in run",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 172, in run_agent",
+        "    agent.post_run_hook(round=round_num)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 150, in post_run_hook",
+        "    self._write_changes_to_file(round=round)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 125, in _write_changes_to_file",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 298, in _get_round_diff",
+        "    out = assert_zero_exit_code(",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/utils/environment.py\", line 58, in assert_zero_exit_code",
+        "RuntimeError: Command failed with exit code -1:"
+      ]
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "state": "running",
+      "completed_development_rounds": 18,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "539530",
+        "Result": "success",
+        "ExecMainExitTimestamp": "",
+        "ExecMainCode": "0",
+        "ExecMainStatus": "0",
+        "MemoryPeak": "7388209152",
+        "ActiveState": "active"
+      }
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "state": "running",
+      "completed_development_rounds": 18,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "539533",
+        "Result": "success",
+        "ExecMainExitTimestamp": "",
+        "ExecMainCode": "0",
+        "ExecMainStatus": "0",
+        "MemoryPeak": "4753920000",
+        "ActiveState": "active"
+      }
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "state": "failed",
+      "completed_development_rounds": 11,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "0",
+        "Result": "exit-code",
+        "ExecMainExitTimestamp": "Mon 2026-11-30 04:36:45 UTC",
+        "ExecMainCode": "1",
+        "ExecMainStatus": "1",
+        "MemoryPeak": "2599145472",
+        "ActiveState": "failed"
+      },
+      "failure_stack_excerpt": [
+        "2026-11-30 04:36:43 [PvpTournament] CRITICAL Agent execution failed: Command failed with exit code -1:",
+        "Traceback (most recent call last):",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 160, in run_edit_phase",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 456, in result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py\", line 58, in run",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 172, in run_agent",
+        "    agent.post_run_hook(round=round_num)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 150, in post_run_hook",
+        "    self._write_changes_to_file(round=round)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 128, in _write_changes_to_file",
+        "    modified_files = self._extract_modified_files_from_diff(filtered_diff)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 278, in _extract_modified_files_from_diff",
+        "    out = assert_zero_exit_code(",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/utils/environment.py\", line 58, in assert_zero_exit_code",
+        "RuntimeError: Command failed with exit code -1:"
+      ]
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "state": "running",
+      "completed_development_rounds": 18,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "539539",
+        "Result": "success",
+        "ExecMainExitTimestamp": "",
+        "ExecMainCode": "0",
+        "ExecMainStatus": "0",
+        "MemoryPeak": "5016436736",
+        "ActiveState": "active"
+      }
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "state": "running",
+      "completed_development_rounds": 18,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "539542",
+        "Result": "success",
+        "ExecMainExitTimestamp": "",
+        "ExecMainCode": "0",
+        "ExecMainStatus": "0",
+        "MemoryPeak": "5291020288",
+        "ActiveState": "active"
+      }
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep01",
+      "state": "failed",
+      "completed_development_rounds": 10,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "0",
+        "Result": "oom-kill",
+        "ExecMainExitTimestamp": "Mon 2026-11-30 04:42:56 UTC",
+        "ExecMainCode": "2",
+        "ExecMainStatus": "9",
+        "MemoryPeak": "53239386112",
+        "ActiveState": "failed"
+      },
+      "failure_stack_excerpt": [
+        "2026-11-30 04:16:36 [PvpTournament] CRITICAL Agent execution failed: Command failed with exit code -1:",
+        "Traceback (most recent call last):",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 160, in run_edit_phase",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 449, in result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py\", line 58, in run",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 172, in run_agent",
+        "    agent.post_run_hook(round=round_num)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 150, in post_run_hook",
+        "    self._write_changes_to_file(round=round)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 125, in _write_changes_to_file",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 298, in _get_round_diff",
+        "    out = assert_zero_exit_code(",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/utils/environment.py\", line 58, in assert_zero_exit_code",
+        "RuntimeError: Command failed with exit code -1:"
+      ]
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "state": "running",
+      "completed_development_rounds": 18,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "539578",
+        "Result": "success",
+        "ExecMainExitTimestamp": "",
+        "ExecMainCode": "0",
+        "ExecMainStatus": "0",
+        "MemoryPeak": "6089678848",
+        "ActiveState": "active"
+      }
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep03",
+      "state": "failed",
+      "completed_development_rounds": 10,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "0",
+        "Result": "oom-kill",
+        "ExecMainExitTimestamp": "Mon 2026-11-30 04:36:44 UTC",
+        "ExecMainCode": "2",
+        "ExecMainStatus": "9",
+        "MemoryPeak": "28397588480",
+        "ActiveState": "failed"
+      },
+      "failure_stack_excerpt": [
+        "2026-11-30 04:15:54 [PvpTournament] CRITICAL Agent execution failed: Command failed with exit code -1:",
+        "Traceback (most recent call last):",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 160, in run_edit_phase",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 456, in result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py\", line 58, in run",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 172, in run_agent",
+        "    agent.post_run_hook(round=round_num)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 150, in post_run_hook",
+        "    self._write_changes_to_file(round=round)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 125, in _write_changes_to_file",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 298, in _get_round_diff",
+        "    out = assert_zero_exit_code(",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/utils/environment.py\", line 58, in assert_zero_exit_code",
+        "RuntimeError: Command failed with exit code -1:"
+      ]
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "state": "failed",
+      "completed_development_rounds": 10,
+      "decision_timeout": 5.0,
+      "unit": {
+        "MainPID": "0",
+        "Result": "oom-kill",
+        "ExecMainExitTimestamp": "Mon 2026-11-30 04:26:36 UTC",
+        "ExecMainCode": "2",
+        "ExecMainStatus": "9",
+        "MemoryPeak": "20038205440",
+        "ActiveState": "failed"
+      },
+      "failure_stack_excerpt": [
+        "2026-11-30 04:15:44 [PvpTournament] CRITICAL Agent execution failed: Command failed with exit code -1:",
+        "Traceback (most recent call last):",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 160, in run_edit_phase",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 456, in result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py\", line 401, in __get_result",
+        "  File \"/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py\", line 58, in run",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/tournaments/pvp.py\", line 172, in run_agent",
+        "    agent.post_run_hook(round=round_num)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 150, in post_run_hook",
+        "    self._write_changes_to_file(round=round)",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 125, in _write_changes_to_file",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/agents/player.py\", line 298, in _get_round_diff",
+        "    out = assert_zero_exit_code(",
+        "  File \"/data/marketclash-native/2026-11-29-d41-r5-t30/source/codeclash/utils/environment.py\", line 58, in assert_zero_exit_code",
+        "RuntimeError: Command failed with exit code -1:"
+      ]
+    }
+  ],
+  "actions": "Read-only diagnosis; no retries, resume, deletions or training configuration changes."
+}

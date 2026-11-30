@@ -139,3 +139,12 @@ launch, storage preparation encountered five stale containerd tasks marked `STOP
 The original check mistakenly counted any task entry as running. It now reads task status,
 permits stopped entries, and still blocks running, paused, unknown or malformed entries.
 No live training was interrupted by this correction.
+
+
+At 2026-11-29 16:59:36 PST, storage migration passed checksum, inventory and
+unprivileged execution checks. The first twelve R25 runs then started: eight T40 and
+four T35. Actual execution JSON files for all twelve confirm a 5.0-second decision
+limit. The snapshot in `progress/timeout-5s-startup.json` records twelve active services,
+matching config hashes and no host ERROR/CRITICAL records at observation time.
+Sixteen operator unit tests passed locally and on the server after the correction.
+Status at this checkpoint: 14 completed, 12 running, 28 queued, 146 unscheduled.

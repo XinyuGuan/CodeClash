@@ -1,0 +1,167 @@
+{
+  "observed_at_utc": "2026-11-30T01:01:09.269024+00:00",
+  "decision_timeout_seconds": 5.0,
+  "active_runs": 12,
+  "runs": [
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.072285+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.096405+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.104705+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.113968+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.124973+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.135735+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.147382+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.160409+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep01",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.172603+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.190934+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep03",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.213014+00:00",
+      "initial_days_written": 13
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "active": "active",
+      "config_hash_verified": true,
+      "completed_rounds": [],
+      "host_errors": [],
+      "execution_decision_timeouts": [
+        5.0
+      ],
+      "launched_at_utc": "2026-11-30T00:59:36.231472+00:00",
+      "initial_days_written": 13
+    }
+  ],
+  "storage": {
+    "status": "ready",
+    "finished_at_utc": "2026-11-30T00:59:36.060821+00:00",
+    "old_root": "/var/lib/containerd",
+    "new_root": "/data/marketclash-native/containerd",
+    "old_root_retained": true,
+    "copy_check": "rsync content checksum, owners, permissions, ACLs, xattrs and hardlinks",
+    "containers_preserved": 11,
+    "images_preserved": 32,
+    "unprivileged_runtime_check": "passed",
+    "configuration_sha256": "893343593a2a37c3a549b0ea455fcd339575cba52c5f73ed0baa4b15cbc9680e"
+  },
+  "disk_free_gib": {
+    "/": 23.03,
+    "/data": 268.4
+  }
+}

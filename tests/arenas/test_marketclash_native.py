@@ -50,6 +50,22 @@ def test_shared_native_code_matches_upstream():
             original_assignment = b"".join(b"    " + line for line in trajectory_assignment.splitlines(keepends=True))
             source = source.replace(b"            self.agent.save(traj_path)\n",
                                     original_assignment + b"            self.agent.save(traj_path)\n")
+        if name == "codeclash/agents/player.py":
+            extension = (
+                b'        if isinstance(self.environment, DockerEnvironment):\n'
+                b'            destination = self.game_context.log_local / "players" / self.name / f"changes_r{round}.json"\n'
+                b'            write_round_changes(\n'
+                b'                self.environment, round=round,\n'
+                b'                initial_tag=self._get_round_tag_name(0),\n'
+                b'                previous_tag=self._get_round_tag_name(round - 1),\n'
+                b'                current_tag=self._get_round_tag_name(round), destination=destination,\n'
+                b'            )\n'
+                b'            self.logger.debug(f"Wrote changes for round {round} to {destination}")\n'
+                b'            return\n\n'
+            )
+            imported = b'from codeclash.agents.change_record import write_round_changes\n'
+            assert extension in source and imported in source
+            source = source.replace(imported, b"").replace(extension, b"")
         if name == "codeclash/tournaments/pvp.py":
             source = source.replace(b"self.game.feedback_dir(round_num - 1, agent.name)",
                                     b'self.game.log_local / "rounds" / str(round_num - 1)')

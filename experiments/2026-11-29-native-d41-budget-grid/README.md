@@ -108,3 +108,38 @@ have not started. No failed trajectory was resumed, retried or deleted, and no t
 configuration or runtime implementation was changed during this diagnosis. Evidence is
 in `analysis/long-run-failures-20261129.json`. The earlier completion forecast no longer
 describes the full forty-run queue while dispatch is held.
+
+
+## Bookkeeping repair prepared — 2026-11-29
+
+The first failing delta error contained 216,727,553 characters of full Git diff. These
+included accumulated local market-test JSON files. Native post-round recording requested
+the entire round-zero-to-current diff through the 30-second Docker command API. A failed
+command embedded its complete partial output in an exception; console formatting then
+laid out the entire error, followed by another exception log at tournament level. Four
+processes subsequently received kernel OOM kills. The exact full-size OOM allocation
+trace was not replayed on the training server.
+
+The prepared fix is confined to bookkeeping and console rendering:
+
+- Stream complete full/incremental diffs and selected file contents to the existing
+  `changes_rN.json` format, with atomic publication. Do not exclude agent-created test
+  files or truncate the stored record. Failed extraction retains partial files for diagnosis.
+- Give framework record-transfer commands 300 seconds. The agent's terminal-action
+  timeout remains 30 seconds; trading decisions remain at 5 seconds. Model budgets,
+  prompts, native commits/tags and persistent container lifetimes are unchanged.
+- Bound only console rendering to a 12,000-character preview. File log handlers retain
+  the original message. The new recording path reports the retained artifact's location
+  instead of embedding an arbitrarily large partial diff in an exception.
+
+Validation: 45 tests passed, 2 full-PvP Docker tests skipped in the local pytest run;
+separately, two native post-run hooks passed in one disposable offline Docker container,
+with the same container retained, round tags 0/1/2 and exact JSON-versus-Git comparisons.
+A real-Git fixture with a 128 MiB JSON file produced a complete 256 MiB record with
+123.77 MiB peak writer RSS. The whole record was decoded and checked after the RSS
+measurement. Benchmarks are under `scripts/benchmark_record_*.py`; measurements and
+Docker evidence are in `analysis/postround-recording-fix-validation.json`.
+
+This repair has **not been deployed to formal training**. At 22:42 PST the remaining six
+runs had completed round nineteen and were developing round twenty. Their source remains
+`1b98c2c`. Failed runs are retained without automatic retries; the 28 pending runs remain held.

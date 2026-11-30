@@ -7,6 +7,7 @@ from abc import ABC, abstractmethod
 from dotenv import load_dotenv
 from minisweagent.environments.docker import DockerEnvironment
 
+from codeclash.agents.change_record import write_round_changes
 from codeclash.agents.utils import GameContext
 from codeclash.constants import GH_ORG
 from codeclash.tournaments.utils.git_utils import extract_modified_code_file_paths_from_diff, filter_git_diff
@@ -120,6 +121,17 @@ class Player(ABC):
         """Write all changes to a JSON file in players/{name}/changes_r{round}.json"""
         if round == 0:
             return  # No changes for round 0
+
+        if isinstance(self.environment, DockerEnvironment):
+            destination = self.game_context.log_local / "players" / self.name / f"changes_r{round}.json"
+            write_round_changes(
+                self.environment, round=round,
+                initial_tag=self._get_round_tag_name(0),
+                previous_tag=self._get_round_tag_name(round - 1),
+                current_tag=self._get_round_tag_name(round), destination=destination,
+            )
+            self.logger.debug(f"Wrote changes for round {round} to {destination}")
+            return
 
         # Generate all diffs and extract modified files
         raw_diff = self._get_round_diff(round)

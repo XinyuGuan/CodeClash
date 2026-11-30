@@ -9,6 +9,15 @@ from rich.text import Text
 
 _STREAM_LEVEL = getattr(logging, os.getenv("CODECLASH_LOG_LEVEL", "INFO").upper(), logging.INFO)
 _FILE_LEVEL = logging.DEBUG
+_CONSOLE_PREVIEW_CHARS = 12000
+
+
+def console_preview(text: str) -> str:
+    """Bound console layout only; file handlers keep the original LogRecord."""
+    if len(text) <= _CONSOLE_PREVIEW_CHARS:
+        return text
+    return (text[:6000] + f"\n[console preview: {len(text)} characters; full message in file logs]\n"
+            + text[-6000:])
 
 # logging.getLogger().setLevel(logging.DEBUG)
 
@@ -42,7 +51,7 @@ class RichFormatter(logging.Formatter):
         text.append(f"[{record.name}] ", style="dim")
 
         # Handle multiline messages by indenting continuation lines
-        message = record.getMessage()
+        message = console_preview(record.getMessage())
         lines = message.split("\n")
         text.append(lines[0], style="white")
 
@@ -53,7 +62,7 @@ class RichFormatter(logging.Formatter):
 
         if record.exc_info:
             text.append("\n")
-            exception_lines = self.formatException(record.exc_info).split("\n")
+            exception_lines = console_preview(self.formatException(record.exc_info)).split("\n")
             for i, exc_line in enumerate(exception_lines):
                 if i > 0:
                     text.append("\n")

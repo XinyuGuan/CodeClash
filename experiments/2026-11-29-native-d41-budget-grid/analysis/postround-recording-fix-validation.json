@@ -1,0 +1,52 @@
+{
+  "status": "validated_locally_and_in_isolated_docker_not_deployed_to_formal_training",
+  "date_pst": "2026-11-29",
+  "observed_failure_output_characters": 216727553,
+  "failure_stage": "native Player.post_run_hook -> _write_changes_to_file",
+  "tests": {
+    "passed": 45,
+    "skipped": 2,
+    "new_record_tests": 7,
+    "command": "LITELLM_LOCAL_MODEL_COST_MAP=True python -m pytest -q tests/test_round_records.py tests/test_mini_defaults.py tests/test_mini_observations.py tests/arenas/test_marketclash_native.py"
+  },
+  "large_record_probe": {
+    "input_json_mib": 128,
+    "output_record_mib": 256,
+    "writer_peak_rss_mib": 123.77,
+    "writer_seconds": 2.57,
+    "complete_json_verified": true
+  },
+  "actual_error_sample_console_probe": {
+    "sample_bytes": 1048576,
+    "before_peak_rss_mib": 46.33,
+    "after_peak_rss_mib": 24.48,
+    "before_seconds": 0.205,
+    "after_seconds": 0.005,
+    "after_console_characters": 14282,
+    "full_file_log_preserved": true
+  },
+  "docker_validation": {
+    "passed": true,
+    "native_post_run_hooks": 2,
+    "model_calls": 0,
+    "same_container_across_rounds": true,
+    "git_tags": [
+      0,
+      1,
+      2
+    ],
+    "complete_json_matches_git": true,
+    "agent_terminal_timeout_seconds": 30,
+    "record_command_timeout_seconds": 300,
+    "image": "sha256:8c0e7e0714c0929589b7195fe76fc92ef2f88997d96091bd2b6e714ed350f103"
+  },
+  "implementation": {
+    "record_write": "bounded chunks, full content, same JSON fields",
+    "failure": "keep partial evidence; never publish incomplete successful JSON",
+    "console_preview_characters": 12000,
+    "framework_record_command_timeout_seconds": 300,
+    "agent_terminal_timeout_seconds": 30,
+    "market_decision_timeout_seconds": 5.0
+  },
+  "deployment": "Formal source remains 1b98c2c. Six live trajectories untouched; six failures not resumed; 28 queued held."
+}

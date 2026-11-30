@@ -2,20 +2,7 @@
   "queue_id": "native-d41-r25-t40-t35-t30-t25-t20-eight-repetitions",
   "authorized_on": "2026-11-29",
   "max_parallel": 12,
-  "wait_for": [
-    "d41-s5-r05-t20-rep01",
-    "d41-s5-r05-t25-rep01",
-    "d41-s5-r05-t35-rep01",
-    "d41-s5-r05-t40-rep01",
-    "d41-s5-r05-t20-rep02",
-    "d41-s5-r05-t25-rep02",
-    "d41-s5-r05-t35-rep02",
-    "d41-s5-r05-t40-rep02",
-    "d41-s5-r05-t20-rep03",
-    "d41-s5-r05-t25-rep03",
-    "d41-s5-r05-t30-rep03",
-    "d41-s5-r05-t35-rep03"
-  ],
+  "wait_for": [],
   "run_ids": [
     "d41-s5-r25-t40-rep01",
     "d41-s5-r25-t40-rep02",
@@ -75,9 +62,9 @@
     "old_seconds": 0.05,
     "new_seconds": 5.0,
     "factor": 100,
-    "changed_unstarted_runs": 186,
-    "retained_completed_runs": 14,
     "authorization": "\u653e\u677e\u81f3\u5c1110\u500d\uff0c\u751a\u81f3100\u500d",
+    "old_runs_deleted_by_user_request": 14,
     "record": "analysis/decision-timeout-amendment.json"
-  }
+  },
+  "prior_batch_dependency": "Satisfied before R25 launch; old R5 records subsequently deleted at user request."
 }

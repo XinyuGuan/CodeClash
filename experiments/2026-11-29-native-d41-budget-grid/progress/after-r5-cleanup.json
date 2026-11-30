@@ -1,0 +1,135 @@
+{
+  "observed_at_utc": "2026-11-30T01:12:53.580154+00:00",
+  "active": 12,
+  "queue_phase": "running",
+  "runs": [
+    {
+      "run_id": "d41-s5-r25-t35-rep01",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 139,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep02",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 135,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep03",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 140,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t35-rep04",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 140,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep01",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 160,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep02",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 154,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep03",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 150,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep04",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 150,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep05",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 147,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep06",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 151,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep07",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 157,
+      "timeouts": 0,
+      "host_errors": []
+    },
+    {
+      "run_id": "d41-s5-r25-t40-rep08",
+      "decision_timeout": 5.0,
+      "scored_rounds": [
+        0
+      ],
+      "calls": 144,
+      "timeouts": 0,
+      "host_errors": []
+    }
+  ],
+  "storage": {
+    "/": {
+      "free_gib": 23.02
+    },
+    "/data": {
+      "free_gib": 288.2
+    }
+  }
+}

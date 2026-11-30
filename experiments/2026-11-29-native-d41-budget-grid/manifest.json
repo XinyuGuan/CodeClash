@@ -1,6 +1,6 @@
 {
   "experiment_id": "2026-11-29-native-d41-budget-grid",
-  "status": "first_batch_running",
+  "status": "first_batch_completed_archiving_before_long_queue",
   "source_commit": "5f17c38",
   "deployment_source_commit": "1b98c2c",
   "engine_and_training_loop": "unchanged from both completed native pilots",
@@ -42,24 +42,26 @@
       "rounds": 5,
       "step_limit": 20,
       "repetition": 1,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t20-rep01.yaml",
       "config_sha256": "486115a4f0a50bf7a92afb863719414ac243e47a242f4d372031a097983ef709",
       "seed": "native-20261129-d41-s5-r05-t20-rep01",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t20-rep01"
+      "unit": "marketclash-native-d41-s5-r05-t20-rep01",
+      "finished_at_pst": "2026-11-29T16:21:25.730250-08:00"
     },
     {
       "run_id": "d41-s5-r05-t25-rep01",
       "rounds": 5,
       "step_limit": 25,
       "repetition": 1,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t25-rep01.yaml",
       "config_sha256": "737d6174a1053f1d1e4b1ed4083665bd5351753dd08e088954d2cc7ec1ede3af",
       "seed": "native-20261129-d41-s5-r05-t25-rep01",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t25-rep01"
+      "unit": "marketclash-native-d41-s5-r05-t25-rep01",
+      "finished_at_pst": "2026-11-29T16:24:28.144262-08:00"
     },
     {
       "run_id": "d41-s5-r05-t30-rep01",
@@ -76,48 +78,52 @@
       "rounds": 5,
       "step_limit": 35,
       "repetition": 1,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t35-rep01.yaml",
       "config_sha256": "3e44610e0e3e55ef7b31d8ecc3a94f6556241340967a858cacbef8fc40b08de5",
       "seed": "native-20261129-d41-s5-r05-t35-rep01",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t35-rep01"
+      "unit": "marketclash-native-d41-s5-r05-t35-rep01",
+      "finished_at_pst": "2026-11-29T16:34:41.372258-08:00"
     },
     {
       "run_id": "d41-s5-r05-t40-rep01",
       "rounds": 5,
       "step_limit": 40,
       "repetition": 1,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t40-rep01.yaml",
       "config_sha256": "f28638d7983bcbd7b50ba38b855d09b9eb1b218b184395fc7741067d60101810",
       "seed": "native-20261129-d41-s5-r05-t40-rep01",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t40-rep01"
+      "unit": "marketclash-native-d41-s5-r05-t40-rep01",
+      "finished_at_pst": "2026-11-29T16:38:37.441664-08:00"
     },
     {
       "run_id": "d41-s5-r05-t20-rep02",
       "rounds": 5,
       "step_limit": 20,
       "repetition": 2,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t20-rep02.yaml",
       "config_sha256": "ac74cf16881514e7d70319fb7b97ded628010a8e0168024b3e59beca3f6ec69f",
       "seed": "native-20261129-d41-s5-r05-t20-rep02",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t20-rep02"
+      "unit": "marketclash-native-d41-s5-r05-t20-rep02",
+      "finished_at_pst": "2026-11-29T16:23:15.927805-08:00"
     },
     {
       "run_id": "d41-s5-r05-t25-rep02",
       "rounds": 5,
       "step_limit": 25,
       "repetition": 2,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t25-rep02.yaml",
       "config_sha256": "902e01d38aa336825c5c710f06ee4df595053d3c18e90611d5e027f460a1eb49",
       "seed": "native-20261129-d41-s5-r05-t25-rep02",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t25-rep02"
+      "unit": "marketclash-native-d41-s5-r05-t25-rep02",
+      "finished_at_pst": "2026-11-29T16:25:02.402326-08:00"
     },
     {
       "run_id": "d41-s5-r05-t30-rep02",
@@ -134,72 +140,78 @@
       "rounds": 5,
       "step_limit": 35,
       "repetition": 2,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t35-rep02.yaml",
       "config_sha256": "56d6ae4654d653ef9d903a3c97e6702bca97cf381d877ee199985c703317271a",
       "seed": "native-20261129-d41-s5-r05-t35-rep02",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t35-rep02"
+      "unit": "marketclash-native-d41-s5-r05-t35-rep02",
+      "finished_at_pst": "2026-11-29T16:36:11.237542-08:00"
     },
     {
       "run_id": "d41-s5-r05-t40-rep02",
       "rounds": 5,
       "step_limit": 40,
       "repetition": 2,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t40-rep02.yaml",
       "config_sha256": "61b19e5cdeb7ed8e87c3991963b873d78d5c6dc3d6a34b9ed8360e4148a54a35",
       "seed": "native-20261129-d41-s5-r05-t40-rep02",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t40-rep02"
+      "unit": "marketclash-native-d41-s5-r05-t40-rep02",
+      "finished_at_pst": "2026-11-29T16:36:47.285115-08:00"
     },
     {
       "run_id": "d41-s5-r05-t20-rep03",
       "rounds": 5,
       "step_limit": 20,
       "repetition": 3,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t20-rep03.yaml",
       "config_sha256": "66c5044c9792e9bcb04817c36b8e94d6d08eab858fd435f2202259c643478b19",
       "seed": "native-20261129-d41-s5-r05-t20-rep03",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t20-rep03"
+      "unit": "marketclash-native-d41-s5-r05-t20-rep03",
+      "finished_at_pst": "2026-11-29T16:21:49.692306-08:00"
     },
     {
       "run_id": "d41-s5-r05-t25-rep03",
       "rounds": 5,
       "step_limit": 25,
       "repetition": 3,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t25-rep03.yaml",
       "config_sha256": "4d7242a738a8fd2227e00b68b50c9d6cb62353f7ee95a25eb66fa03098e468e7",
       "seed": "native-20261129-d41-s5-r05-t25-rep03",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t25-rep03"
+      "unit": "marketclash-native-d41-s5-r05-t25-rep03",
+      "finished_at_pst": "2026-11-29T16:32:39.975490-08:00"
     },
     {
       "run_id": "d41-s5-r05-t30-rep03",
       "rounds": 5,
       "step_limit": 30,
       "repetition": 3,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t30-rep03.yaml",
       "config_sha256": "ae3c034337675e72ef69cc9463e988d799996646c6002e030c4ddd5bf1cd4e9a",
       "seed": "native-20261129-d41-s5-r05-t30-rep03",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t30-rep03"
+      "unit": "marketclash-native-d41-s5-r05-t30-rep03",
+      "finished_at_pst": "2026-11-29T16:27:53.252668-08:00"
     },
     {
       "run_id": "d41-s5-r05-t35-rep03",
       "rounds": 5,
       "step_limit": 35,
       "repetition": 3,
-      "status": "running",
+      "status": "completed",
       "config": "experiments/2026-11-29-native-d41-budget-grid/configs/d41-s5-r05-t35-rep03.yaml",
       "config_sha256": "cb31d16a7aa8c45995499b36ddf8f04a982e4ef0ada85db2ff87648358875bfd",
       "seed": "native-20261129-d41-s5-r05-t35-rep03",
       "server": "168.144.61.52",
-      "unit": "marketclash-native-d41-s5-r05-t35-rep03"
+      "unit": "marketclash-native-d41-s5-r05-t35-rep03",
+      "finished_at_pst": "2026-11-29T16:35:16.784494-08:00"
     },
     {
       "run_id": "d41-s5-r05-t40-rep03",
@@ -2102,7 +2114,7 @@
       "queue_position": 8
     }
   ],
-  "running_runs": 12,
+  "running_runs": 0,
   "started_at_utc": "2026-11-29T23:16:42Z",
   "automatic_queue_enabled": true,
   "dispatch_policy": {
@@ -2143,5 +2155,6 @@
     "storage": "Verified archival of terminal runs; one-time idle containerd copy to /data before long runs; preserve original storage for rollback."
   },
   "queued_runs": 40,
-  "unscheduled_runs": 146
+  "unscheduled_runs": 146,
+  "completed_runs": 14
 }

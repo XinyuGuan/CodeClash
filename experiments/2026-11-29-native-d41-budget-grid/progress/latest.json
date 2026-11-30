@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-11-30T00:16:30.297003+00:00",
+  "observed_at_utc": "2026-11-30T00:43:24.233159+00:00",
   "runs": [
     {
       "run_id": "d41-s5-r05-t20-rep01",
@@ -9,17 +9,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t20-rep01",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164769",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -188,7 +189,7 @@
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
-      "initial_days_saved": 7,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -199,17 +200,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t20-rep02",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164781",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -245,10 +247,10 @@
             },
             {
               "file": "alpha_r5.traj.json",
-              "calls": 17,
-              "exit_status": "",
-              "cost_usd": 0.018166097599999997,
-              "mtime": 1795997757.7593484
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020274379999999995,
+              "mtime": 1795997807.4448855
             }
           ]
         },
@@ -325,10 +327,10 @@
             },
             {
               "file": "delta_r5.traj.json",
-              "calls": 18,
-              "exit_status": "",
-              "cost_usd": 0.0175172984,
-              "mtime": 1795997776.7645538
+              "calls": 20,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.020227524799999997,
+              "mtime": 1795997830.737137
             }
           ]
         },
@@ -373,10 +375,10 @@
           ]
         }
       ],
-      "calls": 395,
-      "cost_usd": 0.3496754072,
-      "runtime_errors": 1,
-      "runtime_timeouts": 1,
+      "calls": 400,
+      "cost_usd": 0.354493916,
+      "runtime_errors": 2,
+      "runtime_timeouts": 2,
       "service_error_logs": [],
       "initial_days_saved": 0,
       "log_error_lines": []
@@ -389,17 +391,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t20-rep03",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164793",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -565,10 +568,10 @@
       ],
       "calls": 400,
       "cost_usd": 0.3539947712,
-      "runtime_errors": 2,
-      "runtime_timeouts": 2,
+      "runtime_errors": 3,
+      "runtime_timeouts": 3,
       "service_error_logs": [],
-      "initial_days_saved": 15,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -579,17 +582,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t25-rep01",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164772",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -705,10 +709,10 @@
             },
             {
               "file": "delta_r5.traj.json",
-              "calls": 18,
-              "exit_status": "",
-              "cost_usd": 0.0156895032,
-              "mtime": 1795997764.36842
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.022723125599999998,
+              "mtime": 1795997970.9636512
             }
           ]
         },
@@ -753,8 +757,8 @@
           ]
         }
       ],
-      "calls": 492,
-      "cost_usd": 0.4020404808,
+      "calls": 499,
+      "cost_usd": 0.40907410319999993,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -769,17 +773,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t25-rep02",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164784",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -815,10 +820,10 @@
             },
             {
               "file": "alpha_r5.traj.json",
-              "calls": 22,
-              "exit_status": "",
-              "cost_usd": 0.013567103200000001,
-              "mtime": 1795997784.4306366
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0151098696,
+              "mtime": 1795997855.4054036
             }
           ]
         },
@@ -855,10 +860,10 @@
             },
             {
               "file": "beta_r5.traj.json",
-              "calls": 16,
-              "exit_status": "",
-              "cost_usd": 0.012388493600000001,
-              "mtime": 1795997761.3743875
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0187094488,
+              "mtime": 1795997945.5743773
             }
           ]
         },
@@ -895,10 +900,10 @@
             },
             {
               "file": "delta_r5.traj.json",
-              "calls": 15,
-              "exit_status": "",
-              "cost_usd": 0.0105202664,
-              "mtime": 1795997751.4192798
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0237459544,
+              "mtime": 1795997977.3207197
             }
           ]
         },
@@ -935,16 +940,16 @@
             },
             {
               "file": "gamma_r5.traj.json",
-              "calls": 16,
-              "exit_status": "",
-              "cost_usd": 0.01250718,
-              "mtime": 1795997786.386658
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0181223448,
+              "mtime": 1795997972.2126646
             }
           ]
         }
       ],
-      "calls": 469,
-      "cost_usd": 0.35212511599999996,
+      "calls": 500,
+      "cost_usd": 0.37882969040000003,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -959,17 +964,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t25-rep03",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164796",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -1005,10 +1011,10 @@
             },
             {
               "file": "alpha_r5.traj.json",
-              "calls": 17,
-              "exit_status": "",
-              "cost_usd": 0.0194245016,
-              "mtime": 1795997786.9006634
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.030029944000000003,
+              "mtime": 1795997973.1086743
             }
           ]
         },
@@ -1045,10 +1051,10 @@
             },
             {
               "file": "beta_r5.traj.json",
-              "calls": 18,
-              "exit_status": "",
-              "cost_usd": 0.014581940800000002,
-              "mtime": 1795997786.0846546
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.020679388800000004,
+              "mtime": 1795997911.9550142
             }
           ]
         },
@@ -1085,10 +1091,10 @@
             },
             {
               "file": "delta_r5.traj.json",
-              "calls": 23,
-              "exit_status": "",
-              "cost_usd": 0.0120462664,
-              "mtime": 1795997752.8232949
+              "calls": 25,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0138441352,
+              "mtime": 1795997796.6507688
             }
           ]
         },
@@ -1125,16 +1131,16 @@
             },
             {
               "file": "gamma_r5.traj.json",
-              "calls": 24,
-              "exit_status": "",
-              "cost_usd": 0.014267288000000001,
-              "mtime": 1795997787.6506715
+              "calls": 25,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0148021664,
+              "mtime": 1795997798.419788
             }
           ]
         }
       ],
-      "calls": 482,
-      "cost_usd": 0.3370897152,
+      "calls": 500,
+      "cost_usd": 0.3561253528,
       "runtime_errors": 1,
       "runtime_timeouts": 1,
       "service_error_logs": [],
@@ -1149,17 +1155,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t30-rep03",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164799",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "players": [
         {
@@ -1195,10 +1202,10 @@
             },
             {
               "file": "alpha_r5.traj.json",
-              "calls": 8,
-              "exit_status": "",
-              "cost_usd": 0.0047668712,
-              "mtime": 1795997769.0694706
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0342917848,
+              "mtime": 1795998262.5877943
             }
           ]
         },
@@ -1235,10 +1242,10 @@
             },
             {
               "file": "beta_r5.traj.json",
-              "calls": 10,
-              "exit_status": "",
-              "cost_usd": 0.0047569312,
-              "mtime": 1795997783.6426282
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019462346399999997,
+              "mtime": 1795998113.8681922
             }
           ]
         },
@@ -1275,10 +1282,10 @@
             },
             {
               "file": "delta_r5.traj.json",
-              "calls": 13,
-              "exit_status": "",
-              "cost_usd": 0.005234913600000001,
-              "mtime": 1795997787.408669
+              "calls": 30,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0201953752,
+              "mtime": 1795998019.5071747
             }
           ]
         },
@@ -1315,16 +1322,16 @@
             },
             {
               "file": "gamma_r5.traj.json",
-              "calls": 13,
-              "exit_status": "",
-              "cost_usd": 0.006254108,
-              "mtime": 1795997786.9766643
+              "calls": 30,
+              "exit_status": "Submitted",
+              "cost_usd": 0.022141397600000005,
+              "mtime": 1795998097.991021
             }
           ]
         }
       ],
-      "calls": 524,
-      "cost_usd": 0.3789281888,
+      "calls": 600,
+      "cost_usd": 0.4540062688,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -1339,16 +1346,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t35-rep01",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164775",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
       ],
       "players": [
         {
@@ -1381,6 +1390,13 @@
               "exit_status": "Submitted",
               "cost_usd": 0.0259170912,
               "mtime": 1795997303.0234106
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.030756952799999994,
+              "mtime": 1795998523.0365684
             }
           ]
         },
@@ -1414,6 +1430,13 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.021573132,
               "mtime": 1795997441.7989228
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0276523912,
+              "mtime": 1795998671.0881195
             }
           ]
         },
@@ -1447,6 +1470,13 @@
               "exit_status": "Submitted",
               "cost_usd": 0.028373447199999995,
               "mtime": 1795997384.502299
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.024579760800000003,
+              "mtime": 1795998669.1910994
             }
           ]
         },
@@ -1480,16 +1510,23 @@
               "exit_status": "Submitted",
               "cost_usd": 0.034972862399999985,
               "mtime": 1795997673.5064366
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.029437452799999996,
+              "mtime": 1795998550.7498581
             }
           ]
         }
       ],
-      "calls": 559,
-      "cost_usd": 0.3880373896,
-      "runtime_errors": 0,
-      "runtime_timeouts": 0,
+      "calls": 699,
+      "cost_usd": 0.5004639472,
+      "runtime_errors": 1,
+      "runtime_timeouts": 1,
       "service_error_logs": [],
-      "initial_days_saved": 6,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -1500,16 +1537,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t35-rep02",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164787",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
       ],
       "players": [
         {
@@ -1538,10 +1577,17 @@
             },
             {
               "file": "alpha_r4.traj.json",
-              "calls": 27,
-              "exit_status": "",
-              "cost_usd": 0.0239563296,
-              "mtime": 1795997787.49467
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.031343849599999994,
+              "mtime": 1795997896.5078475
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.028628331200000003,
+              "mtime": 1795998790.7753794
             }
           ]
         },
@@ -1571,10 +1617,17 @@
             },
             {
               "file": "beta_r4.traj.json",
-              "calls": 24,
-              "exit_status": "",
-              "cost_usd": 0.0151580408,
-              "mtime": 1795997787.9936752
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.031210149600000004,
+              "mtime": 1795997973.5096786
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.027769240800000004,
+              "mtime": 1795998763.1620884
             }
           ]
         },
@@ -1604,10 +1657,17 @@
             },
             {
               "file": "delta_r4.traj.json",
-              "calls": 27,
-              "exit_status": "",
-              "cost_usd": 0.015338820000000001,
-              "mtime": 1795997771.8075004
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.019940396000000006,
+              "mtime": 1795997974.3076873
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0212218552,
+              "mtime": 1795998673.9461493
             }
           ]
         },
@@ -1637,16 +1697,23 @@
             },
             {
               "file": "gamma_r4.traj.json",
-              "calls": 27,
-              "exit_status": "",
-              "cost_usd": 0.018000012799999996,
-              "mtime": 1795997785.7076507
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.024520636,
+              "mtime": 1795997987.2718272
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.035608647199999996,
+              "mtime": 1795998736.558808
             }
           ]
         }
       ],
-      "calls": 525,
-      "cost_usd": 0.3756912712,
+      "calls": 700,
+      "cost_usd": 0.5234811736,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -1661,16 +1728,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t35-rep03",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164802",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
       ],
       "players": [
         {
@@ -1703,6 +1772,13 @@
               "exit_status": "Submitted",
               "cost_usd": 0.0219639672,
               "mtime": 1795997607.4727213
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.046000225599999986,
+              "mtime": 1795998732.3367636
             }
           ]
         },
@@ -1736,6 +1812,13 @@
               "exit_status": "Submitted",
               "cost_usd": 0.028203811999999998,
               "mtime": 1795997401.8954885
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.028127343999999995,
+              "mtime": 1795998655.7289581
             }
           ]
         },
@@ -1769,6 +1852,13 @@
               "exit_status": "Submitted",
               "cost_usd": 0.048203316,
               "mtime": 1795997549.4900925
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 35,
+              "exit_status": "Submitted",
+              "cost_usd": 0.028817566400000005,
+              "mtime": 1795998333.0785532
             }
           ]
         },
@@ -1802,16 +1892,23 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.03509225999999999,
               "mtime": 1795997396.5004296
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 35,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.033570588799999995,
+              "mtime": 1795998559.4299488
             }
           ]
         }
       ],
-      "calls": 556,
-      "cost_usd": 0.4219223344,
+      "calls": 696,
+      "cost_usd": 0.5584380592,
       "runtime_errors": 1,
       "runtime_timeouts": 1,
       "service_error_logs": [],
-      "initial_days_saved": 13,
+      "initial_days_saved": 0,
       "log_error_lines": []
     },
     {
@@ -1822,16 +1919,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t40-rep01",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164778",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
       ],
       "players": [
         {
@@ -1860,10 +1959,17 @@
             },
             {
               "file": "alpha_r4.traj.json",
-              "calls": 32,
-              "exit_status": "",
-              "cost_usd": 0.021654236799999997,
-              "mtime": 1795997776.6325524
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.027962927999999998,
+              "mtime": 1795997884.5707188
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.030525017600000003,
+              "mtime": 1795998897.5925078
             }
           ]
         },
@@ -1893,10 +1999,17 @@
             },
             {
               "file": "beta_r4.traj.json",
-              "calls": 35,
-              "exit_status": "",
-              "cost_usd": 0.029783202399999997,
-              "mtime": 1795997780.7035964
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.035476442399999995,
+              "mtime": 1795997898.8148725
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.028010410400000005,
+              "mtime": 1795998965.5922277
             }
           ]
         },
@@ -1926,10 +2039,17 @@
             },
             {
               "file": "delta_r4.traj.json",
-              "calls": 24,
-              "exit_status": "",
-              "cost_usd": 0.0224790272,
-              "mtime": 1795997785.4786482
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0310031064,
+              "mtime": 1795998067.734695
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.024928898399999996,
+              "mtime": 1795998819.4006815
             }
           ]
         },
@@ -1959,16 +2079,23 @@
             },
             {
               "file": "gamma_r4.traj.json",
-              "calls": 24,
-              "exit_status": "",
-              "cost_usd": 0.013932463999999995,
-              "mtime": 1795997771.7394996
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.028142984800000003,
+              "mtime": 1795998074.7897708
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 40,
+              "exit_status": "Submitted",
+              "cost_usd": 0.0288416184,
+              "mtime": 1795998868.9412048
             }
           ]
         }
       ],
-      "calls": 589,
-      "cost_usd": 0.41130038879999997,
+      "calls": 794,
+      "cost_usd": 0.5583428648,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -1983,16 +2110,18 @@
       "output_root": "/data/marketclash-native/2026-11-29-d41-budget-grid/runs/d41-s5-r05-t40-rep02",
       "auto_restart": false,
       "unit_state": {
-        "MainPID": "2164790",
+        "MainPID": "0",
         "ExecMainStatus": "0",
-        "ActiveState": "active",
-        "SubState": "running"
+        "ActiveState": "inactive",
+        "SubState": "dead"
       },
       "scored_rounds": [
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
       ],
       "players": [
         {
@@ -2025,6 +2154,13 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.039353971999999994,
               "mtime": 1795997787.51067
+            },
+            {
+              "file": "alpha_r5.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0379083264,
+              "mtime": 1795998746.5369132
             }
           ]
         },
@@ -2054,10 +2190,17 @@
             },
             {
               "file": "beta_r4.traj.json",
-              "calls": 36,
-              "exit_status": "",
-              "cost_usd": 0.0186887904,
-              "mtime": 1795997778.3265707
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.0213587248,
+              "mtime": 1795997834.3681765
+            },
+            {
+              "file": "beta_r5.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.034081488000000014,
+              "mtime": 1795998679.980213
             }
           ]
         },
@@ -2091,6 +2234,13 @@
               "exit_status": "LimitsExceeded",
               "cost_usd": 0.0302133328,
               "mtime": 1795997780.4065933
+            },
+            {
+              "file": "delta_r5.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.030778003200000004,
+              "mtime": 1795998698.539408
             }
           ]
         },
@@ -2124,12 +2274,19 @@
               "exit_status": "Submitted",
               "cost_usd": 0.03962040320000001,
               "mtime": 1795997678.1044865
+            },
+            {
+              "file": "gamma_r5.traj.json",
+              "calls": 40,
+              "exit_status": "LimitsExceeded",
+              "cost_usd": 0.03267865440000001,
+              "mtime": 1795998803.1285098
             }
           ]
         }
       ],
-      "calls": 632,
-      "cost_usd": 0.47554866800000006,
+      "calls": 796,
+      "cost_usd": 0.6136650744000001,
       "runtime_errors": 0,
       "runtime_timeouts": 0,
       "service_error_logs": [],
@@ -2137,14 +2294,14 @@
       "log_error_lines": []
     }
   ],
-  "active": 12,
-  "api_calls": 6023,
+  "active": 0,
+  "api_calls": 6984,
   "storage": {
     "/": {
-      "free_gib": 14.01
+      "free_gib": 16.19
     },
     "/data": {
-      "free_gib": 273.01
+      "free_gib": 268.3
     }
   }
 }

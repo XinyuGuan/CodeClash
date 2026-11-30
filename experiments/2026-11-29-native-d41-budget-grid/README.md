@@ -6,7 +6,8 @@ Two completed native R5/T30 pilots count toward this grid. The retired custom-ru
 
 At 2026-11-29 23:16:42 UTC (15:16:42 PST), 12 further trajectories started concurrently on
 168.144.61.52. Their exact IDs are recorded in `first-batch.json`.
-These are full R5 trajectories from the grid, not extra pilots. Status: 2 completed, 12 running,
+These are full R5 trajectories from the grid, not extra pilots. The twelve all finished
+by 2026-11-29 16:38:37 PST (64.7–81.9 minutes each). At that checkpoint: 14 total completed,
 40 queued and 146 other configurations prepared but unscheduled. The explicit R25 queue
 starts only after all twelve current runs finish, then fills free slots up to twelve.
 
@@ -108,3 +109,13 @@ At 2026-11-29T23:20:52.299854+00:00, all 12 services were active; all 48 develop
 received model responses (316 calls recorded). All twelve initial round-0
 evaluations had completed 32 days with zero trading errors and zero timeouts.
 No MarketClash service error logs or host orchestration errors were observed.
+
+## First twelve completed
+
+All twelve trajectories completed five rounds and exited normally. This batch recorded
+6,984 model calls and $5.399866 provider-reported cost. It produced 240 developed player
+versions (288 snapshots including round 0). Full snapshot export verification is performed
+by the archival stage. Eight trading-decision timeouts and one syntax-invalid submission
+were recorded; the latter player passed validation in the following two rounds.
+Per-run timings, usage and round scores are in `results/first-batch-summary.json`.
+The queue is archiving the completed runs before the authorized idle storage migration.

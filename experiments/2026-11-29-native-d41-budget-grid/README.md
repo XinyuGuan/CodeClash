@@ -143,3 +143,35 @@ Docker evidence are in `analysis/postround-recording-fix-validation.json`.
 This repair has **not been deployed to formal training**. At 22:42 PST the remaining six
 runs had completed round nineteen and were developing round twenty. Their source remains
 `1b98c2c`. Failed runs are retained without automatic retries; the 28 pending runs remain held.
+
+
+## Record fix deployment (2026-11-29)
+
+The validated host-side fix `881b34c` is deployed in an independent server directory,
+`/data/marketclash-native/2026-11-29-d41-budget-grid/source-881b34c`.
+The dispatcher explicitly sets `PYTHONPATH` to this source for future starts and records
+its source version in each new launch marker. All 200 configuration hashes still match
+the manifest. The running tournament processes were not restarted or hot-patched.
+
+The only runtime differences from the prior training source are streaming complete round
+records, bounding operator-console previews, and giving framework record commands 300 s.
+Agent shell commands remain 30 s; trading decisions remain 5 s. Stored records remain
+complete. Model, prompts, budgets, rounds, seeds and market settings are unchanged.
+
+`analysis/recovery-files-audit.json` checks all 24 agents in the six interrupted runs:
+round tags match HEAD, `trader.py` matches the committed Git blob, and the container's
+last-round conversation matches the host copy. `scripts/repair_round_records.py` only
+repairs missing host-side `changes_rN.json` files from these original containers; it does
+not run agents, change Git commits, score games, or count an interrupted run as complete.
+The stopped task's original sleeping containers were started to read their preserved
+files; this does not restart its training process.
+
+Deployment evidence is in `analysis/record-fix-deployment.json`; actual record repair
+outcomes are in `analysis/round-record-repair.json`. Resuming tournament orchestration
+is a separate operation and has not been performed by this record repair script.
+
+The repair finished at 2026-11-29 23:48 PST: 7 missing records were restored and
+17 existing records passed JSON/schema validation (24/24 total). Zero model calls were
+made. The first real 333 MB record was written with 120.7 MiB process peak RSS before
+full-file validation; subsequent process RSS peaks include the deliberate full JSON
+validation of prior records. No failed trajectory was marked complete or resumed.

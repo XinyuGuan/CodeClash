@@ -1,0 +1,18 @@
+{
+  "at_utc": "2026-11-30T07:40:56.040879+00:00",
+  "run_id": "d41-s5-r25-t40-rep02",
+  "reason": "Read and repair round records from original preserved containers",
+  "container_command": [
+    "sleep",
+    "10h"
+  ],
+  "started_existing_containers": [
+    "6df3e0e993565dea45bff0f53a4eeb2e79a03211b983f3196326a6f64e86104b",
+    "b376e2850b26f624ac0ef278e064864a459eb0dc5f4f2a810cc7e19166e4256b",
+    "45ee360b58273df1383e4306a91d5f126eb024f6634717452e8ec3482a69a15f",
+    "9afd5c2de8f2e782e3196ab892356dcc4664bfd3bc0c2d31b8d1862f8617ab32",
+    "25b6016e4a73f6d6e597af4e15386396064fe974a1b05cd8034052d574e47e20"
+  ],
+  "model_calls": 0,
+  "training_started": false
+}

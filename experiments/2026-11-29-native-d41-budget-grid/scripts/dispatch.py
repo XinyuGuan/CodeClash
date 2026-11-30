@@ -9,7 +9,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 BASE = Path('/data/marketclash-native/2026-11-29-d41-budget-grid')
-SOURCE = Path('/data/marketclash-native/2026-11-29-d41-r5-t30/source')
+SOURCE = Path('/data/marketclash-native/2026-11-29-d41-budget-grid/source-881b34c')
+SOURCE_COMMIT = '881b34c'
 BUSY = {'active', 'activating', 'deactivating', 'reloading'}
 
 
@@ -88,13 +89,15 @@ def launch(base, entry):
     # Record intent BEFORE systemd-run: a process crash cannot silently duplicate a run.
     record = {'run_id': rid, 'unit': unit, 'launch_state': 'starting',
         'launched_at_utc': datetime.now(timezone.utc).isoformat(),
-        'config_sha256': entry['config_sha256'], 'output_root': str(output), 'auto_restart': False}
+        'config_sha256': entry['config_sha256'], 'output_root': str(output), 'auto_restart': False,
+        'source_path': str(SOURCE), 'source_commit': SOURCE_COMMIT}
     save(marker, record)
     command = ['systemd-run', '--unit=' + unit, '--description=Native CodeClash grid ' + rid,
         '--property=WorkingDirectory=' + str(SOURCE), '--property=EnvironmentFile=' + str(credential),
         '--property=Restart=no', '--property=StandardOutput=append:' + str(base/'operator'/(rid+'.log')),
         '--property=StandardError=append:' + str(base/'operator'/(rid+'.log')),
         '--setenv=PYTHONUNBUFFERED=1', '--setenv=PYTHONDONTWRITEBYTECODE=1',
+        '--setenv=PYTHONPATH=' + str(SOURCE),
         '--setenv=LITELLM_LOCAL_MODEL_COST_MAP=True', '--setenv=MSWEA_COST_TRACKING=default',
         '--setenv=TMPDIR=' + str(base/'tmp'), str(SOURCE/'.venv/bin/codeclash'), 'run',
         str(config), '--output-dir', str(output), '--keep-containers']

@@ -1,0 +1,21 @@
+{
+  "deployed_at_utc": "2026-11-30T07:34:24.582762+00:00",
+  "source": "/data/marketclash-native/2026-11-29-d41-budget-grid/source-881b34c",
+  "source_commit": "881b34c",
+  "changed_runtime_files": [
+    "codeclash/utils/log.py",
+    "codeclash/agents/player.py",
+    "codeclash/agents/change_record.py"
+  ],
+  "experiment_configs_modified": false,
+  "existing_processes_restarted": false,
+  "new_import_probe": {
+    "source": "/data/marketclash-native/2026-11-29-d41-budget-grid/source-881b34c",
+    "record_timeout": 300,
+    "console_preview": 12000
+  },
+  "archive_sha256": "2313d563355eae636cb772daa52f410ed05646008eaeeafdffa965d13aeb75c4",
+  "dispatcher_updated_at_utc": "2026-11-30T07:36:40.703682+00:00",
+  "unchanged_config_count": 200,
+  "dispatcher_sha256": "b8f821c5a10bdfa502e82b85cf8947deb3c76d697e1dd5cacdbb641be8787e80"
+}
